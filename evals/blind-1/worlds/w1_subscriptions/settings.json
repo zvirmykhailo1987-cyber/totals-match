@@ -1,0 +1,49 @@
+{
+ "name": "Roast & Post subscriptions",
+ "processors": {
+  "nordpay": [
+   "NORDPAY"
+  ],
+  "linkly": [
+   "LINKLY"
+  ]
+ },
+ "methods": {
+  "card": "nordpay",
+  "paylink": "linkly"
+ },
+ "platforms": {
+  "adnet": [
+   "ADNET"
+  ],
+  "klickfeed": [
+   "KLICKFEED"
+  ]
+ },
+ "bank_fee_words": [
+  "KONTOFUEHRUNG"
+ ],
+ "incoming_charges": [
+  "12.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "nordpay/eu": {
+   "percent": "0.014",
+   "fixed": "0.25"
+  },
+  "nordpay/non_eu": {
+   "percent": "0.029",
+   "fixed": "0.25"
+  },
+  "linkly/eu": {
+   "percent": "0.0190",
+   "fixed": "0.10"
+  }
+ },
+ "chargeback_fee": {
+  "nordpay": "15.00",
+  "linkly": "18.00"
+ },
+ "payout_days": 5
+}

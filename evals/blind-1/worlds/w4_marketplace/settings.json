@@ -1,0 +1,67 @@
+{
+ "name": "Loom & Lantern",
+ "processors": {
+  "bazaarly": [
+   "BAZAARLY"
+  ],
+  "paygo": [
+   "PAYGO"
+  ]
+ },
+ "methods": {
+  "card": "bazaarly",
+  "paylink": "paygo"
+ },
+ "platforms": {
+  "bazaar_ads": [
+   "BZ ADVERTISING"
+  ]
+ },
+ "bank_fee_words": [
+  "MONTHLY CHARGE"
+ ],
+ "incoming_charges": [
+  "9.00",
+  "18.50"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "bazaarly/eu": {
+   "percent": "0.12",
+   "fixed": "0.30"
+  },
+  "bazaarly/uk": {
+   "percent": "0.12",
+   "fixed": "0.30"
+  },
+  "bazaarly/us": {
+   "percent": "0.12",
+   "fixed": "0.30"
+  },
+  "bazaarly/se": {
+   "percent": "0.12",
+   "fixed": "0.30"
+  },
+  "paygo/eu": {
+   "percent": "0.02",
+   "fixed": "0.30"
+  },
+  "paygo/uk": {
+   "percent": "0.02",
+   "fixed": "0.30"
+  },
+  "paygo/us": {
+   "percent": "0.02",
+   "fixed": "0.30"
+  },
+  "paygo/se": {
+   "percent": "0.02",
+   "fixed": "0.30"
+  }
+ },
+ "chargeback_fee": {
+  "bazaarly": "20.00",
+  "paygo": "15.00"
+ },
+ "payout_days": 5
+}

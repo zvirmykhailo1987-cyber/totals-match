@@ -1,0 +1,6 @@
+invoice_id;issued_on;due_on;customer_name;currency;amount;order_ref
+INV-2026-5501;2026-01-12;2026-02-11;Stadtwerke Oldau;EUR;2114.96;
+INV-2026-5502;2026-02-09;2026-03-11;Brauerei Kessel;EUR;1450.12;
+INV-2026-5503;2026-02-16;2026-03-18;Radio Elbe;EUR;1000.00;
+INV-2026-5504;2026-02-17;2026-03-19;Brauerei Kessel;EUR;1000.00;
+INV-2026-5505;2026-03-02;2026-04-01;Radio Elbe;EUR;3761.93;

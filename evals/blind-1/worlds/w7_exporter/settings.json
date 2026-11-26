@@ -1,0 +1,40 @@
+{
+ "name": "Instrumentenbau Ahrens",
+ "processors": {
+  "globalpos": [
+   "GLOBALPOS"
+  ]
+ },
+ "methods": {
+  "card": "globalpos"
+ },
+ "platforms": {
+  "tradefinder": [
+   "TRADEFINDER"
+  ]
+ },
+ "bank_fee_words": [
+  "GEBUEHR",
+  "CHARGE"
+ ],
+ "incoming_charges": [
+  "12.50",
+  "20.00",
+  "35.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "globalpos/eu": {
+   "percent": "0.021",
+   "fixed": "0.35"
+  },
+  "globalpos/world": {
+   "percent": "0.034",
+   "fixed": "0.35"
+  }
+ },
+ "chargeback_fee": {
+  "globalpos": "25.00"
+ },
+ "payout_days": 5
+}

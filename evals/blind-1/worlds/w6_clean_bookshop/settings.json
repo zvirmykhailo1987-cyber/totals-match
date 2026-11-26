@@ -1,0 +1,30 @@
+{
+ "name": "Corner Books",
+ "processors": {
+  "cardhouse": [
+   "CARDHOUSE"
+  ]
+ },
+ "methods": {
+  "card": "cardhouse"
+ },
+ "platforms": {
+  "readads": [
+   "READADS"
+  ]
+ },
+ "bank_fee_words": [
+  "ACCOUNT FEE"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "cardhouse/eu": {
+   "percent": "0.014",
+   "fixed": "0.25"
+  }
+ },
+ "chargeback_fee": {
+  "cardhouse": "15.00"
+ },
+ "payout_days": 5
+}

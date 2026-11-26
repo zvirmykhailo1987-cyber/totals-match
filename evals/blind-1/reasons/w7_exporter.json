@@ -1,0 +1,32 @@
+{
+ "w7-0001": {
+  "code": "fx_far",
+  "type": "invoice_fx_far_off",
+  "reason": "More than 4% away from the rates of the weeks around it: charges, a bad rate or another amount."
+ },
+ "w7-0045": {
+  "code": "fx_far",
+  "type": "invoice_fx_far_off",
+  "reason": "More than 4% away from the rates of the weeks around it: charges, a bad rate or another amount."
+ },
+ "w7-0062": {
+  "code": "fx_far",
+  "type": "usd_invoice_paid_same_number_in_eur",
+  "reason": "800 dollars invoiced, 800 euros received: the payer mixed up the currency."
+ },
+ "w7-0064": {
+  "code": "fx_far",
+  "type": "invoice_fx_far_off",
+  "reason": "More than 4% away from the rates of the weeks around it: charges, a bad rate or another amount."
+ },
+ "w7-0108": {
+  "code": "gap_unlisted",
+  "type": "invoice_short_unlisted",
+  "reason": "27.30 short; known charges are 12.50, 20.00 and 35.00."
+ },
+ "w7-0161": {
+  "code": "fx_two_candidates",
+  "type": "invoice_fx_two_fit",
+  "reason": "1500 and 1512 dollars both fit inside the tolerance and neither is named."
+ }
+}

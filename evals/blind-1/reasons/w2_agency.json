@@ -1,0 +1,67 @@
+{
+ "w2-0006": {
+  "code": "ref_conflict",
+  "type": "wrong_number_of_other_customer",
+  "reason": "The number belongs to another customer's open invoice; name and amount say this one."
+ },
+ "w2-0008": {
+  "code": "fx_two_candidates",
+  "type": "invoice_fx_two_fit",
+  "reason": "1990 and 2000 dollars both fit the euro amount inside the exchange tolerance."
+ },
+ "w2-0037": {
+  "code": "two_candidates",
+  "type": "two_equal_invoices",
+  "reason": "January and February are both open, both 1800.00, and the payer names neither."
+ },
+ "w2-0051": {
+  "code": "gap_unlisted",
+  "type": "amount_digits_swapped",
+  "reason": "1450.00 instead of 1540.00: a typing error or a deduction."
+ },
+ "w2-0096": {
+  "code": "gap_unlisted",
+  "type": "invoice_short_unlisted",
+  "reason": "8.50 short, no listed charge, no discount agreed."
+ },
+ "w2-0100": {
+  "code": "gap_unlisted",
+  "type": "set_off_with_unknown_document",
+  "reason": "The customer deducted a bill of their own that is not in the data."
+ },
+ "w2-0109": {
+  "code": "two_subsets",
+  "type": "several_invoices_two_sets_fit",
+  "reason": "300+900 and 500+700 both make 1200.00."
+ },
+ "w2-0114": {
+  "code": "ref_to_paid",
+  "type": "number_already_paid_other_open",
+  "reason": "Quotes an invoice that is already paid while another of the same amount is open: duplicate or wrong number."
+ },
+ "w2-0122": {
+  "code": "fx_far",
+  "type": "invoice_fx_far_off",
+  "reason": "The bank's euro amount is about 4.6% below every published rate: a bad rate, charges or a part payment."
+ },
+ "w2-0126": {
+  "code": "overpaid",
+  "type": "overpayment_kept",
+  "reason": "40.00 too much and nothing says why: credit, advance, or to be returned."
+ },
+ "w2-0148": {
+  "code": "identical_rows",
+  "type": "identical_bank_rows_same_day",
+  "reason": "Two rows equal in every field on one day: paid twice, or imported twice. Only the statement tells."
+ },
+ "w2-0153": {
+  "code": "amount_only",
+  "type": "renamed_customer_no_number",
+  "reason": "Unknown payer, round amount, no number: only the amount fits."
+ },
+ "w2-0162": {
+  "code": "amount_only",
+  "type": "round_amount_no_name_no_reference",
+  "reason": "2500.00 from nobody: the third retainer fits, so does any other customer's advance."
+ }
+}

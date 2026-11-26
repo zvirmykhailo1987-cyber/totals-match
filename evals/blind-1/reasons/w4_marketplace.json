@@ -1,0 +1,37 @@
+{
+ "w4-0051": {
+  "code": "identical_rows",
+  "type": "two_equal_payouts_same_day",
+  "reason": "Two equal payouts and two equal bank lines on one day: either pairing fits."
+ },
+ "w4-0121": {
+  "code": "payout_gap",
+  "type": "payout_unexplained_difference",
+  "reason": "The rows sum to 200.00 more than the payout and no row explains it: a reserve, a missing row or a correction would all fit."
+ },
+ "w4-0136": {
+  "code": "amount_differs",
+  "type": "charge_differs_from_order",
+  "reason": "Order 64.00, charge 46.00, swapped digits or a price agreed elsewhere."
+ },
+ "w4-0188": {
+  "code": "part_day",
+  "type": "ads_threshold_cuts_days",
+  "reason": "Each bill is 400.00 and no run of whole days makes 400.00."
+ },
+ "w4-0200": {
+  "code": "payout_gap",
+  "type": "payout_unexplained_difference",
+  "reason": "The rows sum to 75.00 more than the payout and no row explains it: a reserve, a missing row or a correction would all fit."
+ },
+ "w4-0204": {
+  "code": "gap_unlisted",
+  "type": "payout_short_unlisted",
+  "reason": "The line is 23.17 short of the payout and no known charge is 23.17."
+ },
+ "w4-0351": {
+  "code": "interchangeable_rows",
+  "type": "two_equal_rows_fit_two_payouts",
+  "reason": "Each payout lacks one row and two equal rows have no payout id."
+ }
+}

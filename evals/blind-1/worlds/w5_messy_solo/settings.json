@@ -1,0 +1,28 @@
+{
+ "name": "Officina Bassi",
+ "processors": {
+  "tappo": [
+   "TAPPO"
+  ]
+ },
+ "methods": {
+  "card": "tappo"
+ },
+ "bank_fee_words": [
+  "COMMISSIONI",
+  "CANONE"
+ ],
+ "incoming_charges": [
+  "5.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "tappo/eu": {
+   "percent": "0.0195",
+   "fixed": "0.00"
+  }
+ },
+ "chargeback_fee": {
+  "tappo": "15.00"
+ }
+}

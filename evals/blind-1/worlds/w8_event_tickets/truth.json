@@ -1,0 +1,5009 @@
+{
+ "cases": [
+  {
+   "id": "w8-0001",
+   "leg": "cash",
+   "type": "payout_split_over_two_days",
+   "expect": "auto",
+   "left": [
+    "payout:poTKB9L0DYZ"
+   ],
+   "right": [
+    "bank:B0020",
+    "bank:B0021"
+   ],
+   "amount": "70.49"
+  },
+  {
+   "id": "w8-0002",
+   "leg": "sales",
+   "type": "order_customer_only",
+   "expect": "auto",
+   "left": [
+    "order:330243"
+   ],
+   "right": [
+    "txn:te49cc5e5c7"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0003",
+   "leg": "cash",
+   "type": "utilities",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0011"
+   ],
+   "pivot": [
+    "bank:B0011"
+   ]
+  },
+  {
+   "id": "w8-0004",
+   "leg": "cash",
+   "type": "ads_not_billed_yet",
+   "expect": "open",
+   "left": [
+    "ad:pulse|2026-03-29|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:pulse|2026-03-29|EUR"
+   ]
+  },
+  {
+   "id": "w8-0005",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330218"
+   ],
+   "right": [
+    "txn:t12815c7a7c"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0006",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330108"
+   ],
+   "right": [
+    "txn:tfcf2eea469"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0007",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2026-01-30|EUR",
+    "ad:pulse|2026-01-31|EUR",
+    "ad:pulse|2026-02-01|EUR",
+    "ad:pulse|2026-02-02|EUR",
+    "ad:pulse|2026-02-03|EUR",
+    "ad:pulse|2026-02-04|EUR",
+    "ad:pulse|2026-02-05|EUR",
+    "ad:pulse|2026-02-06|EUR",
+    "ad:pulse|2026-02-07|EUR",
+    "ad:pulse|2026-02-08|EUR",
+    "ad:pulse|2026-02-09|EUR"
+   ],
+   "right": [
+    "bank:B0048"
+   ],
+   "amount": "275.68"
+  },
+  {
+   "id": "w8-0008",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330135"
+   ],
+   "right": [
+    "txn:tc8fd7dcdef"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0009",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330249"
+   ],
+   "right": [
+    "txn:t92e381fc97"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0010",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:INV-2026-5502"
+   ],
+   "right": [
+    "bank:B0062"
+   ],
+   "amount": "1450.12"
+  },
+  {
+   "id": "w8-0011",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330188"
+   ],
+   "right": [
+    "txn:t4cfb738f2a"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0012",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2025-12-01|EUR",
+    "ad:pulse|2025-12-02|EUR",
+    "ad:pulse|2025-12-03|EUR",
+    "ad:pulse|2025-12-04|EUR",
+    "ad:pulse|2025-12-05|EUR",
+    "ad:pulse|2025-12-06|EUR",
+    "ad:pulse|2025-12-07|EUR",
+    "ad:pulse|2025-12-08|EUR",
+    "ad:pulse|2025-12-09|EUR",
+    "ad:pulse|2025-12-10|EUR"
+   ],
+   "right": [
+    "bank:B0006"
+   ],
+   "amount": "264.31"
+  },
+  {
+   "id": "w8-0013",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-01-26|USD",
+    "ad:orbit|2026-01-27|USD",
+    "ad:orbit|2026-01-28|USD",
+    "ad:orbit|2026-01-29|USD",
+    "ad:orbit|2026-01-30|USD",
+    "ad:orbit|2026-01-31|USD",
+    "ad:orbit|2026-02-01|USD"
+   ],
+   "right": [
+    "bank:B0044"
+   ],
+   "amount": "153.31"
+  },
+  {
+   "id": "w8-0014",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330164"
+   ],
+   "right": [
+    "txn:tf50ec27dce"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0015",
+   "leg": "sales",
+   "type": "refund_partial",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R3AVN8N"
+   ],
+   "right": [
+    "txn:taed8a8b96f"
+   ],
+   "amount": "6.00"
+  },
+  {
+   "id": "w8-0016",
+   "leg": "payouts",
+   "type": "payout_negative",
+   "expect": "auto",
+   "left": [
+    "txn:t8aac15fe66",
+    "txn:t7d1e70aa5e",
+    "txn:tf30547c119",
+    "txn:t54498282cd",
+    "txn:t2b9ee4b30f",
+    "txn:t02e09bd0fe",
+    "txn:t932d4db23c",
+    "txn:t13f81d32cc",
+    "txn:t35285ec878",
+    "txn:td3a892a968",
+    "txn:ta6b3ab207f",
+    "txn:ta5820025e0"
+   ],
+   "right": [
+    "payout:po28XUY1NF4"
+   ],
+   "amount": "292.45"
+  },
+  {
+   "id": "w8-0017",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:tc1f10a15ba"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0018",
+   "leg": "sales",
+   "type": "refund_partial",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RPRM8NQ"
+   ],
+   "right": [
+    "txn:tf92fcc3b51"
+   ],
+   "amount": "3.50"
+  },
+  {
+   "id": "w8-0019",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RJCDEYQ"
+   ],
+   "right": [
+    "txn:tb1068266fc"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0020",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RT5PK6S"
+   ],
+   "right": [
+    "txn:t0dca4ed2d2"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0021",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330266"
+   ],
+   "right": [
+    "txn:t607e15633a"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0022",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330259"
+   ],
+   "right": [
+    "txn:t6fe8bf5d7a"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0023",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:t39ca781175"
+   ],
+   "amount": "144.00"
+  },
+  {
+   "id": "w8-0024",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330198"
+   ],
+   "right": [
+    "txn:tba5d02cc0e"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0025",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330103"
+   ],
+   "right": [
+    "txn:t7ad8226584"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0026",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0083"
+   ],
+   "pivot": [
+    "bank:B0083"
+   ]
+  },
+  {
+   "id": "w8-0027",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t81233a16e8",
+    "txn:td051738327",
+    "txn:ta33898ccee",
+    "txn:t8899da9fea"
+   ],
+   "right": [
+    "payout:po8ESNFT90G"
+   ],
+   "amount": "152.24"
+  },
+  {
+   "id": "w8-0028",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330149"
+   ],
+   "right": [
+    "txn:t2ae597d73e"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0029",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330193"
+   ],
+   "right": [
+    "txn:taabd7aabaa"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0030",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RNMAFRP"
+   ],
+   "right": [
+    "txn:t6de2e2c137"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0031",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330181"
+   ],
+   "right": [
+    "txn:t45568e882d"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0032",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2026-02-23|EUR",
+    "ad:pulse|2026-02-24|EUR",
+    "ad:pulse|2026-02-25|EUR",
+    "ad:pulse|2026-02-26|EUR",
+    "ad:pulse|2026-02-27|EUR",
+    "ad:pulse|2026-02-28|EUR",
+    "ad:pulse|2026-03-01|EUR",
+    "ad:pulse|2026-03-02|EUR",
+    "ad:pulse|2026-03-03|EUR",
+    "ad:pulse|2026-03-04|EUR",
+    "ad:pulse|2026-03-05|EUR",
+    "ad:pulse|2026-03-06|EUR",
+    "ad:pulse|2026-03-07|EUR",
+    "ad:pulse|2026-03-08|EUR",
+    "ad:pulse|2026-03-09|EUR",
+    "ad:pulse|2026-03-10|EUR"
+   ],
+   "right": [
+    "bank:B0073"
+   ],
+   "amount": "441.58"
+  },
+  {
+   "id": "w8-0033",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330253"
+   ],
+   "right": [
+    "txn:t424c4e1184"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0034",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po0MB9350TM"
+   ],
+   "right": [
+    "bank:B0053"
+   ],
+   "amount": "124.60"
+  },
+  {
+   "id": "w8-0035",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330212"
+   ],
+   "right": [
+    "txn:td051738327"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0036",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330258"
+   ],
+   "right": [
+    "txn:t689af37fca"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0037",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:te20596b9bc",
+    "txn:t7ca8b68414"
+   ],
+   "right": [
+    "payout:poVC2VAYAYW"
+   ],
+   "amount": "11.89"
+  },
+  {
+   "id": "w8-0038",
+   "leg": "cash",
+   "type": "utilities",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0076"
+   ],
+   "pivot": [
+    "bank:B0076"
+   ]
+  },
+  {
+   "id": "w8-0039",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poJH7QCYQNF"
+   ],
+   "right": [
+    "bank:B0060"
+   ],
+   "amount": "142.69"
+  },
+  {
+   "id": "w8-0040",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330136"
+   ],
+   "right": [
+    "txn:t4cd0db0fa3"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0041",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330154"
+   ],
+   "right": [
+    "txn:tc30fd73207"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0042",
+   "leg": "cash",
+   "type": "payouts_grouped",
+   "expect": "auto",
+   "left": [
+    "payout:poRK7YHLYEX",
+    "payout:poTQT38PLU6"
+   ],
+   "right": [
+    "bank:B0008"
+   ],
+   "amount": "241.80"
+  },
+  {
+   "id": "w8-0043",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poYXW61K139"
+   ],
+   "right": [
+    "bank:B0010"
+   ],
+   "amount": "130.02"
+  },
+  {
+   "id": "w8-0044",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330160"
+   ],
+   "right": [
+    "txn:t312cfd08dd"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0045",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330186"
+   ],
+   "right": [
+    "txn:t3789a82e06"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0046",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330191"
+   ],
+   "right": [
+    "txn:t9c486a22a9"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0047",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330161"
+   ],
+   "right": [
+    "txn:tfbfea73e4e"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0048",
+   "leg": "cash",
+   "type": "round_amount_no_name_no_reference",
+   "expect": "ask",
+   "left": [
+    "invoice:INV-2026-5503",
+    "invoice:INV-2026-5504"
+   ],
+   "right": [
+    "bank:B0075"
+   ],
+   "pivot": [
+    "bank:B0075"
+   ]
+  },
+  {
+   "id": "w8-0049",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t08b90486fa",
+    "txn:t5275e7b560",
+    "txn:t9eb6ab622d"
+   ],
+   "right": [
+    "payout:poNHV7X077M"
+   ],
+   "amount": "77.32"
+  },
+  {
+   "id": "w8-0050",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330192"
+   ],
+   "right": [
+    "txn:t57e280c27b"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0051",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330138"
+   ],
+   "right": [
+    "txn:t252d543208"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0052",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t2a33b01825",
+    "txn:t4cfb738f2a"
+   ],
+   "right": [
+    "payout:poSYEPU7AK3"
+   ],
+   "amount": "70.92"
+  },
+  {
+   "id": "w8-0053",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330155"
+   ],
+   "right": [
+    "txn:t90c0854112"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0054",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tc8fd7dcdef",
+    "txn:t4cd0db0fa3",
+    "txn:t252d543208"
+   ],
+   "right": [
+    "payout:po6CUQT3VBZ"
+   ],
+   "amount": "59.39"
+  },
+  {
+   "id": "w8-0055",
+   "leg": "payouts",
+   "type": "payout_negative",
+   "expect": "auto",
+   "left": [
+    "txn:t573ef3c531",
+    "txn:tc611640849",
+    "txn:tba5d02cc0e",
+    "txn:t9b92a442b2",
+    "txn:t6de2e2c137",
+    "txn:t4669e651dc",
+    "txn:t6a67d8d73b",
+    "txn:te2d4255325",
+    "txn:t4be89df34c",
+    "txn:t2d4badcacd",
+    "txn:te5ede90147",
+    "txn:t55cb36dcc3",
+    "txn:t87712d2d3b",
+    "txn:t23d44ab078",
+    "txn:t0aaddcaecc",
+    "txn:t4895ee19d0",
+    "txn:t71e1296118",
+    "txn:tbd311e989c"
+   ],
+   "right": [
+    "payout:poZRYG05NAF"
+   ],
+   "amount": "57.62"
+  },
+  {
+   "id": "w8-0056",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RKC6940"
+   ],
+   "right": [
+    "txn:t02e09bd0fe"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0057",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0066"
+   ],
+   "amount": "12.70"
+  },
+  {
+   "id": "w8-0058",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t2e0f6b677e",
+    "txn:t45568e882d",
+    "txn:tbd6120a60d",
+    "txn:t4a726ff6a1",
+    "txn:t3267be1ba6"
+   ],
+   "right": [
+    "payout:po98JAR2QYB"
+   ],
+   "amount": "176.50"
+  },
+  {
+   "id": "w8-0059",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:330121"
+   ],
+   "right": [],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0060",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poWUTWHH3XD"
+   ],
+   "right": [
+    "bank:B0002"
+   ],
+   "amount": "23.64"
+  },
+  {
+   "id": "w8-0061",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:tfc60066f70"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0062",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:330189"
+   ],
+   "right": [],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0063",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330140"
+   ],
+   "right": [
+    "txn:t94694337ac"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0064",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330128"
+   ],
+   "right": [
+    "txn:t5275e7b560"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0065",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po2885BA6PT"
+   ],
+   "right": [
+    "bank:B0022"
+   ],
+   "amount": "160.06"
+  },
+  {
+   "id": "w8-0066",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t55c1ddfe1f",
+    "txn:t92f3a79d7c",
+    "txn:t1f7457b86f",
+    "txn:t519770645f",
+    "txn:t84554dd00a"
+   ],
+   "right": [
+    "payout:po9U39U5RE1"
+   ],
+   "amount": "297.13"
+  },
+  {
+   "id": "w8-0067",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330179"
+   ],
+   "right": [
+    "txn:tf501107e9d"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0068",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330245"
+   ],
+   "right": [
+    "txn:t35ee47e844"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0069",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330122"
+   ],
+   "right": [
+    "txn:t00f232cd1e"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0070",
+   "leg": "sales",
+   "type": "shop_refund_not_sent_yet",
+   "expect": "open",
+   "left": [
+    "shop_refund:R2EZEEP"
+   ],
+   "right": [],
+   "pivot": [
+    "shop_refund:R2EZEEP"
+   ]
+  },
+  {
+   "id": "w8-0071",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:po28XUY1NF4"
+   ],
+   "right": [
+    "bank:B0049"
+   ],
+   "amount": "292.45"
+  },
+  {
+   "id": "w8-0072",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330234"
+   ],
+   "right": [
+    "txn:t58e654d9d7"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0073",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tfeae42864f",
+    "txn:t2c0d700ee8",
+    "txn:t1429f34d07",
+    "txn:t488702f3eb",
+    "txn:tf0d4da4c59",
+    "txn:t82cb2bf5aa",
+    "txn:t53c5cfd23c"
+   ],
+   "right": [
+    "payout:poMH4VFTMVD"
+   ],
+   "amount": "328.36"
+  },
+  {
+   "id": "w8-0074",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330119"
+   ],
+   "right": [
+    "txn:tdea2da39bd"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0075",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tfa09a5f591"
+   ],
+   "right": [
+    "payout:poTKC8SFGJ5"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0076",
+   "leg": "payouts",
+   "type": "payout_unexplained_difference",
+   "expect": "ask",
+   "left": [
+    "txn:t3789a82e06",
+    "txn:t42fd293f0e"
+   ],
+   "right": [
+    "payout:poHEGYB71HL"
+   ],
+   "pivot": [
+    "payout:poHEGYB71HL"
+   ]
+  },
+  {
+   "id": "w8-0077",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330175"
+   ],
+   "right": [
+    "txn:t768d472514"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0078",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330226"
+   ],
+   "right": [
+    "txn:t572a8e9622"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0079",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t414729014a",
+    "txn:tecea7509eb"
+   ],
+   "right": [
+    "payout:poY9SX1MKY9"
+   ],
+   "amount": "118.20"
+  },
+  {
+   "id": "w8-0080",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:330264"
+   ],
+   "right": [],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0081",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0065"
+   ],
+   "pivot": [
+    "bank:B0065"
+   ]
+  },
+  {
+   "id": "w8-0082",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poXZ6EMCVPD"
+   ],
+   "right": [
+    "bank:B0028"
+   ],
+   "amount": "170.23"
+  },
+  {
+   "id": "w8-0083",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330206"
+   ],
+   "right": [
+    "txn:t4895ee19d0"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0084",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330241"
+   ],
+   "right": [
+    "txn:tef56a02b8c"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0085",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:330147"
+   ],
+   "right": [],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0086",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poBKTP0E6J5"
+   ],
+   "right": [
+    "bank:B0034"
+   ],
+   "amount": "84.56"
+  },
+  {
+   "id": "w8-0087",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330229"
+   ],
+   "right": [
+    "txn:t3f51b730ac"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0088",
+   "leg": "sales",
+   "type": "refund_partial_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R55E15Q"
+   ],
+   "right": [
+    "txn:tbd311e989c"
+   ],
+   "amount": "18.00"
+  },
+  {
+   "id": "w8-0089",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330167"
+   ],
+   "right": [
+    "txn:t85629a8e77"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0090",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-01-19|USD",
+    "ad:orbit|2026-01-20|USD",
+    "ad:orbit|2026-01-21|USD",
+    "ad:orbit|2026-01-22|USD",
+    "ad:orbit|2026-01-23|USD",
+    "ad:orbit|2026-01-24|USD",
+    "ad:orbit|2026-01-25|USD"
+   ],
+   "right": [
+    "bank:B0038"
+   ],
+   "amount": "169.80"
+  },
+  {
+   "id": "w8-0091",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330240"
+   ],
+   "right": [
+    "txn:t84554dd00a"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0092",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330141"
+   ],
+   "right": [
+    "txn:tdf6d8c5d68"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0093",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RD2YDGR"
+   ],
+   "right": [
+    "txn:t2b9ee4b30f"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0094",
+   "leg": "payouts",
+   "type": "payout_late_row",
+   "expect": "auto",
+   "left": [
+    "txn:ted1865ad2e",
+    "txn:t312cfd08dd",
+    "txn:tfbfea73e4e",
+    "txn:t479366bd5d",
+    "txn:taed8a8b96f",
+    "txn:t60262bbcc5"
+   ],
+   "right": [
+    "payout:poXZ6EMCVPD"
+   ],
+   "amount": "170.23"
+  },
+  {
+   "id": "w8-0095",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330233"
+   ],
+   "right": [
+    "txn:tb3d74c1b38"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0096",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330263"
+   ],
+   "right": [
+    "txn:t50fe77aae1"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0097",
+   "leg": "sales",
+   "type": "duplicate_charge_return",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:t04bba4348d"
+   ],
+   "amount": "96.00"
+  },
+  {
+   "id": "w8-0098",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RLY5S4E"
+   ],
+   "right": [
+    "txn:t020af3689b"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0099",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330261"
+   ],
+   "right": [
+    "txn:t30bdb5a579"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0100",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330184"
+   ],
+   "right": [
+    "txn:t3267be1ba6"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0101",
+   "leg": "payouts",
+   "type": "payout_negative",
+   "expect": "auto",
+   "left": [
+    "txn:t6fe8bf5d7a",
+    "txn:t4abfa06226"
+   ],
+   "right": [
+    "payout:poDXK0DNDP3"
+   ],
+   "amount": "40.09"
+  },
+  {
+   "id": "w8-0102",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330177"
+   ],
+   "right": [
+    "txn:te20596b9bc"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0103",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t0863c72670",
+    "txn:t7ad8226584"
+   ],
+   "right": [
+    "payout:poJBJQB1Z8B"
+   ],
+   "amount": "70.49"
+  },
+  {
+   "id": "w8-0104",
+   "leg": "cash",
+   "type": "ads_not_billed_yet",
+   "expect": "open",
+   "left": [
+    "ad:pulse|2026-03-28|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:pulse|2026-03-28|EUR"
+   ]
+  },
+  {
+   "id": "w8-0105",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330151"
+   ],
+   "right": [
+    "txn:t40bf942bfe"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0106",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poSHXZ58AY7"
+   ],
+   "right": [
+    "bank:B0082"
+   ],
+   "amount": "11.10"
+  },
+  {
+   "id": "w8-0107",
+   "leg": "cash",
+   "type": "ads_not_billed_yet",
+   "expect": "open",
+   "left": [
+    "ad:pulse|2026-03-24|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:pulse|2026-03-24|EUR"
+   ]
+  },
+  {
+   "id": "w8-0108",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RC6QGUP"
+   ],
+   "right": [
+    "txn:t7d1e70aa5e"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0109",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330180"
+   ],
+   "right": [
+    "txn:t2e0f6b677e"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0110",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2026-01-16|EUR",
+    "ad:pulse|2026-01-17|EUR",
+    "ad:pulse|2026-01-18|EUR",
+    "ad:pulse|2026-01-19|EUR",
+    "ad:pulse|2026-01-20|EUR",
+    "ad:pulse|2026-01-21|EUR",
+    "ad:pulse|2026-01-22|EUR",
+    "ad:pulse|2026-01-23|EUR",
+    "ad:pulse|2026-01-24|EUR",
+    "ad:pulse|2026-01-25|EUR",
+    "ad:pulse|2026-01-26|EUR",
+    "ad:pulse|2026-01-27|EUR",
+    "ad:pulse|2026-01-28|EUR",
+    "ad:pulse|2026-01-29|EUR"
+   ],
+   "right": [
+    "bank:B0043"
+   ],
+   "amount": "342.23"
+  },
+  {
+   "id": "w8-0111",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:REB41TT"
+   ],
+   "right": [
+    "txn:t87712d2d3b"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0112",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poTKC8SFGJ5"
+   ],
+   "right": [
+    "bank:B0086"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0113",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-02-02|USD",
+    "ad:orbit|2026-02-03|USD",
+    "ad:orbit|2026-02-04|USD",
+    "ad:orbit|2026-02-05|USD",
+    "ad:orbit|2026-02-06|USD",
+    "ad:orbit|2026-02-07|USD",
+    "ad:orbit|2026-02-08|USD"
+   ],
+   "right": [
+    "bank:B0050"
+   ],
+   "amount": "176.19"
+  },
+  {
+   "id": "w8-0114",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330158"
+   ],
+   "right": [
+    "txn:tcd510c7596"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0115",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330205"
+   ],
+   "right": [
+    "txn:t4be89df34c"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0116",
+   "leg": "cash",
+   "type": "owner_deposit",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0032"
+   ],
+   "pivot": [
+    "bank:B0032"
+   ]
+  },
+  {
+   "id": "w8-0117",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RUKPSN5"
+   ],
+   "right": [
+    "txn:ta2e52dedf2"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0118",
+   "leg": "cash",
+   "type": "payout_not_in_bank_export",
+   "expect": "open",
+   "left": [
+    "payout:po76TQLBHSZ"
+   ],
+   "right": [],
+   "pivot": [
+    "payout:po76TQLBHSZ"
+   ]
+  },
+  {
+   "id": "w8-0119",
+   "leg": "sales",
+   "type": "equal_sales_no_reference",
+   "expect": "ask",
+   "left": [
+    "order:330219",
+    "order:330220",
+    "order:330221",
+    "order:330222",
+    "order:330223"
+   ],
+   "right": [
+    "txn:tfeae42864f",
+    "txn:t2c0d700ee8",
+    "txn:t1429f34d07",
+    "txn:t488702f3eb",
+    "txn:tf0d4da4c59"
+   ],
+   "pivot": [
+    "txn:tfeae42864f",
+    "txn:t2c0d700ee8",
+    "txn:t1429f34d07",
+    "txn:t488702f3eb",
+    "txn:tf0d4da4c59"
+   ]
+  },
+  {
+   "id": "w8-0120",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RLWRKFM"
+   ],
+   "right": [
+    "txn:t5e6579b44b"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0121",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RN9F5BL"
+   ],
+   "right": [
+    "txn:t23d44ab078"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0122",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-02-16|USD",
+    "ad:orbit|2026-02-17|USD",
+    "ad:orbit|2026-02-18|USD",
+    "ad:orbit|2026-02-19|USD",
+    "ad:orbit|2026-02-20|USD",
+    "ad:orbit|2026-02-21|USD",
+    "ad:orbit|2026-02-22|USD"
+   ],
+   "right": [
+    "bank:B0061"
+   ],
+   "amount": "127.99"
+  },
+  {
+   "id": "w8-0123",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330227"
+   ],
+   "right": [
+    "txn:t350112a628"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0124",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330168"
+   ],
+   "right": [
+    "txn:t136e6d35bc"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0125",
+   "leg": "cash",
+   "type": "payout_less_listed_bank_charge",
+   "expect": "auto",
+   "left": [
+    "payout:po8ESNFT90G"
+   ],
+   "right": [
+    "bank:B0052"
+   ],
+   "amount": "145.24"
+  },
+  {
+   "id": "w8-0126",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tdea2da39bd"
+   ],
+   "right": [
+    "payout:poA7884ACG3"
+   ],
+   "amount": "23.41"
+  },
+  {
+   "id": "w8-0127",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330185"
+   ],
+   "right": [
+    "txn:t2a33b01825"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0128",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:taaf1356de9"
+   ],
+   "right": [
+    "payout:poWUTWHH3XD"
+   ],
+   "amount": "23.64"
+  },
+  {
+   "id": "w8-0129",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tc1f10a15ba",
+    "txn:tdc255da517",
+    "txn:td1632c387b",
+    "txn:t5c5330c97e",
+    "txn:td7363bc235"
+   ],
+   "right": [
+    "payout:po086RYDW3U"
+   ],
+   "amount": "125.11"
+  },
+  {
+   "id": "w8-0130",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330202"
+   ],
+   "right": [
+    "txn:t9b92a442b2"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0131",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:INV-2026-5501"
+   ],
+   "right": [
+    "bank:B0040"
+   ],
+   "amount": "2114.96"
+  },
+  {
+   "id": "w8-0132",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330217"
+   ],
+   "right": [
+    "txn:t6930ca280f"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0133",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tc5bac16fa0",
+    "txn:t689af37fca"
+   ],
+   "right": [
+    "payout:po76TQLBHSZ"
+   ],
+   "amount": "70.22"
+  },
+  {
+   "id": "w8-0134",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330213"
+   ],
+   "right": [
+    "txn:ta33898ccee"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0135",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330134"
+   ],
+   "right": [
+    "txn:tb0bb1085e2"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0136",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330250"
+   ],
+   "right": [
+    "txn:t9c320baf76"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0137",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:ta636cfef17",
+    "txn:t7dcffc25c3"
+   ],
+   "right": [
+    "payout:po0A669B4MV"
+   ],
+   "amount": "64.80"
+  },
+  {
+   "id": "w8-0138",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poCGS33KES4"
+   ],
+   "right": [
+    "bank:B0079"
+   ],
+   "amount": "18.22"
+  },
+  {
+   "id": "w8-0139",
+   "leg": "cash",
+   "type": "payout_booked_days_later",
+   "expect": "auto",
+   "left": [
+    "payout:poBUB9AZSW6"
+   ],
+   "right": [
+    "bank:B0019"
+   ],
+   "amount": "111.89"
+  },
+  {
+   "id": "w8-0140",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2025-12-11|EUR",
+    "ad:pulse|2025-12-12|EUR",
+    "ad:pulse|2025-12-13|EUR",
+    "ad:pulse|2025-12-14|EUR",
+    "ad:pulse|2025-12-15|EUR",
+    "ad:pulse|2025-12-16|EUR",
+    "ad:pulse|2025-12-17|EUR",
+    "ad:pulse|2025-12-18|EUR",
+    "ad:pulse|2025-12-19|EUR",
+    "ad:pulse|2025-12-20|EUR",
+    "ad:pulse|2025-12-21|EUR",
+    "ad:pulse|2025-12-22|EUR"
+   ],
+   "right": [
+    "bank:B0012"
+   ],
+   "amount": "282.36"
+  },
+  {
+   "id": "w8-0141",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t4b8577e617",
+    "txn:t94694337ac"
+   ],
+   "right": [
+    "payout:po85R5X9E07"
+   ],
+   "amount": "106.38"
+  },
+  {
+   "id": "w8-0142",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330165"
+   ],
+   "right": [
+    "txn:t55a6d534a1"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0143",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330163"
+   ],
+   "right": [
+    "txn:t207d8e2639"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0144",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t93758be76d",
+    "txn:t493237f09e",
+    "txn:t05797ab8ac",
+    "txn:tfcf2eea469",
+    "txn:tc72a217114",
+    "txn:t2d5c6c4c5f"
+   ],
+   "right": [
+    "payout:poJ8U1KES9C"
+   ],
+   "amount": "229.72"
+  },
+  {
+   "id": "w8-0145",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330207"
+   ],
+   "right": [
+    "txn:ta5820025e0"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0146",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poNHV7X077M"
+   ],
+   "right": [
+    "bank:B0015"
+   ],
+   "amount": "77.32"
+  },
+  {
+   "id": "w8-0147",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0070"
+   ],
+   "pivot": [
+    "bank:B0070"
+   ]
+  },
+  {
+   "id": "w8-0148",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330235"
+   ],
+   "right": [
+    "txn:t52617cc070"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0149",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330210"
+   ],
+   "right": [
+    "txn:t341ec3488e"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0150",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:330159"
+   ],
+   "right": [
+    "txn:tc31a19b42a",
+    "txn:tc66f22d17c"
+   ],
+   "amount": "127.75"
+  },
+  {
+   "id": "w8-0151",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330132"
+   ],
+   "right": [
+    "txn:t4b8577e617"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0152",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0014"
+   ],
+   "amount": "6.95"
+  },
+  {
+   "id": "w8-0153",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330120"
+   ],
+   "right": [
+    "txn:t4fd8e4656a"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0154",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:330262"
+   ],
+   "right": [],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0155",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330170"
+   ],
+   "right": [
+    "txn:t6fa7dab6c5"
+   ],
+   "amount": "96.00"
+  },
+  {
+   "id": "w8-0156",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R72SPU7"
+   ],
+   "right": [
+    "txn:tf30547c119"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0157",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330256"
+   ],
+   "right": [
+    "txn:tc5bac16fa0"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0158",
+   "leg": "sales",
+   "type": "chargeback_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:tb9a1df3265"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0159",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t5f15be520c",
+    "txn:t8d145e7f6f"
+   ],
+   "right": [
+    "payout:poTKB9L0DYZ"
+   ],
+   "amount": "70.49"
+  },
+  {
+   "id": "w8-0160",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poMH4VFTMVD"
+   ],
+   "right": [
+    "bank:B0058"
+   ],
+   "amount": "328.36"
+  },
+  {
+   "id": "w8-0161",
+   "leg": "sales",
+   "type": "refund_partial_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RPUWZMH"
+   ],
+   "right": [
+    "txn:td3a892a968"
+   ],
+   "amount": "18.00"
+  },
+  {
+   "id": "w8-0162",
+   "leg": "sales",
+   "type": "duplicate_charge_return",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:t0aac410038"
+   ],
+   "amount": "120.00"
+  },
+  {
+   "id": "w8-0163",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:tc6b2812879"
+   ],
+   "amount": "96.00"
+  },
+  {
+   "id": "w8-0164",
+   "leg": "cash",
+   "type": "payout_short_unlisted",
+   "expect": "ask",
+   "left": [
+    "payout:poHW2MZB3CB"
+   ],
+   "right": [
+    "bank:B0047"
+   ],
+   "pivot": [
+    "bank:B0047"
+   ]
+  },
+  {
+   "id": "w8-0165",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330270"
+   ],
+   "right": [
+    "txn:t5c5330c97e"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0166",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330142"
+   ],
+   "right": [
+    "txn:t8b8d8bde02"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0167",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330254"
+   ],
+   "right": [
+    "txn:t35f9bcbc64"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0168",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:330230"
+   ],
+   "right": [
+    "txn:tf10d12f88a",
+    "txn:t92f3a79d7c"
+   ],
+   "amount": "165.16"
+  },
+  {
+   "id": "w8-0169",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330125"
+   ],
+   "right": [
+    "txn:tacb5ccca24"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0170",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poDXK0DNDP3"
+   ],
+   "right": [
+    "bank:B0074"
+   ],
+   "amount": "40.09"
+  },
+  {
+   "id": "w8-0171",
+   "leg": "sales",
+   "type": "refund_partial_second_equal",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RPTPE7E"
+   ],
+   "right": [
+    "txn:t7ca8b68414"
+   ],
+   "amount": "6.00"
+  },
+  {
+   "id": "w8-0172",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330197"
+   ],
+   "right": [
+    "txn:tc611640849"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0173",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0013"
+   ],
+   "pivot": [
+    "bank:B0013"
+   ]
+  },
+  {
+   "id": "w8-0174",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poQVEH9NE38"
+   ],
+   "right": [
+    "bank:B0063"
+   ],
+   "amount": "533.88"
+  },
+  {
+   "id": "w8-0175",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poSYEPU7AK3"
+   ],
+   "right": [
+    "bank:B0042"
+   ],
+   "amount": "70.92"
+  },
+  {
+   "id": "w8-0176",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t00f232cd1e",
+    "txn:t0f1ec09788",
+    "txn:tacb5ccca24",
+    "txn:t250bcd6f9e"
+   ],
+   "right": [
+    "payout:poBUB9AZSW6"
+   ],
+   "amount": "111.89"
+  },
+  {
+   "id": "w8-0177",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RB87YT3"
+   ],
+   "right": [
+    "txn:t0aaddcaecc"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0178",
+   "leg": "sales",
+   "type": "chargeback_lost",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:td920410184"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0179",
+   "leg": "sales",
+   "type": "equal_partial_refunds_same_minute",
+   "expect": "ask",
+   "left": [
+    "shop_refund:R1JAWS7",
+    "shop_refund:RS4RQ63"
+   ],
+   "right": [
+    "txn:te1e4285cbb",
+    "txn:ted22851731"
+   ],
+   "pivot": [
+    "txn:te1e4285cbb",
+    "txn:ted22851731"
+   ]
+  },
+  {
+   "id": "w8-0180",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330271"
+   ],
+   "right": [
+    "txn:td7363bc235"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0181",
+   "leg": "cash",
+   "type": "payout_not_in_bank_export",
+   "expect": "open",
+   "left": [
+    "payout:po6BPCRW74S"
+   ],
+   "right": [],
+   "pivot": [
+    "payout:po6BPCRW74S"
+   ]
+  },
+  {
+   "id": "w8-0182",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-01-12|USD",
+    "ad:orbit|2026-01-13|USD",
+    "ad:orbit|2026-01-14|USD",
+    "ad:orbit|2026-01-15|USD",
+    "ad:orbit|2026-01-16|USD",
+    "ad:orbit|2026-01-17|USD",
+    "ad:orbit|2026-01-18|USD"
+   ],
+   "right": [
+    "bank:B0033"
+   ],
+   "amount": "176.63"
+  },
+  {
+   "id": "w8-0183",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330131"
+   ],
+   "right": [
+    "txn:td45a6e6b09"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0184",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RYTJ3GN"
+   ],
+   "right": [
+    "txn:t4669e651dc"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0185",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330182"
+   ],
+   "right": [
+    "txn:tbd6120a60d"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0186",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-02-23|USD",
+    "ad:orbit|2026-02-24|USD",
+    "ad:orbit|2026-02-25|USD",
+    "ad:orbit|2026-02-26|USD",
+    "ad:orbit|2026-02-27|USD",
+    "ad:orbit|2026-02-28|USD",
+    "ad:orbit|2026-03-01|USD"
+   ],
+   "right": [
+    "bank:B0067"
+   ],
+   "amount": "156.76"
+  },
+  {
+   "id": "w8-0187",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330215"
+   ],
+   "right": [
+    "txn:t89eefb9e7c"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0188",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330268"
+   ],
+   "right": [
+    "txn:t7f3b7fe5a4"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0189",
+   "leg": "cash",
+   "type": "utilities",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0056"
+   ],
+   "pivot": [
+    "bank:B0056"
+   ]
+  },
+  {
+   "id": "w8-0190",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R77TNZN"
+   ],
+   "right": [
+    "txn:te5ede90147"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0191",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poJ8U1KES9C"
+   ],
+   "right": [
+    "bank:B0003"
+   ],
+   "amount": "229.72"
+  },
+  {
+   "id": "w8-0192",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330130"
+   ],
+   "right": [
+    "txn:t45eaf70648"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0193",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330144"
+   ],
+   "right": [
+    "txn:t58590ba744"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0194",
+   "leg": "cash",
+   "type": "payouts_grouped_with_ids",
+   "expect": "auto",
+   "left": [
+    "payout:poXSY2F4CCX",
+    "payout:poVC2VAYAYW"
+   ],
+   "right": [
+    "bank:B0035"
+   ],
+   "amount": "485.01"
+  },
+  {
+   "id": "w8-0195",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330109"
+   ],
+   "right": [
+    "txn:tecea7509eb"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0196",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330150"
+   ],
+   "right": [
+    "txn:td0ab33f6c1"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0197",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:po086RYDW3U"
+   ],
+   "right": [
+    "bank:B0081"
+   ],
+   "amount": "125.11"
+  },
+  {
+   "id": "w8-0198",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330267"
+   ],
+   "right": [
+    "txn:tdc255da517"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0199",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330187"
+   ],
+   "right": [
+    "txn:t42fd293f0e"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0200",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poYTKF9V2RM"
+   ],
+   "right": [
+    "bank:B0054"
+   ],
+   "amount": "376.15"
+  },
+  {
+   "id": "w8-0201",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330107"
+   ],
+   "right": [
+    "txn:t05797ab8ac"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0202",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330190"
+   ],
+   "right": [
+    "txn:t5194e1f623"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0203",
+   "leg": "payouts",
+   "type": "payout_one_row_without_id",
+   "expect": "auto",
+   "left": [
+    "txn:t366327698b",
+    "txn:tde32723106",
+    "txn:tb9ac99e70e"
+   ],
+   "right": [
+    "payout:poTQT38PLU6"
+   ],
+   "amount": "123.98"
+  },
+  {
+   "id": "w8-0204",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330203"
+   ],
+   "right": [
+    "txn:t6a67d8d73b"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0205",
+   "leg": "cash",
+   "type": "ads_not_billed_yet",
+   "expect": "open",
+   "left": [
+    "ad:pulse|2026-03-30|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:pulse|2026-03-30|EUR"
+   ]
+  },
+  {
+   "id": "w8-0206",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-01-05|USD",
+    "ad:orbit|2026-01-06|USD",
+    "ad:orbit|2026-01-07|USD",
+    "ad:orbit|2026-01-08|USD",
+    "ad:orbit|2026-01-09|USD",
+    "ad:orbit|2026-01-10|USD",
+    "ad:orbit|2026-01-11|USD"
+   ],
+   "right": [
+    "bank:B0027"
+   ],
+   "amount": "135.99"
+  },
+  {
+   "id": "w8-0207",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330194"
+   ],
+   "right": [
+    "txn:tfd6c1040a0"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0208",
+   "leg": "sales",
+   "type": "refund_partial_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RMP9UKY"
+   ],
+   "right": [
+    "txn:t13f81d32cc"
+   ],
+   "amount": "9.25"
+  },
+  {
+   "id": "w8-0209",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0037"
+   ],
+   "pivot": [
+    "bank:B0037"
+   ]
+  },
+  {
+   "id": "w8-0210",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-03-02|USD",
+    "ad:orbit|2026-03-03|USD",
+    "ad:orbit|2026-03-04|USD",
+    "ad:orbit|2026-03-05|USD",
+    "ad:orbit|2026-03-06|USD",
+    "ad:orbit|2026-03-07|USD",
+    "ad:orbit|2026-03-08|USD"
+   ],
+   "right": [
+    "bank:B0071"
+   ],
+   "amount": "146.08"
+  },
+  {
+   "id": "w8-0211",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330237"
+   ],
+   "right": [
+    "txn:tccbe495fba"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0212",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330145"
+   ],
+   "right": [
+    "txn:t74e44b44c0"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0213",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t74e44b44c0",
+    "txn:ta84c31802a",
+    "txn:t2ae597d73e",
+    "txn:td0ab33f6c1"
+   ],
+   "right": [
+    "payout:poVM46VD3EJ"
+   ],
+   "amount": "100.06"
+  },
+  {
+   "id": "w8-0214",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2026-03-11|EUR",
+    "ad:pulse|2026-03-12|EUR",
+    "ad:pulse|2026-03-13|EUR",
+    "ad:pulse|2026-03-14|EUR",
+    "ad:pulse|2026-03-15|EUR",
+    "ad:pulse|2026-03-16|EUR",
+    "ad:pulse|2026-03-17|EUR",
+    "ad:pulse|2026-03-18|EUR",
+    "ad:pulse|2026-03-19|EUR",
+    "ad:pulse|2026-03-20|EUR",
+    "ad:pulse|2026-03-21|EUR",
+    "ad:pulse|2026-03-22|EUR"
+   ],
+   "right": [
+    "bank:B0080"
+   ],
+   "amount": "303.97"
+  },
+  {
+   "id": "w8-0215",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tcbb4813894",
+    "txn:t59a06a0121"
+   ],
+   "right": [
+    "payout:poRK7YHLYEX"
+   ],
+   "amount": "117.82"
+  },
+  {
+   "id": "w8-0216",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330201"
+   ],
+   "right": [
+    "txn:t62bbce0da4"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0217",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0039"
+   ],
+   "amount": "4.00"
+  },
+  {
+   "id": "w8-0218",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t90c0854112",
+    "txn:tc66f22d17c",
+    "txn:t207d8e2639",
+    "txn:tf50ec27dce",
+    "txn:t55a6d534a1",
+    "txn:t85629a8e77",
+    "txn:t100dfee2ab"
+   ],
+   "right": [
+    "payout:poBXNXMX1GQ"
+   ],
+   "amount": "348.44"
+  },
+  {
+   "id": "w8-0219",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330171"
+   ],
+   "right": [
+    "txn:t4a151199de"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0220",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330246"
+   ],
+   "right": [
+    "txn:tb321198bb7"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0221",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t607e15633a",
+    "txn:td920410184",
+    "txn:t7f3b7fe5a4"
+   ],
+   "right": [
+    "payout:poSHXZ58AY7"
+   ],
+   "amount": "11.10"
+  },
+  {
+   "id": "w8-0222",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330106"
+   ],
+   "right": [
+    "txn:t493237f09e"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0223",
+   "leg": "cash",
+   "type": "payouts_grouped",
+   "expect": "auto",
+   "left": [
+    "payout:po5MZ2ZQN6V",
+    "payout:poFUNVADLMG"
+   ],
+   "right": [
+    "bank:B0072"
+   ],
+   "amount": "206.20"
+  },
+  {
+   "id": "w8-0224",
+   "leg": "sales",
+   "type": "refund_partial_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R532NWE"
+   ],
+   "right": [
+    "txn:ta6b3ab207f"
+   ],
+   "amount": "12.00"
+  },
+  {
+   "id": "w8-0225",
+   "leg": "cash",
+   "type": "ads_not_billed_yet",
+   "expect": "open",
+   "left": [
+    "ad:pulse|2026-03-26|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:pulse|2026-03-26|EUR"
+   ]
+  },
+  {
+   "id": "w8-0226",
+   "leg": "sales",
+   "type": "chargeback_lost",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:t4e10cb8e30"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0227",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330195"
+   ],
+   "right": [
+    "txn:tff8f361ca9"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0228",
+   "leg": "sales",
+   "type": "chargeback_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:tfa09a5f591"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0229",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330111"
+   ],
+   "right": [
+    "txn:t2d5c6c4c5f"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0230",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RMYYC1K"
+   ],
+   "right": [
+    "txn:t2d4badcacd"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0231",
+   "leg": "sales",
+   "type": "order_customer_only",
+   "expect": "auto",
+   "left": [
+    "order:330231"
+   ],
+   "right": [
+    "txn:te93b773f97"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0232",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:330148"
+   ],
+   "right": [],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0233",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:orbit|2026-02-09|USD",
+    "ad:orbit|2026-02-10|USD",
+    "ad:orbit|2026-02-11|USD",
+    "ad:orbit|2026-02-12|USD",
+    "ad:orbit|2026-02-13|USD",
+    "ad:orbit|2026-02-14|USD",
+    "ad:orbit|2026-02-15|USD"
+   ],
+   "right": [
+    "bank:B0055"
+   ],
+   "amount": "148.63"
+  },
+  {
+   "id": "w8-0234",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330113"
+   ],
+   "right": [
+    "txn:t59a06a0121"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0235",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330174"
+   ],
+   "right": [
+    "txn:t848f7993c2"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0236",
+   "leg": "sales",
+   "type": "chargeback_lost",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:t4abfa06226"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0237",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poJBJQB1Z8B"
+   ],
+   "right": [
+    "bank:B0001"
+   ],
+   "amount": "70.49"
+  },
+  {
+   "id": "w8-0238",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330102"
+   ],
+   "right": [
+    "txn:t0863c72670"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0239",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RA7GQZR"
+   ],
+   "right": [
+    "txn:t54498282cd"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0240",
+   "leg": "sales",
+   "type": "order_customer_only",
+   "expect": "auto",
+   "left": [
+    "order:330232"
+   ],
+   "right": [
+    "txn:t4216d2e6ef"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0241",
+   "leg": "cash",
+   "type": "ads_not_billed_yet",
+   "expect": "open",
+   "left": [
+    "ad:pulse|2026-03-25|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:pulse|2026-03-25|EUR"
+   ]
+  },
+  {
+   "id": "w8-0242",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t80a1faf32a",
+    "txn:t4ccf4cf074",
+    "txn:t0aac410038"
+   ],
+   "right": [
+    "payout:po6BPCRW74S"
+   ],
+   "amount": "116.40"
+  },
+  {
+   "id": "w8-0243",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tfc60066f70",
+    "txn:t30bdb5a579",
+    "txn:t4e10cb8e30",
+    "txn:t50fe77aae1",
+    "txn:tce2c694e24"
+   ],
+   "right": [
+    "payout:poBX8P7YP42"
+   ],
+   "amount": "8.42"
+  },
+  {
+   "id": "w8-0244",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:po2FRNJW4CH"
+   ],
+   "right": [
+    "bank:B0026"
+   ],
+   "amount": "267.19"
+  },
+  {
+   "id": "w8-0245",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330101"
+   ],
+   "right": [
+    "txn:taaf1356de9"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0246",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0051"
+   ],
+   "pivot": [
+    "bank:B0051"
+   ]
+  },
+  {
+   "id": "w8-0247",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330137"
+   ],
+   "right": [
+    "txn:ted1865ad2e"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0248",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330209"
+   ],
+   "right": [
+    "txn:t4245f12a57"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0249",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po85R5X9E07"
+   ],
+   "right": [
+    "bank:B0017"
+   ],
+   "amount": "106.38"
+  },
+  {
+   "id": "w8-0250",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tb9a1df3265"
+   ],
+   "right": [
+    "payout:po0Z4CDK6FV"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0251",
+   "leg": "cash",
+   "type": "ads_not_billed_yet",
+   "expect": "open",
+   "left": [
+    "ad:pulse|2026-03-27|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:pulse|2026-03-27|EUR"
+   ]
+  },
+  {
+   "id": "w8-0252",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tf3a756c15d",
+    "txn:tc30fd73207",
+    "txn:t7b0a018ea8",
+    "txn:t5bc9c3203d",
+    "txn:tcd510c7596",
+    "txn:tc31a19b42a"
+   ],
+   "right": [
+    "payout:po2FRNJW4CH"
+   ],
+   "amount": "267.19"
+  },
+  {
+   "id": "w8-0253",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330156"
+   ],
+   "right": [
+    "txn:t7b0a018ea8"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0254",
+   "leg": "cash",
+   "type": "payout_split_over_two_days",
+   "expect": "auto",
+   "left": [
+    "payout:poY9SX1MKY9"
+   ],
+   "right": [
+    "bank:B0005",
+    "bank:B0007"
+   ],
+   "amount": "118.20"
+  },
+  {
+   "id": "w8-0255",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330124"
+   ],
+   "right": [
+    "txn:t0f1ec09788"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0256",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RS4TP3N"
+   ],
+   "right": [
+    "txn:ta4684a17a2"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0257",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:330126"
+   ],
+   "right": [],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0258",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330129"
+   ],
+   "right": [
+    "txn:t9eb6ab622d"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0259",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t28b1c35e5b"
+   ],
+   "right": [
+    "payout:poCGS33KES4"
+   ],
+   "amount": "18.22"
+  },
+  {
+   "id": "w8-0260",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330127"
+   ],
+   "right": [
+    "txn:t250bcd6f9e"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0261",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330200"
+   ],
+   "right": [
+    "txn:tae88031074"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0262",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0084"
+   ],
+   "amount": "8.00"
+  },
+  {
+   "id": "w8-0263",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330260"
+   ],
+   "right": [
+    "txn:t28b1c35e5b"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0264",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2025-12-23|EUR",
+    "ad:pulse|2025-12-24|EUR",
+    "ad:pulse|2025-12-25|EUR",
+    "ad:pulse|2025-12-26|EUR",
+    "ad:pulse|2025-12-27|EUR",
+    "ad:pulse|2025-12-28|EUR",
+    "ad:pulse|2025-12-29|EUR",
+    "ad:pulse|2025-12-30|EUR",
+    "ad:pulse|2025-12-31|EUR",
+    "ad:pulse|2026-01-01|EUR",
+    "ad:pulse|2026-01-02|EUR",
+    "ad:pulse|2026-01-03|EUR",
+    "ad:pulse|2026-01-04|EUR",
+    "ad:pulse|2026-01-05|EUR",
+    "ad:pulse|2026-01-06|EUR"
+   ],
+   "right": [
+    "bank:B0023"
+   ],
+   "amount": "361.26"
+  },
+  {
+   "id": "w8-0265",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2026-01-07|EUR",
+    "ad:pulse|2026-01-08|EUR",
+    "ad:pulse|2026-01-09|EUR",
+    "ad:pulse|2026-01-10|EUR",
+    "ad:pulse|2026-01-11|EUR",
+    "ad:pulse|2026-01-12|EUR",
+    "ad:pulse|2026-01-13|EUR",
+    "ad:pulse|2026-01-14|EUR",
+    "ad:pulse|2026-01-15|EUR"
+   ],
+   "right": [
+    "bank:B0030"
+   ],
+   "amount": "260.37"
+  },
+  {
+   "id": "w8-0266",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330247"
+   ],
+   "right": [
+    "txn:ta636cfef17"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0267",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330118"
+   ],
+   "right": [
+    "txn:t88a0b6fc54"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0268",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poBXNXMX1GQ"
+   ],
+   "right": [
+    "bank:B0029"
+   ],
+   "amount": "348.44"
+  },
+  {
+   "id": "w8-0269",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tdf6d8c5d68",
+    "txn:t8b8d8bde02",
+    "txn:t58590ba744",
+    "txn:t40bf942bfe",
+    "txn:tc6e77d156b"
+   ],
+   "right": [
+    "payout:po2885BA6PT"
+   ],
+   "amount": "160.06"
+  },
+  {
+   "id": "w8-0270",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po98JAR2QYB"
+   ],
+   "right": [
+    "bank:B0036"
+   ],
+   "amount": "176.50"
+  },
+  {
+   "id": "w8-0271",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330172"
+   ],
+   "right": [
+    "txn:t7ba6a962e2"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0272",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tb321198bb7",
+    "txn:t9c320baf76"
+   ],
+   "right": [
+    "payout:poDW364PLW9"
+   ],
+   "amount": "141.84"
+  },
+  {
+   "id": "w8-0273",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330114"
+   ],
+   "right": [
+    "txn:t366327698b"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0274",
+   "leg": "sales",
+   "type": "order_customer_only",
+   "expect": "auto",
+   "left": [
+    "order:330239"
+   ],
+   "right": [
+    "txn:t766a752c3a"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0275",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330123"
+   ],
+   "right": [
+    "txn:t08b90486fa"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0276",
+   "leg": "payouts",
+   "type": "payout_one_row_without_id",
+   "expect": "auto",
+   "left": [
+    "txn:t350112a628",
+    "txn:t3f51b730ac",
+    "txn:tf10d12f88a"
+   ],
+   "right": [
+    "payout:poJH7QCYQNF"
+   ],
+   "amount": "142.69"
+  },
+  {
+   "id": "w8-0277",
+   "leg": "sales",
+   "type": "refund_partial_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R2Q5831"
+   ],
+   "right": [
+    "txn:t35285ec878"
+   ],
+   "amount": "18.00"
+  },
+  {
+   "id": "w8-0278",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poN317RSVS4"
+   ],
+   "right": [
+    "bank:B0016"
+   ],
+   "amount": "111.90"
+  },
+  {
+   "id": "w8-0279",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330166"
+   ],
+   "right": [
+    "txn:t60262bbcc5"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0280",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330211"
+   ],
+   "right": [
+    "txn:t81233a16e8"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0281",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330116"
+   ],
+   "right": [
+    "txn:t65f4c2f56b"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0282",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330216"
+   ],
+   "right": [
+    "txn:t01554660fe"
+   ],
+   "amount": "144.00"
+  },
+  {
+   "id": "w8-0283",
+   "leg": "sales",
+   "type": "shop_refund_larger_than_order",
+   "expect": "ask",
+   "left": [
+    "shop_refund:R5WTKTD"
+   ],
+   "right": [
+    "txn:t33ce079f90"
+   ],
+   "pivot": [
+    "txn:t33ce079f90"
+   ]
+  },
+  {
+   "id": "w8-0284",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po9U39U5RE1"
+   ],
+   "right": [
+    "bank:B0064"
+   ],
+   "amount": "297.13"
+  },
+  {
+   "id": "w8-0285",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poVM46VD3EJ"
+   ],
+   "right": [
+    "bank:B0024"
+   ],
+   "amount": "100.06"
+  },
+  {
+   "id": "w8-0286",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330255"
+   ],
+   "right": [
+    "txn:t73c926ae5b"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0287",
+   "leg": "cash",
+   "type": "utilities",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0031"
+   ],
+   "pivot": [
+    "bank:B0031"
+   ]
+  },
+  {
+   "id": "w8-0288",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RZRTC0E"
+   ],
+   "right": [
+    "txn:ta5f9919f82"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0289",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330251"
+   ],
+   "right": [
+    "txn:tea4935ad52"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0290",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330178"
+   ],
+   "right": [
+    "txn:t44f6a5f887"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0291",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poLBK7JADX4"
+   ],
+   "right": [
+    "bank:B0045"
+   ],
+   "amount": "158.62"
+  },
+  {
+   "id": "w8-0292",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330236"
+   ],
+   "right": [
+    "txn:t1f7457b86f"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0293",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poBX8P7YP42"
+   ],
+   "right": [
+    "bank:B0078"
+   ],
+   "amount": "8.42"
+  },
+  {
+   "id": "w8-0294",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t11a937559e",
+    "txn:t4245f12a57",
+    "txn:t341ec3488e"
+   ],
+   "right": [
+    "payout:po0MB9350TM"
+   ],
+   "amount": "124.60"
+  },
+  {
+   "id": "w8-0295",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330146"
+   ],
+   "right": [
+    "txn:ta84c31802a"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0296",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330112"
+   ],
+   "right": [
+    "txn:tcbb4813894"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0297",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330153"
+   ],
+   "right": [
+    "txn:tf3a756c15d"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0298",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:t4ccf4cf074"
+   ],
+   "amount": "120.00"
+  },
+  {
+   "id": "w8-0299",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330152"
+   ],
+   "right": [
+    "txn:tc6e77d156b"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0300",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:INV-2026-5505"
+   ],
+   "right": [
+    "bank:B0077"
+   ],
+   "amount": "3761.93"
+  },
+  {
+   "id": "w8-0301",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330204"
+   ],
+   "right": [
+    "txn:te2d4255325"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0302",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po9KL8B9U1K"
+   ],
+   "right": [
+    "bank:B0057"
+   ],
+   "amount": "18.22"
+  },
+  {
+   "id": "w8-0303",
+   "leg": "payouts",
+   "type": "payout_negative",
+   "expect": "auto",
+   "left": [
+    "txn:tfd6c1040a0",
+    "txn:tff8f361ca9",
+    "txn:t1468d1c8ac",
+    "txn:tae88031074",
+    "txn:t04bba4348d",
+    "txn:t62bbce0da4",
+    "txn:t5e6579b44b",
+    "txn:t7787885e90",
+    "txn:ta4684a17a2",
+    "txn:t020af3689b",
+    "txn:t2c4aa8548e",
+    "txn:ta2e52dedf2",
+    "txn:t093e18c1d3",
+    "txn:tb1068266fc",
+    "txn:t3dc78f1fe3",
+    "txn:ta5f9919f82",
+    "txn:t0dca4ed2d2"
+   ],
+   "right": [
+    "payout:poHW2MZB3CB"
+   ],
+   "amount": "347.08"
+  },
+  {
+   "id": "w8-0304",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330117"
+   ],
+   "right": [
+    "txn:tb9ac99e70e"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0305",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RYJ67WG"
+   ],
+   "right": [
+    "txn:t093e18c1d3"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0306",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330110"
+   ],
+   "right": [
+    "txn:tc72a217114"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0307",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t65f4c2f56b",
+    "txn:t88a0b6fc54",
+    "txn:t4fd8e4656a"
+   ],
+   "right": [
+    "payout:poYXW61K139"
+   ],
+   "amount": "130.02"
+  },
+  {
+   "id": "w8-0308",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t45eaf70648",
+    "txn:td45a6e6b09",
+    "txn:tec96e66b4d",
+    "txn:tb0bb1085e2"
+   ],
+   "right": [
+    "payout:poN317RSVS4"
+   ],
+   "amount": "111.90"
+  },
+  {
+   "id": "w8-0309",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330242"
+   ],
+   "right": [
+    "txn:t1547e53b36"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0310",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330157"
+   ],
+   "right": [
+    "txn:t5bc9c3203d"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0311",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330196"
+   ],
+   "right": [
+    "txn:t573ef3c531"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0312",
+   "leg": "sales",
+   "type": "refund_partial_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RFPR5N4"
+   ],
+   "right": [
+    "txn:t71e1296118"
+   ],
+   "amount": "12.00"
+  },
+  {
+   "id": "w8-0313",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330269"
+   ],
+   "right": [
+    "txn:td1632c387b"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0314",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330199"
+   ],
+   "right": [
+    "txn:t1468d1c8ac"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0315",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330143"
+   ],
+   "right": [
+    "txn:t8d145e7f6f"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0316",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330244"
+   ],
+   "right": [
+    "txn:t3127aec054"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0317",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:te93b773f97",
+    "txn:t4216d2e6ef",
+    "txn:tb3d74c1b38",
+    "txn:t58e654d9d7",
+    "txn:t52617cc070",
+    "txn:tccbe495fba",
+    "txn:t766a752c3a",
+    "txn:tef56a02b8c",
+    "txn:t1547e53b36",
+    "txn:te49cc5e5c7",
+    "txn:t3127aec054",
+    "txn:t35ee47e844"
+   ],
+   "right": [
+    "payout:poQVEH9NE38"
+   ],
+   "amount": "533.88"
+  },
+  {
+   "id": "w8-0318",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330162"
+   ],
+   "right": [
+    "txn:t479366bd5d"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0319",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330208"
+   ],
+   "right": [
+    "txn:t11a937559e"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0320",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330265"
+   ],
+   "right": [
+    "txn:tce2c694e24"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0321",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R047BGF"
+   ],
+   "right": [
+    "txn:t932d4db23c"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0322",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330105"
+   ],
+   "right": [
+    "txn:t93758be76d"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0323",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:te1e4285cbb",
+    "txn:ted22851731",
+    "txn:te0127b9fcf",
+    "txn:t44f6a5f887",
+    "txn:tf501107e9d"
+   ],
+   "right": [
+    "payout:poBKTP0E6J5"
+   ],
+   "amount": "84.56"
+  },
+  {
+   "id": "w8-0324",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330133"
+   ],
+   "right": [
+    "txn:tec96e66b4d"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0325",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poDW364PLW9"
+   ],
+   "right": [
+    "bank:B0069"
+   ],
+   "amount": "141.84"
+  },
+  {
+   "id": "w8-0326",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330169"
+   ],
+   "right": [
+    "txn:t100dfee2ab"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0327",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t5194e1f623",
+    "txn:t9c486a22a9",
+    "txn:t57e280c27b",
+    "txn:taabd7aabaa"
+   ],
+   "right": [
+    "payout:poLBK7JADX4"
+   ],
+   "amount": "158.62"
+  },
+  {
+   "id": "w8-0328",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330238"
+   ],
+   "right": [
+    "txn:t519770645f"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0329",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0004"
+   ],
+   "pivot": [
+    "bank:B0004"
+   ]
+  },
+  {
+   "id": "w8-0330",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330214"
+   ],
+   "right": [
+    "txn:t8899da9fea"
+   ],
+   "amount": "36.00"
+  },
+  {
+   "id": "w8-0331",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po6CUQT3VBZ"
+   ],
+   "right": [
+    "bank:B0018"
+   ],
+   "amount": "59.39"
+  },
+  {
+   "id": "w8-0332",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RAYLDB6"
+   ],
+   "right": [
+    "txn:t8aac15fe66"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0333",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330183"
+   ],
+   "right": [
+    "txn:t4a726ff6a1"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0334",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t136e6d35bc",
+    "txn:t6fa7dab6c5",
+    "txn:tc6b2812879",
+    "txn:tf92fcc3b51",
+    "txn:t4a151199de",
+    "txn:t7ba6a962e2",
+    "txn:t10c61e2571",
+    "txn:t848f7993c2",
+    "txn:t33ce079f90",
+    "txn:t768d472514"
+   ],
+   "right": [
+    "payout:poXSY2F4CCX"
+   ],
+   "amount": "473.12"
+  },
+  {
+   "id": "w8-0335",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330225"
+   ],
+   "right": [
+    "txn:t53c5cfd23c"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0336",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330252"
+   ],
+   "right": [
+    "txn:tadacf3f364"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0337",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tea4935ad52",
+    "txn:tadacf3f364",
+    "txn:t424c4e1184",
+    "txn:t35f9bcbc64",
+    "txn:t73c926ae5b"
+   ],
+   "right": [
+    "payout:poFUNVADLMG"
+   ],
+   "amount": "171.09"
+  },
+  {
+   "id": "w8-0338",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RWJCYEB"
+   ],
+   "right": [
+    "txn:t7787885e90"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0339",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R5WJ13Q"
+   ],
+   "right": [
+    "txn:t2c4aa8548e"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0340",
+   "leg": "cash",
+   "type": "ads_irregular_period",
+   "expect": "auto",
+   "left": [
+    "ad:pulse|2026-02-10|EUR",
+    "ad:pulse|2026-02-11|EUR",
+    "ad:pulse|2026-02-12|EUR",
+    "ad:pulse|2026-02-13|EUR",
+    "ad:pulse|2026-02-14|EUR",
+    "ad:pulse|2026-02-15|EUR",
+    "ad:pulse|2026-02-16|EUR",
+    "ad:pulse|2026-02-17|EUR",
+    "ad:pulse|2026-02-18|EUR",
+    "ad:pulse|2026-02-19|EUR",
+    "ad:pulse|2026-02-20|EUR",
+    "ad:pulse|2026-02-21|EUR",
+    "ad:pulse|2026-02-22|EUR"
+   ],
+   "right": [
+    "bank:B0059"
+   ],
+   "amount": "316.71"
+  },
+  {
+   "id": "w8-0341",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t92e381fc97"
+   ],
+   "right": [
+    "payout:po5MZ2ZQN6V"
+   ],
+   "amount": "35.11"
+  },
+  {
+   "id": "w8-0342",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330228"
+   ],
+   "right": [
+    "txn:t55c1ddfe1f"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0343",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po0Z4CDK6FV"
+   ],
+   "right": [
+    "bank:B0085"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0344",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330173"
+   ],
+   "right": [
+    "txn:t10c61e2571"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0345",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330176"
+   ],
+   "right": [
+    "txn:te0127b9fcf"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0346",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330115"
+   ],
+   "right": [
+    "txn:tde32723106"
+   ],
+   "amount": "18.50"
+  },
+  {
+   "id": "w8-0347",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330139"
+   ],
+   "right": [
+    "txn:t5f15be520c"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0348",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330248"
+   ],
+   "right": [
+    "txn:t7dcffc25c3"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0349",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:po0A669B4MV"
+   ],
+   "right": [
+    "bank:B0068"
+   ],
+   "amount": "64.80"
+  },
+  {
+   "id": "w8-0350",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330257"
+   ],
+   "right": [
+    "txn:t80a1faf32a"
+   ],
+   "amount": "120.00"
+  },
+  {
+   "id": "w8-0351",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poHEGYB71HL"
+   ],
+   "right": [
+    "bank:B0041"
+   ],
+   "amount": "256.18"
+  },
+  {
+   "id": "w8-0352",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poZRYG05NAF"
+   ],
+   "right": [
+    "bank:B0046"
+   ],
+   "amount": "57.62"
+  },
+  {
+   "id": "w8-0353",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RZU1041"
+   ],
+   "right": [
+    "txn:t55cb36dcc3"
+   ],
+   "amount": "72.00"
+  },
+  {
+   "id": "w8-0354",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330104"
+   ],
+   "right": [
+    "txn:t414729014a"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0355",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0025"
+   ],
+   "pivot": [
+    "bank:B0025"
+   ]
+  },
+  {
+   "id": "w8-0356",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t89eefb9e7c",
+    "txn:t01554660fe",
+    "txn:t39ca781175",
+    "txn:t6930ca280f",
+    "txn:t12815c7a7c"
+   ],
+   "right": [
+    "payout:poYTKF9V2RM"
+   ],
+   "amount": "376.15"
+  },
+  {
+   "id": "w8-0357",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t572a8e9622"
+   ],
+   "right": [
+    "payout:po9KL8B9U1K"
+   ],
+   "amount": "18.22"
+  },
+  {
+   "id": "w8-0358",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poA7884ACG3"
+   ],
+   "right": [
+    "bank:B0009"
+   ],
+   "amount": "23.41"
+  },
+  {
+   "id": "w8-0359",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:330224"
+   ],
+   "right": [
+    "txn:t82cb2bf5aa"
+   ],
+   "amount": "24.00"
+  },
+  {
+   "id": "w8-0360",
+   "leg": "sales",
+   "type": "refund_later_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RG2UVQ1"
+   ],
+   "right": [
+    "txn:t3dc78f1fe3"
+   ],
+   "amount": "48.00"
+  },
+  {
+   "id": "w8-0361",
+   "leg": "cash",
+   "type": "ads_not_billed_yet",
+   "expect": "open",
+   "left": [
+    "ad:pulse|2026-03-23|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:pulse|2026-03-23|EUR"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "w1-0014": {
+  "code": "payout_gap",
+  "type": "payout_unexplained_difference",
+  "reason": "The rows sum to 120.00 more than the payout and no row explains it: a reserve, a missing row or a correction would all fit."
+ },
+ "w1-0082": {
+  "code": "cancelled_charged",
+  "type": "cancelled_order_was_charged",
+  "reason": "The order is cancelled, its card was charged and nothing was given back."
+ },
+ "w1-0153": {
+  "code": "gap_unlisted",
+  "type": "payout_short_unlisted",
+  "reason": "The line is 23.17 short of the payout and no known charge is 23.17."
+ },
+ "w1-0163": {
+  "code": "interchangeable_txns",
+  "type": "same_customer_same_amount_twice",
+  "reason": "One customer, two equal orders, two equal charges within minutes, no order number."
+ },
+ "w1-0216": {
+  "code": "amount_differs",
+  "type": "charge_differs_from_order",
+  "reason": "The order says 59.00, the charge 49.50: a voucher, a price change or an error."
+ },
+ "w1-0309": {
+  "code": "amount_differs",
+  "type": "refund_amounts_disagree",
+  "reason": "Shop refunded 12.00, processor returned 14.00 on the same order."
+ },
+ "w1-0322": {
+  "code": "interchangeable_txns",
+  "type": "equal_subscriptions_no_reference",
+  "reason": "Three orders and three charges of the same amount a few minutes apart, no order number and no customer on the charges: any pairing fits."
+ }
+}

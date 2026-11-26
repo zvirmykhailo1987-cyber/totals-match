@@ -1,0 +1,890 @@
+{
+ "folder": "w7_exporter",
+ "rows": 640,
+ "rejected_rows": {},
+ "ties": true,
+ "proof": {
+  "sales": {
+   "difference": "0.00",
+   "leak": "0.00"
+  },
+  "payouts": {
+   "difference": "0.00",
+   "leak": "0.00"
+  },
+  "cash": {
+   "difference": "0.00",
+   "leak": "0.00"
+  }
+ },
+ "components_eur": {
+  "fx_difference": "423.15",
+  "processor_fee": "236.09",
+  "bank_charge": "92.50",
+  "bank_fee": "9.90"
+ },
+ "engine": {
+  "auto_matches": 147,
+  "wrong_auto_matches": {
+   "k": 0,
+   "n": 147,
+   "rate": 0.0,
+   "ci": [
+    0.0,
+    0.0255
+   ]
+  },
+  "wrong_auto_unknowable": 0,
+  "wrong_auto_money_eur": "0.00",
+  "wrong_auto_on_ambiguous": 0,
+  "precision": {
+   "k": 147,
+   "n": 147,
+   "rate": 1.0,
+   "ci": [
+    0.9745,
+    1.0
+   ]
+  },
+  "recall": {
+   "k": 147,
+   "n": 155,
+   "rate": 0.9484,
+   "ci": [
+    0.9015,
+    0.9736
+   ]
+  },
+  "ambiguous_cases": 6,
+  "ambiguous_asked": {
+   "k": 6,
+   "n": 6,
+   "rate": 1.0,
+   "ci": [
+    0.6097,
+    1.0
+   ]
+  },
+  "questions": 8,
+  "questions_needed": {
+   "k": 6,
+   "n": 8,
+   "rate": 0.75,
+   "ci": [
+    0.4093,
+    0.9285
+   ]
+  },
+  "bank_eur_unexplained": "10049.35",
+  "bank_eur_moved": "225113.11",
+  "by_type": {
+   "ads_month_fx": {
+    "expect": "auto",
+    "cases": 4,
+    "right": 4,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci": [
+      0.5101,
+      1.0
+     ]
+    },
+    "auto_matches": 4,
+    "precision": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci": [
+      0.5101,
+      1.0
+     ]
+    }
+   },
+   "bank_fee": {
+    "expect": "auto",
+    "cases": 6,
+    "right": 1,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 5,
+    "recall": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.1667,
+     "ci": [
+      0.0301,
+      0.5635
+     ]
+    },
+    "auto_matches": 1,
+    "precision": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    }
+   },
+   "invoice_exact": {
+    "expect": "auto",
+    "cases": 24,
+    "right": 24,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0,
+     "ci": [
+      0.862,
+      1.0
+     ]
+    },
+    "auto_matches": 24,
+    "precision": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0,
+     "ci": [
+      0.862,
+      1.0
+     ]
+    }
+   },
+   "invoice_fx_and_charge": {
+    "expect": "auto",
+    "cases": 1,
+    "right": 1,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 1,
+    "precision": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    }
+   },
+   "invoice_fx_bank_rate": {
+    "expect": "auto",
+    "cases": 36,
+    "right": 36,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 36,
+     "n": 36,
+     "rate": 1.0,
+     "ci": [
+      0.9036,
+      1.0
+     ]
+    },
+    "auto_matches": 36,
+    "precision": {
+     "k": 36,
+     "n": 36,
+     "rate": 1.0,
+     "ci": [
+      0.9036,
+      1.0
+     ]
+    }
+   },
+   "invoice_fx_far_off": {
+    "expect": "ask",
+    "cases": 3,
+    "right": 3,
+    "asked": 3,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "ci": [
+      0.4385,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "invoice_fx_rounded_by_bank": {
+    "expect": "auto",
+    "cases": 1,
+    "right": 1,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 1,
+    "precision": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    }
+   },
+   "invoice_fx_two_fit": {
+    "expect": "ask",
+    "cases": 1,
+    "right": 1,
+    "asked": 1,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "invoice_less_listed_bank_charge": {
+    "expect": "auto",
+    "cases": 4,
+    "right": 4,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci": [
+      0.5101,
+      1.0
+     ]
+    },
+    "auto_matches": 4,
+    "precision": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci": [
+      0.5101,
+      1.0
+     ]
+    }
+   },
+   "invoice_other_script": {
+    "expect": "auto",
+    "cases": 3,
+    "right": 3,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "ci": [
+      0.4385,
+      1.0
+     ]
+    },
+    "auto_matches": 3,
+    "precision": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "ci": [
+      0.4385,
+      1.0
+     ]
+    }
+   },
+   "invoice_own_currency_account": {
+    "expect": "auto",
+    "cases": 3,
+    "right": 3,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "ci": [
+      0.4385,
+      1.0
+     ]
+    },
+    "auto_matches": 3,
+    "precision": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "ci": [
+      0.4385,
+      1.0
+     ]
+    }
+   },
+   "invoice_short_unlisted": {
+    "expect": "ask",
+    "cases": 1,
+    "right": 1,
+    "asked": 1,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "invoice_unpaid": {
+    "expect": "open",
+    "cases": 2,
+    "right": 2,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0,
+     "ci": [
+      0.3424,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "order_exact": {
+    "expect": "auto",
+    "cases": 15,
+    "right": 15,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 15,
+     "n": 15,
+     "rate": 1.0,
+     "ci": [
+      0.7961,
+      1.0
+     ]
+    },
+    "auto_matches": 15,
+    "precision": {
+     "k": 15,
+     "n": 15,
+     "rate": 1.0,
+     "ci": [
+      0.7961,
+      1.0
+     ]
+    }
+   },
+   "order_foreign_currency": {
+    "expect": "auto",
+    "cases": 23,
+    "right": 23,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 23,
+     "n": 23,
+     "rate": 1.0,
+     "ci": [
+      0.8569,
+      1.0
+     ]
+    },
+    "auto_matches": 23,
+    "precision": {
+     "k": 23,
+     "n": 23,
+     "rate": 1.0,
+     "ci": [
+      0.8569,
+      1.0
+     ]
+    }
+   },
+   "own_transfer": {
+    "expect": "auto",
+    "cases": 1,
+    "right": 0,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 1,
+    "recall": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.7935
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "payout_amount_and_name": {
+    "expect": "auto",
+    "cases": 4,
+    "right": 4,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci": [
+      0.5101,
+      1.0
+     ]
+    },
+    "auto_matches": 4,
+    "precision": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci": [
+      0.5101,
+      1.0
+     ]
+    }
+   },
+   "payout_exact": {
+    "expect": "auto",
+    "cases": 16,
+    "right": 16,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "ci": [
+      0.8064,
+      1.0
+     ]
+    },
+    "auto_matches": 16,
+    "precision": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "ci": [
+      0.8064,
+      1.0
+     ]
+    }
+   },
+   "payout_less_listed_bank_charge": {
+    "expect": "auto",
+    "cases": 1,
+    "right": 1,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 1,
+    "precision": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    }
+   },
+   "payout_split_over_two_days": {
+    "expect": "auto",
+    "cases": 1,
+    "right": 1,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 1,
+    "precision": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    }
+   },
+   "payout_with_id": {
+    "expect": "auto",
+    "cases": 8,
+    "right": 8,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci": [
+      0.6756,
+      1.0
+     ]
+    },
+    "auto_matches": 8,
+    "precision": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci": [
+      0.6756,
+      1.0
+     ]
+    }
+   },
+   "payouts_grouped": {
+    "expect": "auto",
+    "cases": 1,
+    "right": 1,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 1,
+    "precision": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    }
+   },
+   "rent": {
+    "expect": "open",
+    "cases": 5,
+    "right": 5,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci": [
+      0.5655,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "salary": {
+    "expect": "open",
+    "cases": 10,
+    "right": 10,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "ci": [
+      0.7225,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "several_invoices_fx_listed": {
+    "expect": "auto",
+    "cases": 2,
+    "right": 0,
+    "asked": 2,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.6576
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "tax": {
+    "expect": "open",
+    "cases": 5,
+    "right": 5,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci": [
+      0.5655,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "usd_invoice_paid_same_number_in_eur": {
+    "expect": "ask",
+    "cases": 1,
+    "right": 1,
+    "asked": 1,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "utilities": {
+    "expect": "open",
+    "cases": 5,
+    "right": 5,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci": [
+      0.5655,
+      1.0
+     ]
+    },
+    "auto_matches": 0,
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "ci": null
+    }
+   },
+   "wrong_number_exists_nowhere": {
+    "expect": "auto",
+    "cases": 1,
+    "right": 1,
+    "asked": 0,
+    "wrong": 0,
+    "missed": 0,
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "auto_matches": 1,
+    "precision": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    }
+   }
+  },
+  "wrong_examples": []
+ },
+ "naive": {
+  "auto_matches": 97,
+  "wrong_auto_matches": {
+   "k": 0,
+   "n": 97,
+   "rate": 0.0,
+   "ci": [
+    0.0,
+    0.0381
+   ]
+  },
+  "wrong_auto_unknowable": 0,
+  "wrong_auto_money_eur": "0.00",
+  "wrong_auto_on_ambiguous": 0,
+  "precision": {
+   "k": 97,
+   "n": 97,
+   "rate": 1.0,
+   "ci": [
+    0.9619,
+    1.0
+   ]
+  },
+  "recall": {
+   "k": 97,
+   "n": 155,
+   "rate": 0.6258,
+   "ci": [
+    0.5474,
+    0.6981
+   ]
+  },
+  "ambiguous_cases": 6,
+  "ambiguous_asked": {
+   "k": 0,
+   "n": 6,
+   "rate": 0.0,
+   "ci": [
+    0.0,
+    0.3903
+   ]
+  },
+  "questions": 0,
+  "questions_needed": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "ci": null
+  },
+  "bank_eur_unexplained": "129595.31",
+  "bank_eur_moved": "225113.11"
+ },
+ "seconds": {
+  "engine_s": 0.88,
+  "naive_s": 0.172
+ }
+}

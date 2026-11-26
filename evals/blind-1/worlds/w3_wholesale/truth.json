@@ -1,0 +1,4254 @@
+{
+ "cases": [
+  {
+   "id": "w3-0001",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4415"
+   ],
+   "right": [
+    "bank:B0026"
+   ],
+   "amount": "1459.87"
+  },
+  {
+   "id": "w3-0002",
+   "leg": "cash",
+   "type": "paid_in_instalments",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4424"
+   ],
+   "right": [
+    "bank:B0016",
+    "bank:B0050",
+    "bank:B0089"
+   ],
+   "amount": "4201.17"
+  },
+  {
+   "id": "w3-0003",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880413"
+   ],
+   "right": [
+    "invoice:RE-26-4491"
+   ],
+   "amount": "1261.26"
+  },
+  {
+   "id": "w3-0004",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4440"
+   ],
+   "right": [
+    "bank:B0040"
+   ],
+   "amount": "3574.10"
+  },
+  {
+   "id": "w3-0005",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880352"
+   ],
+   "right": [
+    "invoice:RE-26-4447"
+   ],
+   "amount": "438.14"
+  },
+  {
+   "id": "w3-0006",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880462"
+   ],
+   "right": [
+    "txn:t46efeca7f8"
+   ],
+   "amount": "70.34"
+  },
+  {
+   "id": "w3-0007",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:po45P4H05HQ"
+   ],
+   "right": [
+    "bank:B0084"
+   ],
+   "amount": "219.99"
+  },
+  {
+   "id": "w3-0008",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tdc9514286b"
+   ],
+   "right": [
+    "payout:poT0JHG3A9S"
+   ],
+   "amount": "136.59"
+  },
+  {
+   "id": "w3-0009",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880436"
+   ],
+   "right": [
+    "txn:t94b48bfd09"
+   ],
+   "amount": "36.61"
+  },
+  {
+   "id": "w3-0010",
+   "leg": "sales",
+   "type": "shop_refund_as_credit_note",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RTATS8G"
+   ],
+   "right": [
+    "invoice:GS-26-4495"
+   ],
+   "amount": "119.84"
+  },
+  {
+   "id": "w3-0011",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880334"
+   ],
+   "right": [
+    "invoice:RE-26-4427"
+   ],
+   "amount": "636.84"
+  },
+  {
+   "id": "w3-0012",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poKVBJLYV3K"
+   ],
+   "right": [
+    "bank:B0018"
+   ],
+   "amount": "457.17"
+  },
+  {
+   "id": "w3-0013",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880452"
+   ],
+   "right": [
+    "txn:tacfb8d4e0a"
+   ],
+   "amount": "48.53"
+  },
+  {
+   "id": "w3-0014",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4486"
+   ],
+   "right": [
+    "bank:B0059"
+   ],
+   "amount": "1134.84"
+  },
+  {
+   "id": "w3-0015",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880449"
+   ],
+   "right": [
+    "txn:td90f6df32d"
+   ],
+   "amount": "87.11"
+  },
+  {
+   "id": "w3-0016",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880395"
+   ],
+   "right": [
+    "invoice:RE-26-4476"
+   ],
+   "amount": "4717.87"
+  },
+  {
+   "id": "w3-0017",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880399"
+   ],
+   "right": [
+    "invoice:RE-26-4479"
+   ],
+   "amount": "3814.66"
+  },
+  {
+   "id": "w3-0018",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880439"
+   ],
+   "right": [
+    "invoice:RE-26-4519"
+   ],
+   "amount": "2170.86"
+  },
+  {
+   "id": "w3-0019",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4514"
+   ],
+   "right": [
+    "bank:B0121"
+   ],
+   "amount": "3411.84"
+  },
+  {
+   "id": "w3-0020",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880401"
+   ],
+   "right": [
+    "txn:t5e81d86c54"
+   ],
+   "amount": "59.36"
+  },
+  {
+   "id": "w3-0021",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4453"
+   ],
+   "right": [
+    "bank:B0070"
+   ],
+   "amount": "1804.51"
+  },
+  {
+   "id": "w3-0022",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0139"
+   ],
+   "pivot": [
+    "bank:B0139"
+   ]
+  },
+  {
+   "id": "w3-0023",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880426"
+   ],
+   "right": [
+    "invoice:RE-26-4507"
+   ],
+   "amount": "3615.22"
+  },
+  {
+   "id": "w3-0024",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0124"
+   ],
+   "pivot": [
+    "bank:B0124"
+   ]
+  },
+  {
+   "id": "w3-0025",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880324"
+   ],
+   "right": [
+    "invoice:RE-26-4421"
+   ],
+   "amount": "3301.50"
+  },
+  {
+   "id": "w3-0026",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poT0JHG3A9S"
+   ],
+   "right": [
+    "bank:B0135"
+   ],
+   "amount": "136.59"
+  },
+  {
+   "id": "w3-0027",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0081"
+   ],
+   "pivot": [
+    "bank:B0081"
+   ]
+  },
+  {
+   "id": "w3-0028",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880403"
+   ],
+   "right": [
+    "invoice:RE-26-4484"
+   ],
+   "amount": "2399.11"
+  },
+  {
+   "id": "w3-0029",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4491"
+   ],
+   "right": [
+    "bank:B0086"
+   ],
+   "amount": "1261.26"
+  },
+  {
+   "id": "w3-0030",
+   "leg": "cash",
+   "type": "cash_discount_too_late",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-26-4431"
+   ],
+   "right": [
+    "bank:B0058"
+   ],
+   "pivot": [
+    "bank:B0058"
+   ]
+  },
+  {
+   "id": "w3-0031",
+   "leg": "sales",
+   "type": "order_not_invoiced_yet",
+   "expect": "open",
+   "left": [
+    "order:880463"
+   ],
+   "right": [],
+   "pivot": [
+    "order:880463"
+   ]
+  },
+  {
+   "id": "w3-0032",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poDB8UDXCRP"
+   ],
+   "right": [
+    "bank:B0138"
+   ],
+   "amount": "93.80"
+  },
+  {
+   "id": "w3-0033",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4490"
+   ],
+   "right": [
+    "bank:B0105"
+   ],
+   "amount": "1400.50"
+  },
+  {
+   "id": "w3-0034",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880421"
+   ],
+   "right": [
+    "invoice:RE-26-4503"
+   ],
+   "amount": "1193.92"
+  },
+  {
+   "id": "w3-0035",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0114"
+   ],
+   "pivot": [
+    "bank:B0114"
+   ]
+  },
+  {
+   "id": "w3-0036",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4450"
+   ],
+   "right": [
+    "bank:B0020"
+   ],
+   "amount": "2735.67"
+  },
+  {
+   "id": "w3-0037",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4522"
+   ],
+   "right": [
+    "bank:B0104"
+   ],
+   "amount": "3705.38"
+  },
+  {
+   "id": "w3-0038",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880417"
+   ],
+   "right": [
+    "invoice:RE-26-4499"
+   ],
+   "amount": "672.67"
+  },
+  {
+   "id": "w3-0039",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880416"
+   ],
+   "right": [
+    "invoice:RE-26-4492"
+   ],
+   "amount": "2841.00"
+  },
+  {
+   "id": "w3-0040",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880351"
+   ],
+   "right": [
+    "invoice:RE-26-4441"
+   ],
+   "amount": "334.83"
+  },
+  {
+   "id": "w3-0041",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4520"
+   ],
+   "right": [
+    "bank:B0110"
+   ],
+   "amount": "2986.12"
+  },
+  {
+   "id": "w3-0042",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4489"
+   ],
+   "right": [
+    "bank:B0108"
+   ],
+   "amount": "3996.21"
+  },
+  {
+   "id": "w3-0043",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poWBHQ9KPKE"
+   ],
+   "right": [
+    "bank:B0005"
+   ],
+   "amount": "69.54"
+  },
+  {
+   "id": "w3-0044",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po1QLG35S3K"
+   ],
+   "right": [
+    "bank:B0125"
+   ],
+   "amount": "293.72"
+  },
+  {
+   "id": "w3-0045",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880447"
+   ],
+   "right": [
+    "txn:tca783f4639"
+   ],
+   "amount": "138.97"
+  },
+  {
+   "id": "w3-0046",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0087"
+   ],
+   "amount": "11.05"
+  },
+  {
+   "id": "w3-0047",
+   "leg": "cash",
+   "type": "several_invoices_unlisted_one_fit",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4461",
+    "invoice:RE-26-4466"
+   ],
+   "right": [
+    "bank:B0075"
+   ],
+   "amount": "1402.62"
+  },
+  {
+   "id": "w3-0048",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880441"
+   ],
+   "right": [
+    "invoice:RE-26-4520"
+   ],
+   "amount": "2986.12"
+  },
+  {
+   "id": "w3-0049",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880359"
+   ],
+   "right": [
+    "txn:tae6a914639"
+   ],
+   "amount": "150.19"
+  },
+  {
+   "id": "w3-0050",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880419"
+   ],
+   "right": [
+    "invoice:RE-26-4504"
+   ],
+   "amount": "1681.30"
+  },
+  {
+   "id": "w3-0051",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poEJD85B49R"
+   ],
+   "right": [
+    "bank:B0132"
+   ],
+   "amount": "147.73"
+  },
+  {
+   "id": "w3-0052",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880427"
+   ],
+   "right": [
+    "txn:t503b4c807f"
+   ],
+   "amount": "27.83"
+  },
+  {
+   "id": "w3-0053",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880368"
+   ],
+   "right": [
+    "invoice:RE-26-4454"
+   ],
+   "amount": "926.53"
+  },
+  {
+   "id": "w3-0054",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0141"
+   ],
+   "amount": "8.80"
+  },
+  {
+   "id": "w3-0055",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880375"
+   ],
+   "right": [
+    "txn:t8d2fe3be21"
+   ],
+   "amount": "77.52"
+  },
+  {
+   "id": "w3-0056",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880391"
+   ],
+   "right": [
+    "invoice:RE-26-4472"
+   ],
+   "amount": "342.02"
+  },
+  {
+   "id": "w3-0057",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poPK7MNL7WH"
+   ],
+   "right": [
+    "bank:B0122"
+   ],
+   "amount": "47.85"
+  },
+  {
+   "id": "w3-0058",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880314"
+   ],
+   "right": [
+    "txn:tcf4b9fe04f"
+   ],
+   "amount": "123.38"
+  },
+  {
+   "id": "w3-0059",
+   "leg": "cash",
+   "type": "paid_before_invoice",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4523"
+   ],
+   "right": [
+    "bank:B0080"
+   ],
+   "amount": "998.32"
+  },
+  {
+   "id": "w3-0060",
+   "leg": "cash",
+   "type": "utilities",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0009"
+   ],
+   "pivot": [
+    "bank:B0009"
+   ]
+  },
+  {
+   "id": "w3-0061",
+   "leg": "cash",
+   "type": "invoice_less_listed_bank_charge",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4501"
+   ],
+   "right": [
+    "bank:B0117"
+   ],
+   "amount": "1122.85"
+  },
+  {
+   "id": "w3-0062",
+   "leg": "cash",
+   "type": "part_payment_named",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4507"
+   ],
+   "right": [
+    "bank:B0123"
+   ],
+   "amount": "1446.09"
+  },
+  {
+   "id": "w3-0063",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880389"
+   ],
+   "right": [
+    "invoice:RE-26-4471"
+   ],
+   "amount": "580.00"
+  },
+  {
+   "id": "w3-0064",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880344"
+   ],
+   "right": [
+    "invoice:RE-26-4439"
+   ],
+   "amount": "220.21"
+  },
+  {
+   "id": "w3-0065",
+   "leg": "sales",
+   "type": "shop_refund_as_credit_note",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RWPJQFW"
+   ],
+   "right": [
+    "invoice:GS-26-4510"
+   ],
+   "amount": "67.62"
+  },
+  {
+   "id": "w3-0066",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880355"
+   ],
+   "right": [
+    "invoice:RE-26-4448"
+   ],
+   "amount": "2628.37"
+  },
+  {
+   "id": "w3-0067",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4506"
+   ],
+   "right": [
+    "bank:B0113"
+   ],
+   "amount": "4428.98"
+  },
+  {
+   "id": "w3-0068",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4456"
+   ],
+   "right": [
+    "bank:B0057"
+   ],
+   "amount": "1881.75"
+  },
+  {
+   "id": "w3-0069",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880383"
+   ],
+   "right": [
+    "invoice:RE-26-4466"
+   ],
+   "amount": "1021.64"
+  },
+  {
+   "id": "w3-0070",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880326"
+   ],
+   "right": [
+    "invoice:RE-26-4422"
+   ],
+   "amount": "4544.09"
+  },
+  {
+   "id": "w3-0071",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t6723adc4cb",
+    "txn:t1931954c82"
+   ],
+   "right": [
+    "payout:poLJ4L577FC"
+   ],
+   "amount": "202.43"
+  },
+  {
+   "id": "w3-0072",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880345"
+   ],
+   "right": [
+    "invoice:RE-26-4438"
+   ],
+   "amount": "1067.88"
+  },
+  {
+   "id": "w3-0073",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880448"
+   ],
+   "right": [
+    "txn:te76b1ee13b"
+   ],
+   "amount": "24.09"
+  },
+  {
+   "id": "w3-0074",
+   "leg": "cash",
+   "type": "credit_note_cancels_invoice",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4485",
+    "invoice:GS-26-4502"
+   ],
+   "right": [],
+   "amount": "0.00"
+  },
+  {
+   "id": "w3-0075",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880460"
+   ],
+   "right": [
+    "txn:t05e88891dc"
+   ],
+   "amount": "19.71"
+  },
+  {
+   "id": "w3-0076",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4434"
+   ],
+   "right": [
+    "bank:B0064"
+   ],
+   "amount": "1154.16"
+  },
+  {
+   "id": "w3-0077",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880454"
+   ],
+   "right": [
+    "txn:tc80f80b135"
+   ],
+   "amount": "100.10"
+  },
+  {
+   "id": "w3-0078",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4459"
+   ],
+   "right": [
+    "bank:B0078"
+   ],
+   "amount": "4660.83"
+  },
+  {
+   "id": "w3-0079",
+   "leg": "cash",
+   "type": "paid_in_instalments",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4419"
+   ],
+   "right": [
+    "bank:B0015",
+    "bank:B0049",
+    "bank:B0090",
+    "bank:B0128"
+   ],
+   "amount": "5255.86"
+  },
+  {
+   "id": "w3-0080",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880365"
+   ],
+   "right": [
+    "invoice:RE-26-4452"
+   ],
+   "amount": "487.74"
+  },
+  {
+   "id": "w3-0081",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880415"
+   ],
+   "right": [
+    "invoice:RE-26-4493"
+   ],
+   "amount": "1752.34"
+  },
+  {
+   "id": "w3-0082",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880380"
+   ],
+   "right": [
+    "invoice:RE-26-4464"
+   ],
+   "amount": "3297.44"
+  },
+  {
+   "id": "w3-0083",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880396"
+   ],
+   "right": [
+    "invoice:RE-26-4474"
+   ],
+   "amount": "743.86"
+  },
+  {
+   "id": "w3-0084",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880329"
+   ],
+   "right": [
+    "invoice:RE-26-4423"
+   ],
+   "amount": "4408.71"
+  },
+  {
+   "id": "w3-0085",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4426"
+   ],
+   "right": [
+    "bank:B0032"
+   ],
+   "amount": "2903.72"
+  },
+  {
+   "id": "w3-0086",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880388"
+   ],
+   "right": [
+    "invoice:RE-26-4467"
+   ],
+   "amount": "420.00"
+  },
+  {
+   "id": "w3-0087",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880407"
+   ],
+   "right": [
+    "txn:td12d3fd21c"
+   ],
+   "amount": "26.11"
+  },
+  {
+   "id": "w3-0088",
+   "leg": "cash",
+   "type": "payouts_grouped",
+   "expect": "auto",
+   "left": [
+    "payout:poHHBFKDLYD",
+    "payout:poXJ2WGVSMS"
+   ],
+   "right": [
+    "bank:B0033"
+   ],
+   "amount": "315.12"
+  },
+  {
+   "id": "w3-0089",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4479"
+   ],
+   "right": [
+    "bank:B0109"
+   ],
+   "amount": "3814.66"
+  },
+  {
+   "id": "w3-0090",
+   "leg": "cash",
+   "type": "several_invoices_two_sets_fit",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-26-4467",
+    "invoice:RE-26-4471",
+    "invoice:RE-26-4475",
+    "invoice:RE-26-4478"
+   ],
+   "right": [
+    "bank:B0076"
+   ],
+   "pivot": [
+    "bank:B0076"
+   ]
+  },
+  {
+   "id": "w3-0091",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880412"
+   ],
+   "right": [
+    "invoice:RE-26-4489"
+   ],
+   "amount": "3996.21"
+  },
+  {
+   "id": "w3-0092",
+   "leg": "cash",
+   "type": "cash_discount_too_much",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-26-4462"
+   ],
+   "right": [
+    "bank:B0039"
+   ],
+   "pivot": [
+    "bank:B0039"
+   ]
+  },
+  {
+   "id": "w3-0093",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880392"
+   ],
+   "right": [
+    "txn:t6723adc4cb"
+   ],
+   "amount": "137.84"
+  },
+  {
+   "id": "w3-0094",
+   "leg": "cash",
+   "type": "equal_amount_same_day_named",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4481"
+   ],
+   "right": [
+    "bank:B0097"
+   ],
+   "amount": "750.00"
+  },
+  {
+   "id": "w3-0095",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4519"
+   ],
+   "right": [
+    "bank:B0133"
+   ],
+   "amount": "2170.86"
+  },
+  {
+   "id": "w3-0096",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880350"
+   ],
+   "right": [
+    "invoice:RE-26-4442"
+   ],
+   "amount": "869.07"
+  },
+  {
+   "id": "w3-0097",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4429"
+   ],
+   "right": [
+    "bank:B0042"
+   ],
+   "amount": "1752.30"
+  },
+  {
+   "id": "w3-0098",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880442"
+   ],
+   "right": [
+    "txn:t56d6d5db94"
+   ],
+   "amount": "108.21"
+  },
+  {
+   "id": "w3-0099",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880340"
+   ],
+   "right": [
+    "invoice:RE-26-4432"
+   ],
+   "amount": "2247.00"
+  },
+  {
+   "id": "w3-0100",
+   "leg": "cash",
+   "type": "ads_month",
+   "expect": "auto",
+   "left": [
+    "ad:branchenblatt|2026-03-01|EUR",
+    "ad:branchenblatt|2026-03-02|EUR",
+    "ad:branchenblatt|2026-03-03|EUR",
+    "ad:branchenblatt|2026-03-04|EUR",
+    "ad:branchenblatt|2026-03-05|EUR",
+    "ad:branchenblatt|2026-03-06|EUR",
+    "ad:branchenblatt|2026-03-07|EUR",
+    "ad:branchenblatt|2026-03-08|EUR",
+    "ad:branchenblatt|2026-03-09|EUR",
+    "ad:branchenblatt|2026-03-10|EUR",
+    "ad:branchenblatt|2026-03-11|EUR",
+    "ad:branchenblatt|2026-03-12|EUR",
+    "ad:branchenblatt|2026-03-13|EUR",
+    "ad:branchenblatt|2026-03-14|EUR",
+    "ad:branchenblatt|2026-03-15|EUR",
+    "ad:branchenblatt|2026-03-16|EUR",
+    "ad:branchenblatt|2026-03-17|EUR",
+    "ad:branchenblatt|2026-03-18|EUR",
+    "ad:branchenblatt|2026-03-19|EUR",
+    "ad:branchenblatt|2026-03-20|EUR",
+    "ad:branchenblatt|2026-03-21|EUR",
+    "ad:branchenblatt|2026-03-22|EUR",
+    "ad:branchenblatt|2026-03-23|EUR",
+    "ad:branchenblatt|2026-03-24|EUR",
+    "ad:branchenblatt|2026-03-25|EUR",
+    "ad:branchenblatt|2026-03-26|EUR",
+    "ad:branchenblatt|2026-03-27|EUR",
+    "ad:branchenblatt|2026-03-28|EUR",
+    "ad:branchenblatt|2026-03-29|EUR"
+   ],
+   "right": [
+    "bank:B0098"
+   ],
+   "amount": "655.70"
+  },
+  {
+   "id": "w3-0101",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880422"
+   ],
+   "right": [
+    "invoice:RE-26-4505"
+   ],
+   "amount": "1702.99"
+  },
+  {
+   "id": "w3-0102",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880459"
+   ],
+   "right": [
+    "txn:t8ab7e2dc23"
+   ],
+   "amount": "75.44"
+  },
+  {
+   "id": "w3-0103",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4512"
+   ],
+   "right": [
+    "bank:B0112"
+   ],
+   "amount": "4502.86"
+  },
+  {
+   "id": "w3-0104",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po9RPA6B9C2"
+   ],
+   "right": [
+    "bank:B0107"
+   ],
+   "amount": "85.96"
+  },
+  {
+   "id": "w3-0105",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880430"
+   ],
+   "right": [
+    "invoice:RE-26-4514"
+   ],
+   "amount": "3411.84"
+  },
+  {
+   "id": "w3-0106",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880451"
+   ],
+   "right": [
+    "invoice:RE-26-4525"
+   ],
+   "amount": "379.87"
+  },
+  {
+   "id": "w3-0107",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t3041afdce1",
+    "txn:t8378eaa475"
+   ],
+   "right": [
+    "payout:poEJD85B49R"
+   ],
+   "amount": "147.73"
+  },
+  {
+   "id": "w3-0108",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880387"
+   ],
+   "right": [
+    "invoice:RE-26-4465"
+   ],
+   "amount": "1787.20"
+  },
+  {
+   "id": "w3-0109",
+   "leg": "cash",
+   "type": "invoice_unpaid",
+   "expect": "open",
+   "left": [
+    "invoice:RE-26-4473"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-26-4473"
+   ]
+  },
+  {
+   "id": "w3-0110",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4460"
+   ],
+   "right": [
+    "bank:B0073"
+   ],
+   "amount": "3981.01"
+  },
+  {
+   "id": "w3-0111",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880382"
+   ],
+   "right": [
+    "invoice:RE-26-4468"
+   ],
+   "amount": "1284.21"
+  },
+  {
+   "id": "w3-0112",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880424"
+   ],
+   "right": [
+    "invoice:RE-26-4506"
+   ],
+   "amount": "4428.98"
+  },
+  {
+   "id": "w3-0113",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880400"
+   ],
+   "right": [
+    "invoice:RE-26-4480"
+   ],
+   "amount": "750.00"
+  },
+  {
+   "id": "w3-0114",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880381"
+   ],
+   "right": [
+    "invoice:RE-26-4461"
+   ],
+   "amount": "380.98"
+  },
+  {
+   "id": "w3-0115",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4487"
+   ],
+   "right": [
+    "bank:B0088"
+   ],
+   "amount": "4229.05"
+  },
+  {
+   "id": "w3-0116",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880453"
+   ],
+   "right": [
+    "txn:t1c0b4d5a6e"
+   ],
+   "amount": "81.33"
+  },
+  {
+   "id": "w3-0117",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4412"
+   ],
+   "right": [
+    "bank:B0003"
+   ],
+   "amount": "3802.89"
+  },
+  {
+   "id": "w3-0118",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4457"
+   ],
+   "right": [
+    "bank:B0063"
+   ],
+   "amount": "2240.24"
+  },
+  {
+   "id": "w3-0119",
+   "leg": "sales",
+   "type": "shop_refund_as_credit_note",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RRFQYMD"
+   ],
+   "right": [
+    "invoice:GS-26-4494"
+   ],
+   "amount": "56.63"
+  },
+  {
+   "id": "w3-0120",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880377"
+   ],
+   "right": [
+    "invoice:RE-26-4460"
+   ],
+   "amount": "3981.01"
+  },
+  {
+   "id": "w3-0121",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880384"
+   ],
+   "right": [
+    "txn:t17f6f733bc"
+   ],
+   "amount": "57.50"
+  },
+  {
+   "id": "w3-0122",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0030"
+   ],
+   "pivot": [
+    "bank:B0030"
+   ]
+  },
+  {
+   "id": "w3-0123",
+   "leg": "sales",
+   "type": "shop_refund_as_credit_note",
+   "expect": "auto",
+   "left": [
+    "shop_refund:R4NCXV4"
+   ],
+   "right": [
+    "invoice:GS-26-4526"
+   ],
+   "amount": "65.06"
+  },
+  {
+   "id": "w3-0124",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4513"
+   ],
+   "right": [
+    "bank:B0129"
+   ],
+   "amount": "3937.30"
+  },
+  {
+   "id": "w3-0125",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880330"
+   ],
+   "right": [
+    "invoice:RE-26-4425"
+   ],
+   "amount": "1505.22"
+  },
+  {
+   "id": "w3-0126",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880317"
+   ],
+   "right": [
+    "txn:ta09cc9538a"
+   ],
+   "amount": "70.49"
+  },
+  {
+   "id": "w3-0127",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880353"
+   ],
+   "right": [
+    "invoice:RE-26-4445"
+   ],
+   "amount": "1162.77"
+  },
+  {
+   "id": "w3-0128",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880322"
+   ],
+   "right": [
+    "invoice:RE-26-4417"
+   ],
+   "amount": "435.50"
+  },
+  {
+   "id": "w3-0129",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880347"
+   ],
+   "right": [
+    "invoice:RE-26-4444"
+   ],
+   "amount": "1407.12"
+  },
+  {
+   "id": "w3-0130",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4498"
+   ],
+   "right": [
+    "bank:B0115"
+   ],
+   "amount": "1595.69"
+  },
+  {
+   "id": "w3-0131",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4508"
+   ],
+   "right": [
+    "bank:B0131"
+   ],
+   "amount": "839.50"
+  },
+  {
+   "id": "w3-0132",
+   "leg": "cash",
+   "type": "supplier",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0137"
+   ],
+   "pivot": [
+    "bank:B0137"
+   ]
+  },
+  {
+   "id": "w3-0133",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0027"
+   ],
+   "amount": "9.20"
+  },
+  {
+   "id": "w3-0134",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880418"
+   ],
+   "right": [
+    "invoice:RE-26-4500"
+   ],
+   "amount": "2428.00"
+  },
+  {
+   "id": "w3-0135",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880356"
+   ],
+   "right": [
+    "invoice:RE-26-4446"
+   ],
+   "amount": "764.34"
+  },
+  {
+   "id": "w3-0136",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t09b98510ea",
+    "txn:t503b4c807f"
+   ],
+   "right": [
+    "payout:poUDSZ672RY"
+   ],
+   "amount": "101.07"
+  },
+  {
+   "id": "w3-0137",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880331"
+   ],
+   "right": [
+    "invoice:RE-26-4426"
+   ],
+   "amount": "2903.72"
+  },
+  {
+   "id": "w3-0138",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t39a6bf2319",
+    "txn:t1d5bc530b3"
+   ],
+   "right": [
+    "payout:poGJ6JCNW11"
+   ],
+   "amount": "150.49"
+  },
+  {
+   "id": "w3-0139",
+   "leg": "cash",
+   "type": "invoice_less_credit_note_unlisted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4470",
+    "invoice:GS-26-4497"
+   ],
+   "right": [
+    "bank:B0096"
+   ],
+   "amount": "1461.88"
+  },
+  {
+   "id": "w3-0140",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poLJ4L577FC"
+   ],
+   "right": [
+    "bank:B0043"
+   ],
+   "amount": "202.43"
+  },
+  {
+   "id": "w3-0141",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880458"
+   ],
+   "right": [
+    "txn:tdc9514286b"
+   ],
+   "amount": "138.35"
+  },
+  {
+   "id": "w3-0142",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4515"
+   ],
+   "right": [
+    "bank:B0126"
+   ],
+   "amount": "3292.22"
+  },
+  {
+   "id": "w3-0143",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880444"
+   ],
+   "right": [
+    "invoice:RE-26-4522"
+   ],
+   "amount": "3781.00"
+  },
+  {
+   "id": "w3-0144",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880333"
+   ],
+   "right": [
+    "txn:t28770ec405"
+   ],
+   "amount": "41.54"
+  },
+  {
+   "id": "w3-0145",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4425"
+   ],
+   "right": [
+    "bank:B0021"
+   ],
+   "amount": "1505.22"
+  },
+  {
+   "id": "w3-0146",
+   "leg": "cash",
+   "type": "cash_discount_too_late",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-26-4432"
+   ],
+   "right": [
+    "bank:B0068"
+   ],
+   "pivot": [
+    "bank:B0068"
+   ]
+  },
+  {
+   "id": "w3-0147",
+   "leg": "cash",
+   "type": "equal_amount_same_day_named",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4480"
+   ],
+   "right": [
+    "bank:B0093"
+   ],
+   "amount": "750.00"
+  },
+  {
+   "id": "w3-0148",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880410"
+   ],
+   "right": [
+    "invoice:RE-26-4487"
+   ],
+   "amount": "4229.05"
+  },
+  {
+   "id": "w3-0149",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880311"
+   ],
+   "right": [
+    "invoice:RE-26-4412"
+   ],
+   "amount": "3880.50"
+  },
+  {
+   "id": "w3-0150",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880346"
+   ],
+   "right": [
+    "invoice:RE-26-4436"
+   ],
+   "amount": "564.51"
+  },
+  {
+   "id": "w3-0151",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:taa2d51913a",
+    "txn:t28770ec405"
+   ],
+   "right": [
+    "payout:po0PK23EAJ1"
+   ],
+   "amount": "59.24"
+  },
+  {
+   "id": "w3-0152",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t17f6f733bc"
+   ],
+   "right": [
+    "payout:poAYSM98H6S"
+   ],
+   "amount": "56.71"
+  },
+  {
+   "id": "w3-0153",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poAYSM98H6S"
+   ],
+   "right": [
+    "bank:B0036"
+   ],
+   "amount": "56.71"
+  },
+  {
+   "id": "w3-0154",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4488"
+   ],
+   "right": [
+    "bank:B0077"
+   ],
+   "amount": "2609.62"
+  },
+  {
+   "id": "w3-0155",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880328"
+   ],
+   "right": [
+    "invoice:RE-26-4424"
+   ],
+   "amount": "4201.17"
+  },
+  {
+   "id": "w3-0156",
+   "leg": "cash",
+   "type": "bank_error_reversed",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0044",
+    "bank:B0047"
+   ],
+   "amount": "0.00"
+  },
+  {
+   "id": "w3-0157",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4435"
+   ],
+   "right": [
+    "bank:B0055"
+   ],
+   "amount": "1588.04"
+  },
+  {
+   "id": "w3-0158",
+   "leg": "sales",
+   "type": "order_invoiced_in_two_deliveries",
+   "expect": "auto",
+   "left": [
+    "order:880408"
+   ],
+   "right": [
+    "invoice:RE-26-4490",
+    "invoice:RE-26-4508"
+   ],
+   "amount": "2240.00"
+  },
+  {
+   "id": "w3-0159",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880404"
+   ],
+   "right": [
+    "invoice:RE-26-4483"
+   ],
+   "amount": "890.00"
+  },
+  {
+   "id": "w3-0160",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4463"
+   ],
+   "right": [
+    "bank:B0072"
+   ],
+   "amount": "1255.57"
+  },
+  {
+   "id": "w3-0161",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0140"
+   ],
+   "pivot": [
+    "bank:B0140"
+   ]
+  },
+  {
+   "id": "w3-0162",
+   "leg": "cash",
+   "type": "invoice_less_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4469",
+    "invoice:GS-26-4494"
+   ],
+   "right": [
+    "bank:B0094"
+   ],
+   "amount": "1604.42"
+  },
+  {
+   "id": "w3-0163",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880321"
+   ],
+   "right": [
+    "txn:t1d5bc530b3"
+   ],
+   "amount": "100.84"
+  },
+  {
+   "id": "w3-0164",
+   "leg": "cash",
+   "type": "payout_split_over_two_days",
+   "expect": "auto",
+   "left": [
+    "payout:po1PZ28PL1Q"
+   ],
+   "right": [
+    "bank:B0103",
+    "bank:B0106"
+   ],
+   "amount": "402.24"
+  },
+  {
+   "id": "w3-0165",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0004"
+   ],
+   "pivot": [
+    "bank:B0004"
+   ]
+  },
+  {
+   "id": "w3-0166",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880313"
+   ],
+   "right": [
+    "invoice:RE-26-4413"
+   ],
+   "amount": "2077.76"
+  },
+  {
+   "id": "w3-0167",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0082"
+   ],
+   "pivot": [
+    "bank:B0082"
+   ]
+  },
+  {
+   "id": "w3-0168",
+   "leg": "sales",
+   "type": "shop_refund_as_credit_note",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RHDPQCN"
+   ],
+   "right": [
+    "invoice:GS-26-4517"
+   ],
+   "amount": "50.00"
+  },
+  {
+   "id": "w3-0169",
+   "leg": "cash",
+   "type": "invoice_less_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4468",
+    "invoice:GS-26-4495"
+   ],
+   "right": [
+    "bank:B0099"
+   ],
+   "amount": "1164.37"
+  },
+  {
+   "id": "w3-0170",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4448"
+   ],
+   "right": [
+    "bank:B0038"
+   ],
+   "amount": "2628.37"
+  },
+  {
+   "id": "w3-0171",
+   "leg": "cash",
+   "type": "invoice_less_listed_bank_charge",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4504"
+   ],
+   "right": [
+    "bank:B0119"
+   ],
+   "amount": "1671.30"
+  },
+  {
+   "id": "w3-0172",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880361"
+   ],
+   "right": [
+    "txn:t5a98604e60"
+   ],
+   "amount": "24.10"
+  },
+  {
+   "id": "w3-0173",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880428"
+   ],
+   "right": [
+    "invoice:RE-26-4511"
+   ],
+   "amount": "3320.25"
+  },
+  {
+   "id": "w3-0174",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880450"
+   ],
+   "right": [
+    "invoice:RE-26-4524"
+   ],
+   "amount": "759.54"
+  },
+  {
+   "id": "w3-0175",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4476"
+   ],
+   "right": [
+    "bank:B0069"
+   ],
+   "amount": "4717.87"
+  },
+  {
+   "id": "w3-0176",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880354"
+   ],
+   "right": [
+    "txn:t7e2134f225"
+   ],
+   "amount": "32.86"
+  },
+  {
+   "id": "w3-0177",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880362"
+   ],
+   "right": [
+    "txn:t1aa2e8026d"
+   ],
+   "amount": "159.85"
+  },
+  {
+   "id": "w3-0178",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4421"
+   ],
+   "right": [
+    "bank:B0008"
+   ],
+   "amount": "3235.47"
+  },
+  {
+   "id": "w3-0179",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880339"
+   ],
+   "right": [
+    "invoice:RE-26-4433"
+   ],
+   "amount": "460.01"
+  },
+  {
+   "id": "w3-0180",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4427"
+   ],
+   "right": [
+    "bank:B0022"
+   ],
+   "amount": "636.84"
+  },
+  {
+   "id": "w3-0181",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4455"
+   ],
+   "right": [
+    "bank:B0065"
+   ],
+   "amount": "1889.69"
+  },
+  {
+   "id": "w3-0182",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t298c6cfd06"
+   ],
+   "right": [
+    "payout:poHHBFKDLYD"
+   ],
+   "amount": "97.76"
+  },
+  {
+   "id": "w3-0183",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poGJ6JCNW11"
+   ],
+   "right": [
+    "bank:B0006"
+   ],
+   "amount": "150.49"
+  },
+  {
+   "id": "w3-0184",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4411"
+   ],
+   "right": [
+    "bank:B0028"
+   ],
+   "amount": "835.31"
+  },
+  {
+   "id": "w3-0185",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880338"
+   ],
+   "right": [
+    "invoice:RE-26-4431"
+   ],
+   "amount": "2248.00"
+  },
+  {
+   "id": "w3-0186",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t56d6d5db94",
+    "txn:t882850ebe6",
+    "txn:tca783f4639",
+    "txn:te76b1ee13b"
+   ],
+   "right": [
+    "payout:po1PZ28PL1Q"
+   ],
+   "amount": "402.24"
+  },
+  {
+   "id": "w3-0187",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880411"
+   ],
+   "right": [
+    "invoice:RE-26-4486"
+   ],
+   "amount": "1158.00"
+  },
+  {
+   "id": "w3-0188",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880336"
+   ],
+   "right": [
+    "invoice:RE-26-4429"
+   ],
+   "amount": "1752.30"
+  },
+  {
+   "id": "w3-0189",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4464"
+   ],
+   "right": [
+    "bank:B0085"
+   ],
+   "amount": "3297.44"
+  },
+  {
+   "id": "w3-0190",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880402"
+   ],
+   "right": [
+    "invoice:RE-26-4482"
+   ],
+   "amount": "890.00"
+  },
+  {
+   "id": "w3-0191",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t8d2fe3be21",
+    "txn:t43978215a3"
+   ],
+   "right": [
+    "payout:poXJ2WGVSMS"
+   ],
+   "amount": "217.36"
+  },
+  {
+   "id": "w3-0192",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:td90f6df32d"
+   ],
+   "right": [
+    "payout:po9RPA6B9C2"
+   ],
+   "amount": "85.96"
+  },
+  {
+   "id": "w3-0193",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880414"
+   ],
+   "right": [
+    "invoice:RE-26-4498"
+   ],
+   "amount": "1595.69"
+  },
+  {
+   "id": "w3-0194",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0019"
+   ],
+   "amount": "1391.99"
+  },
+  {
+   "id": "w3-0195",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880432"
+   ],
+   "right": [
+    "invoice:RE-26-4513"
+   ],
+   "amount": "3937.30"
+  },
+  {
+   "id": "w3-0196",
+   "leg": "cash",
+   "type": "paid_in_instalments",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4423"
+   ],
+   "right": [
+    "bank:B0017",
+    "bank:B0046"
+   ],
+   "amount": "4408.71"
+  },
+  {
+   "id": "w3-0197",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880406"
+   ],
+   "right": [
+    "invoice:RE-26-4485"
+   ],
+   "amount": "605.15"
+  },
+  {
+   "id": "w3-0198",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880318"
+   ],
+   "right": [
+    "invoice:RE-26-4415"
+   ],
+   "amount": "1459.87"
+  },
+  {
+   "id": "w3-0199",
+   "leg": "cash",
+   "type": "paid_in_instalments",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4422"
+   ],
+   "right": [
+    "bank:B0014",
+    "bank:B0045"
+   ],
+   "amount": "4544.09"
+  },
+  {
+   "id": "w3-0200",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4433"
+   ],
+   "right": [
+    "bank:B0029"
+   ],
+   "amount": "460.01"
+  },
+  {
+   "id": "w3-0201",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4449"
+   ],
+   "right": [
+    "bank:B0071"
+   ],
+   "amount": "2522.11"
+  },
+  {
+   "id": "w3-0202",
+   "leg": "cash",
+   "type": "supplier",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0060"
+   ],
+   "pivot": [
+    "bank:B0060"
+   ]
+  },
+  {
+   "id": "w3-0203",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880364"
+   ],
+   "right": [
+    "txn:t4b63210df1"
+   ],
+   "amount": "59.05"
+  },
+  {
+   "id": "w3-0204",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880348"
+   ],
+   "right": [
+    "invoice:RE-26-4440"
+   ],
+   "amount": "3574.10"
+  },
+  {
+   "id": "w3-0205",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880437"
+   ],
+   "right": [
+    "invoice:RE-26-4518"
+   ],
+   "amount": "4104.47"
+  },
+  {
+   "id": "w3-0206",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880386"
+   ],
+   "right": [
+    "invoice:RE-26-4469"
+   ],
+   "amount": "1661.05"
+  },
+  {
+   "id": "w3-0207",
+   "leg": "cash",
+   "type": "name_cut_off_two_fit",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-26-4483",
+    "invoice:RE-26-4482"
+   ],
+   "right": [
+    "bank:B0100"
+   ],
+   "pivot": [
+    "bank:B0100"
+   ]
+  },
+  {
+   "id": "w3-0208",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880371"
+   ],
+   "right": [
+    "invoice:RE-26-4456"
+   ],
+   "amount": "1881.75"
+  },
+  {
+   "id": "w3-0209",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880357"
+   ],
+   "right": [
+    "txn:tbf259d25e2"
+   ],
+   "amount": "37.28"
+  },
+  {
+   "id": "w3-0210",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:ta14b2762a0",
+    "txn:t94b48bfd09",
+    "txn:t55d593b1ad"
+   ],
+   "right": [
+    "payout:po45P4H05HQ"
+   ],
+   "amount": "219.99"
+  },
+  {
+   "id": "w3-0211",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880379"
+   ],
+   "right": [
+    "invoice:RE-26-4463"
+   ],
+   "amount": "1255.57"
+  },
+  {
+   "id": "w3-0212",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t5e81d86c54",
+    "txn:td12d3fd21c"
+   ],
+   "right": [
+    "payout:poQJDA4GNAL"
+   ],
+   "amount": "84.25"
+  },
+  {
+   "id": "w3-0213",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880385"
+   ],
+   "right": [
+    "invoice:RE-26-4470"
+   ],
+   "amount": "1553.58"
+  },
+  {
+   "id": "w3-0214",
+   "leg": "cash",
+   "type": "several_invoices_listed",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4436",
+    "invoice:RE-26-4443",
+    "invoice:RE-26-4446"
+   ],
+   "right": [
+    "bank:B0052"
+   ],
+   "amount": "2203.60"
+  },
+  {
+   "id": "w3-0215",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880315"
+   ],
+   "right": [
+    "txn:t062184fe63"
+   ],
+   "amount": "25.33"
+  },
+  {
+   "id": "w3-0216",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880455"
+   ],
+   "right": [
+    "txn:t9cb58e3c6c"
+   ],
+   "amount": "116.16"
+  },
+  {
+   "id": "w3-0217",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4458"
+   ],
+   "right": [
+    "bank:B0079"
+   ],
+   "amount": "2041.81"
+  },
+  {
+   "id": "w3-0218",
+   "leg": "sales",
+   "type": "shop_refund_as_credit_note",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RYADR92"
+   ],
+   "right": [
+    "invoice:GS-26-4496"
+   ],
+   "amount": "184.43"
+  },
+  {
+   "id": "w3-0219",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880312"
+   ],
+   "right": [
+    "invoice:RE-26-4411"
+   ],
+   "amount": "835.31"
+  },
+  {
+   "id": "w3-0220",
+   "leg": "cash",
+   "type": "utilities",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0136"
+   ],
+   "pivot": [
+    "bank:B0136"
+   ]
+  },
+  {
+   "id": "w3-0221",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t833e8c8e57",
+    "txn:t46efeca7f8"
+   ],
+   "right": [
+    "payout:poH6WR0D4MP"
+   ],
+   "amount": "90.98"
+  },
+  {
+   "id": "w3-0222",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4521"
+   ],
+   "right": [
+    "bank:B0134"
+   ],
+   "amount": "958.38"
+  },
+  {
+   "id": "w3-0223",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4428"
+   ],
+   "right": [
+    "bank:B0013"
+   ],
+   "amount": "1705.69"
+  },
+  {
+   "id": "w3-0224",
+   "leg": "cash",
+   "type": "invoice_unpaid",
+   "expect": "open",
+   "left": [
+    "invoice:RE-26-4525"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-26-4525"
+   ]
+  },
+  {
+   "id": "w3-0225",
+   "leg": "sales",
+   "type": "shop_refund_as_credit_note",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RW7QY9H"
+   ],
+   "right": [
+    "invoice:GS-26-4502"
+   ],
+   "amount": "605.15"
+  },
+  {
+   "id": "w3-0226",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880320"
+   ],
+   "right": [
+    "invoice:RE-26-4416"
+   ],
+   "amount": "1864.33"
+  },
+  {
+   "id": "w3-0227",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4511"
+   ],
+   "right": [
+    "bank:B0118"
+   ],
+   "amount": "3320.25"
+  },
+  {
+   "id": "w3-0228",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4413"
+   ],
+   "right": [
+    "bank:B0011"
+   ],
+   "amount": "2077.76"
+  },
+  {
+   "id": "w3-0229",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4516"
+   ],
+   "right": [
+    "bank:B0091"
+   ],
+   "amount": "688.94"
+  },
+  {
+   "id": "w3-0230",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880409"
+   ],
+   "right": [
+    "invoice:RE-26-4488"
+   ],
+   "amount": "2609.62"
+  },
+  {
+   "id": "w3-0231",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0023"
+   ],
+   "pivot": [
+    "bank:B0023"
+   ]
+  },
+  {
+   "id": "w3-0232",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880316"
+   ],
+   "right": [
+    "invoice:RE-26-4414"
+   ],
+   "amount": "1391.99"
+  },
+  {
+   "id": "w3-0233",
+   "leg": "cash",
+   "type": "part_payment_named",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4509"
+   ],
+   "right": [
+    "bank:B0120"
+   ],
+   "amount": "1442.68"
+  },
+  {
+   "id": "w3-0234",
+   "leg": "cash",
+   "type": "several_invoices_listed",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4439",
+    "invoice:RE-26-4442",
+    "invoice:RE-26-4447"
+   ],
+   "right": [
+    "bank:B0054"
+   ],
+   "amount": "1527.42"
+  },
+  {
+   "id": "w3-0235",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880438"
+   ],
+   "right": [
+    "invoice:RE-26-4523"
+   ],
+   "amount": "998.32"
+  },
+  {
+   "id": "w3-0236",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880435"
+   ],
+   "right": [
+    "txn:ta14b2762a0"
+   ],
+   "amount": "109.95"
+  },
+  {
+   "id": "w3-0237",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880360"
+   ],
+   "right": [
+    "invoice:RE-26-4450"
+   ],
+   "amount": "2791.50"
+  },
+  {
+   "id": "w3-0238",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880423"
+   ],
+   "right": [
+    "txn:t09b98510ea"
+   ],
+   "amount": "74.67"
+  },
+  {
+   "id": "w3-0239",
+   "leg": "sales",
+   "type": "invoice_differs_from_order",
+   "expect": "ask",
+   "left": [
+    "order:880393"
+   ],
+   "right": [
+    "invoice:RE-26-4477"
+   ],
+   "pivot": [
+    "invoice:RE-26-4477"
+   ]
+  },
+  {
+   "id": "w3-0240",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4499"
+   ],
+   "right": [
+    "bank:B0127"
+   ],
+   "amount": "672.67"
+  },
+  {
+   "id": "w3-0241",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880374"
+   ],
+   "right": [
+    "invoice:RE-26-4459"
+   ],
+   "amount": "4660.83"
+  },
+  {
+   "id": "w3-0242",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:880429"
+   ],
+   "right": [],
+   "amount": "391.73"
+  },
+  {
+   "id": "w3-0243",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:880446"
+   ],
+   "right": [],
+   "amount": "240.86"
+  },
+  {
+   "id": "w3-0244",
+   "leg": "cash",
+   "type": "credit_note_open",
+   "expect": "open",
+   "left": [
+    "invoice:GS-26-4526"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:GS-26-4526"
+   ]
+  },
+  {
+   "id": "w3-0245",
+   "leg": "cash",
+   "type": "utilities",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0062"
+   ],
+   "pivot": [
+    "bank:B0062"
+   ]
+  },
+  {
+   "id": "w3-0246",
+   "leg": "cash",
+   "type": "payer_name_misspelt",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4503"
+   ],
+   "right": [
+    "bank:B0116"
+   ],
+   "amount": "1193.92"
+  },
+  {
+   "id": "w3-0247",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0001"
+   ],
+   "pivot": [
+    "bank:B0001"
+   ]
+  },
+  {
+   "id": "w3-0248",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4477"
+   ],
+   "right": [
+    "bank:B0092"
+   ],
+   "amount": "1134.00"
+  },
+  {
+   "id": "w3-0249",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880363"
+   ],
+   "right": [
+    "invoice:RE-26-4451"
+   ],
+   "amount": "566.38"
+  },
+  {
+   "id": "w3-0250",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poQJDA4GNAL"
+   ],
+   "right": [
+    "bank:B0051"
+   ],
+   "amount": "84.25"
+  },
+  {
+   "id": "w3-0251",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880358"
+   ],
+   "right": [
+    "invoice:RE-26-4449"
+   ],
+   "amount": "2522.11"
+  },
+  {
+   "id": "w3-0252",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poR2G7EPX7L"
+   ],
+   "right": [
+    "bank:B0002"
+   ],
+   "amount": "146.73"
+  },
+  {
+   "id": "w3-0253",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880332"
+   ],
+   "right": [
+    "txn:taa2d51913a"
+   ],
+   "amount": "18.62"
+  },
+  {
+   "id": "w3-0254",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:ta09cc9538a"
+   ],
+   "right": [
+    "payout:poWBHQ9KPKE"
+   ],
+   "amount": "69.54"
+  },
+  {
+   "id": "w3-0255",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4416"
+   ],
+   "right": [
+    "bank:B0031"
+   ],
+   "amount": "1864.33"
+  },
+  {
+   "id": "w3-0256",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880461"
+   ],
+   "right": [
+    "txn:t833e8c8e57"
+   ],
+   "amount": "21.94"
+  },
+  {
+   "id": "w3-0257",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880425"
+   ],
+   "right": [
+    "invoice:RE-26-4509"
+   ],
+   "amount": "3606.71"
+  },
+  {
+   "id": "w3-0258",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880349"
+   ],
+   "right": [
+    "invoice:RE-26-4443"
+   ],
+   "amount": "874.75"
+  },
+  {
+   "id": "w3-0259",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880372"
+   ],
+   "right": [
+    "invoice:RE-26-4457"
+   ],
+   "amount": "2240.24"
+  },
+  {
+   "id": "w3-0260",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880370"
+   ],
+   "right": [
+    "invoice:RE-26-4455"
+   ],
+   "amount": "1889.69"
+  },
+  {
+   "id": "w3-0261",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880431"
+   ],
+   "right": [
+    "invoice:RE-26-4512"
+   ],
+   "amount": "4502.86"
+  },
+  {
+   "id": "w3-0262",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880434"
+   ],
+   "right": [
+    "invoice:RE-26-4515"
+   ],
+   "amount": "3292.22"
+  },
+  {
+   "id": "w3-0263",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880390"
+   ],
+   "right": [
+    "invoice:RE-26-4473"
+   ],
+   "amount": "779.33"
+  },
+  {
+   "id": "w3-0264",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tcf4b9fe04f",
+    "txn:t062184fe63"
+   ],
+   "right": [
+    "payout:poR2G7EPX7L"
+   ],
+   "amount": "146.73"
+  },
+  {
+   "id": "w3-0265",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4518"
+   ],
+   "right": [
+    "bank:B0111"
+   ],
+   "amount": "4104.47"
+  },
+  {
+   "id": "w3-0266",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4505"
+   ],
+   "right": [
+    "bank:B0130"
+   ],
+   "amount": "1702.99"
+  },
+  {
+   "id": "w3-0267",
+   "leg": "sales",
+   "type": "order_cancelled",
+   "expect": "auto",
+   "left": [
+    "order:880367"
+   ],
+   "right": [],
+   "amount": "381.28"
+  },
+  {
+   "id": "w3-0268",
+   "leg": "sales",
+   "type": "shop_refund_as_credit_note",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RMWNGQ0"
+   ],
+   "right": [
+    "invoice:GS-26-4497"
+   ],
+   "amount": "91.70"
+  },
+  {
+   "id": "w3-0269",
+   "leg": "cash",
+   "type": "duplicate_payment_return",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:B0034"
+   ],
+   "amount": "1391.99"
+  },
+  {
+   "id": "w3-0270",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t8ab7e2dc23",
+    "txn:t05e88891dc"
+   ],
+   "right": [
+    "payout:poDB8UDXCRP"
+   ],
+   "amount": "93.80"
+  },
+  {
+   "id": "w3-0271",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880335"
+   ],
+   "right": [
+    "invoice:RE-26-4428"
+   ],
+   "amount": "1740.50"
+  },
+  {
+   "id": "w3-0272",
+   "leg": "cash",
+   "type": "cash_discount_two_invoices",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4417",
+    "invoice:RE-26-4418"
+   ],
+   "right": [
+    "bank:B0007"
+   ],
+   "amount": "900.62"
+  },
+  {
+   "id": "w3-0273",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880443"
+   ],
+   "right": [
+    "invoice:RE-26-4521"
+   ],
+   "amount": "958.38"
+  },
+  {
+   "id": "w3-0274",
+   "leg": "cash",
+   "type": "invoice_order_number_quoted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4493"
+   ],
+   "right": [
+    "bank:B0101"
+   ],
+   "amount": "1752.34"
+  },
+  {
+   "id": "w3-0275",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880440"
+   ],
+   "right": [
+    "txn:t55d593b1ad"
+   ],
+   "amount": "76.41"
+  },
+  {
+   "id": "w3-0276",
+   "leg": "cash",
+   "type": "several_invoices_listed",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4437",
+    "invoice:RE-26-4444"
+   ],
+   "right": [
+    "bank:B0056"
+   ],
+   "amount": "1848.88"
+  },
+  {
+   "id": "w3-0277",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880420"
+   ],
+   "right": [
+    "invoice:RE-26-4501"
+   ],
+   "amount": "1147.85"
+  },
+  {
+   "id": "w3-0278",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4500"
+   ],
+   "right": [
+    "bank:B0074"
+   ],
+   "amount": "2379.44"
+  },
+  {
+   "id": "w3-0279",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880397"
+   ],
+   "right": [
+    "invoice:RE-26-4478"
+   ],
+   "amount": "360.00"
+  },
+  {
+   "id": "w3-0280",
+   "leg": "cash",
+   "type": "several_invoices_listed",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4438",
+    "invoice:RE-26-4441",
+    "invoice:RE-26-4445",
+    "invoice:RE-26-4451",
+    "invoice:RE-26-4454"
+   ],
+   "right": [
+    "bank:B0053"
+   ],
+   "amount": "4058.39"
+  },
+  {
+   "id": "w3-0281",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4414"
+   ],
+   "right": [
+    "bank:B0012"
+   ],
+   "amount": "1391.99"
+  },
+  {
+   "id": "w3-0282",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880433"
+   ],
+   "right": [
+    "invoice:RE-26-4516"
+   ],
+   "amount": "703.00"
+  },
+  {
+   "id": "w3-0283",
+   "leg": "cash",
+   "type": "salary",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0024"
+   ],
+   "pivot": [
+    "bank:B0024"
+   ]
+  },
+  {
+   "id": "w3-0284",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880445"
+   ],
+   "right": [
+    "txn:t882850ebe6"
+   ],
+   "amount": "136.27"
+  },
+  {
+   "id": "w3-0285",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t7e2134f225",
+    "txn:tbf259d25e2",
+    "txn:tae6a914639",
+    "txn:t5a98604e60",
+    "txn:t1aa2e8026d",
+    "txn:t4b63210df1"
+   ],
+   "right": [
+    "payout:poKVBJLYV3K"
+   ],
+   "amount": "457.17"
+  },
+  {
+   "id": "w3-0286",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880378"
+   ],
+   "right": [
+    "invoice:RE-26-4462"
+   ],
+   "amount": "2014.50"
+  },
+  {
+   "id": "w3-0287",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880323"
+   ],
+   "right": [
+    "invoice:RE-26-4418"
+   ],
+   "amount": "483.50"
+  },
+  {
+   "id": "w3-0288",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880398"
+   ],
+   "right": [
+    "txn:t1931954c82"
+   ],
+   "amount": "67.25"
+  },
+  {
+   "id": "w3-0289",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880366"
+   ],
+   "right": [
+    "invoice:RE-26-4453"
+   ],
+   "amount": "1804.51"
+  },
+  {
+   "id": "w3-0290",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4430"
+   ],
+   "right": [
+    "bank:B0035"
+   ],
+   "amount": "1582.59"
+  },
+  {
+   "id": "w3-0291",
+   "leg": "cash",
+   "type": "ads_month",
+   "expect": "auto",
+   "left": [
+    "ad:branchenblatt|2026-02-02|EUR",
+    "ad:branchenblatt|2026-02-03|EUR",
+    "ad:branchenblatt|2026-02-04|EUR",
+    "ad:branchenblatt|2026-02-05|EUR",
+    "ad:branchenblatt|2026-02-06|EUR",
+    "ad:branchenblatt|2026-02-07|EUR",
+    "ad:branchenblatt|2026-02-08|EUR",
+    "ad:branchenblatt|2026-02-09|EUR",
+    "ad:branchenblatt|2026-02-10|EUR",
+    "ad:branchenblatt|2026-02-11|EUR",
+    "ad:branchenblatt|2026-02-12|EUR",
+    "ad:branchenblatt|2026-02-13|EUR",
+    "ad:branchenblatt|2026-02-14|EUR",
+    "ad:branchenblatt|2026-02-15|EUR",
+    "ad:branchenblatt|2026-02-16|EUR",
+    "ad:branchenblatt|2026-02-17|EUR",
+    "ad:branchenblatt|2026-02-18|EUR",
+    "ad:branchenblatt|2026-02-19|EUR",
+    "ad:branchenblatt|2026-02-20|EUR",
+    "ad:branchenblatt|2026-02-21|EUR",
+    "ad:branchenblatt|2026-02-22|EUR",
+    "ad:branchenblatt|2026-02-23|EUR",
+    "ad:branchenblatt|2026-02-24|EUR",
+    "ad:branchenblatt|2026-02-25|EUR",
+    "ad:branchenblatt|2026-02-26|EUR",
+    "ad:branchenblatt|2026-02-27|EUR",
+    "ad:branchenblatt|2026-02-28|EUR"
+   ],
+   "right": [
+    "bank:B0025"
+   ],
+   "amount": "560.69"
+  },
+  {
+   "id": "w3-0292",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:po0PK23EAJ1"
+   ],
+   "right": [
+    "bank:B0010"
+   ],
+   "amount": "59.24"
+  },
+  {
+   "id": "w3-0293",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880343"
+   ],
+   "right": [
+    "invoice:RE-26-4437"
+   ],
+   "amount": "441.76"
+  },
+  {
+   "id": "w3-0294",
+   "leg": "cash",
+   "type": "invoice_less_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4465",
+    "invoice:GS-26-4496"
+   ],
+   "right": [
+    "bank:B0095"
+   ],
+   "amount": "1602.77"
+  },
+  {
+   "id": "w3-0295",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880373"
+   ],
+   "right": [
+    "invoice:RE-26-4458"
+   ],
+   "amount": "2041.81"
+  },
+  {
+   "id": "w3-0296",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880369"
+   ],
+   "right": [
+    "txn:t298c6cfd06"
+   ],
+   "amount": "99.05"
+  },
+  {
+   "id": "w3-0297",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880319"
+   ],
+   "right": [
+    "txn:t39a6bf2319"
+   ],
+   "amount": "51.68"
+  },
+  {
+   "id": "w3-0298",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:B0041"
+   ],
+   "pivot": [
+    "bank:B0041"
+   ]
+  },
+  {
+   "id": "w3-0299",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880327"
+   ],
+   "right": [
+    "invoice:RE-26-4420"
+   ],
+   "amount": "251.74"
+  },
+  {
+   "id": "w3-0300",
+   "leg": "cash",
+   "type": "payout_amount_and_name",
+   "expect": "auto",
+   "left": [
+    "payout:poUDSZ672RY"
+   ],
+   "right": [
+    "bank:B0066"
+   ],
+   "amount": "101.07"
+  },
+  {
+   "id": "w3-0301",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:GS-26-4510"
+   ],
+   "right": [
+    "bank:B0083"
+   ],
+   "amount": "67.62"
+  },
+  {
+   "id": "w3-0302",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880376"
+   ],
+   "right": [
+    "txn:t43978215a3"
+   ],
+   "amount": "142.68"
+  },
+  {
+   "id": "w3-0303",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880394"
+   ],
+   "right": [
+    "invoice:RE-26-4475"
+   ],
+   "amount": "640.00"
+  },
+  {
+   "id": "w3-0304",
+   "leg": "cash",
+   "type": "paid_short_no_explanation",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-26-4484"
+   ],
+   "right": [
+    "bank:B0102"
+   ],
+   "pivot": [
+    "bank:B0102"
+   ]
+  },
+  {
+   "id": "w3-0305",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880456"
+   ],
+   "right": [
+    "txn:t3041afdce1"
+   ],
+   "amount": "64.22"
+  },
+  {
+   "id": "w3-0306",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880325"
+   ],
+   "right": [
+    "invoice:RE-26-4419"
+   ],
+   "amount": "5255.86"
+  },
+  {
+   "id": "w3-0307",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4452"
+   ],
+   "right": [
+    "bank:B0048"
+   ],
+   "amount": "487.74"
+  },
+  {
+   "id": "w3-0308",
+   "leg": "cash",
+   "type": "credit_note_issued_after_payment",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4472",
+    "invoice:RE-26-4474",
+    "invoice:GS-26-4517"
+   ],
+   "right": [
+    "bank:B0067"
+   ],
+   "amount": "1035.88"
+  },
+  {
+   "id": "w3-0309",
+   "leg": "cash",
+   "type": "invoice_unpaid",
+   "expect": "open",
+   "left": [
+    "invoice:RE-26-4524"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-26-4524"
+   ]
+  },
+  {
+   "id": "w3-0310",
+   "leg": "cash",
+   "type": "cash_discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4492"
+   ],
+   "right": [
+    "bank:B0061"
+   ],
+   "amount": "2784.18"
+  },
+  {
+   "id": "w3-0311",
+   "leg": "cash",
+   "type": "payout_with_id",
+   "expect": "auto",
+   "left": [
+    "payout:poH6WR0D4MP"
+   ],
+   "right": [
+    "bank:B0142"
+   ],
+   "amount": "90.98"
+  },
+  {
+   "id": "w3-0312",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:t1c0b4d5a6e",
+    "txn:tc80f80b135",
+    "txn:t9cb58e3c6c"
+   ],
+   "right": [
+    "payout:po1QLG35S3K"
+   ],
+   "amount": "293.72"
+  },
+  {
+   "id": "w3-0313",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880341"
+   ],
+   "right": [
+    "invoice:RE-26-4435"
+   ],
+   "amount": "1588.04"
+  },
+  {
+   "id": "w3-0314",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880337"
+   ],
+   "right": [
+    "invoice:RE-26-4430"
+   ],
+   "amount": "1582.59"
+  },
+  {
+   "id": "w3-0315",
+   "leg": "sales",
+   "type": "order_exact",
+   "expect": "auto",
+   "left": [
+    "order:880457"
+   ],
+   "right": [
+    "txn:t8378eaa475"
+   ],
+   "amount": "85.51"
+  },
+  {
+   "id": "w3-0316",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880405"
+   ],
+   "right": [
+    "invoice:RE-26-4481"
+   ],
+   "amount": "750.00"
+  },
+  {
+   "id": "w3-0317",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-26-4420"
+   ],
+   "right": [
+    "bank:B0037"
+   ],
+   "amount": "251.74"
+  },
+  {
+   "id": "w3-0318",
+   "leg": "sales",
+   "type": "order_invoice",
+   "expect": "auto",
+   "left": [
+    "order:880342"
+   ],
+   "right": [
+    "invoice:RE-26-4434"
+   ],
+   "amount": "1154.16"
+  },
+  {
+   "id": "w3-0319",
+   "leg": "payouts",
+   "type": "payout_exact",
+   "expect": "auto",
+   "left": [
+    "txn:tacfb8d4e0a"
+   ],
+   "right": [
+    "payout:poPK7MNL7WH"
+   ],
+   "amount": "47.85"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "w5-0003": {
+  "code": "on_account",
+  "type": "round_payment_on_account",
+  "reason": "300.00 on account, three open invoices, none of them 300.00."
+ },
+ "w5-0004": {
+  "code": "identical_rows",
+  "type": "identical_bank_rows_same_day",
+  "reason": "The same row twice on one day: two payments or two imports."
+ },
+ "w5-0010": {
+  "code": "amount_only",
+  "type": "unknown_payer_round_amount",
+  "reason": "Private person, round amount, no number: a member paying for the club, or something else."
+ },
+ "w5-0015": {
+  "code": "amount_only",
+  "type": "round_amount_no_name_no_reference",
+  "reason": "The payer is missing; the one open course fee fits but so does any new enrolment."
+ },
+ "w5-0027": {
+  "code": "overpaid",
+  "type": "amount_digits_swapped",
+  "reason": "485.00 for 458.00."
+ },
+ "w5-0036": {
+  "code": "two_candidates",
+  "type": "two_equal_invoices",
+  "reason": "Three open invoices of 500.00 and one payment without a number."
+ },
+ "w5-0049": {
+  "code": "amount_only",
+  "type": "cash_deposit_equals_open_invoice",
+  "reason": "A cash deposit of 240.00: the open invoice of 240.00 paid in cash, or the till."
+ },
+ "w5-0114": {
+  "code": "transfer_unclear",
+  "type": "two_transfers_one_arrival",
+  "reason": "Two equal transfers left, one arrived."
+ },
+ "w5-0119": {
+  "code": "interchangeable_txns",
+  "type": "equal_sales_no_reference",
+  "reason": "Two equal sales three minutes apart, two charges after both, nothing else."
+ }
+}

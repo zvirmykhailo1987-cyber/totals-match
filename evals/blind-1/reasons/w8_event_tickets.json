@@ -1,0 +1,32 @@
+{
+ "w8-0048": {
+  "code": "two_candidates",
+  "type": "round_amount_no_name_no_reference",
+  "reason": "1000.00 from a clearing account; two sponsors owe 1000.00."
+ },
+ "w8-0076": {
+  "code": "payout_gap",
+  "type": "payout_unexplained_difference",
+  "reason": "The rows sum to 350.00 more than the payout and no row explains it: a reserve, a missing row or a correction would all fit."
+ },
+ "w8-0119": {
+  "code": "interchangeable_txns",
+  "type": "equal_sales_no_reference",
+  "reason": "Five equal tickets in three minutes and five charges without any reference."
+ },
+ "w8-0164": {
+  "code": "gap_unlisted",
+  "type": "payout_short_unlisted",
+  "reason": "The line is 23.17 short of the payout and no known charge is 23.17."
+ },
+ "w8-0179": {
+  "code": "interchangeable_txns",
+  "type": "equal_partial_refunds_same_minute",
+  "reason": "Two equal refunds of one order in one minute and two equal returns: either pairing fits."
+ },
+ "w8-0283": {
+  "code": "amount_differs",
+  "type": "shop_refund_larger_than_order",
+  "reason": "The shop refunded 10.00 more than the order; the processor returned the order only."
+ }
+}

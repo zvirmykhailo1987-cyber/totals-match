@@ -1,0 +1,3 @@
+invoice_id,issued_on,due_on,customer_name,currency,amount,order_ref
+INV-2026-3301,2026-03-18,2026-04-17,Atelier Nord Boutique,EUR,787.76,
+INV-2026-3302,2026-04-15,2026-05-15,Atelier Nord Boutique,EUR,413.57,

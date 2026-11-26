@@ -1,0 +1,37 @@
+{
+ "w3-0030": {
+  "code": "late_discount",
+  "type": "cash_discount_too_late",
+  "reason": "2% taken 27 days after the invoice, 10 are agreed: accept or claim."
+ },
+ "w3-0090": {
+  "code": "two_subsets",
+  "type": "several_invoices_two_sets_fit",
+  "reason": "420+580 and 640+360 both make 1000.00."
+ },
+ "w3-0092": {
+  "code": "gap_unlisted",
+  "type": "cash_discount_too_much",
+  "reason": "3% taken, 2% agreed."
+ },
+ "w3-0146": {
+  "code": "late_discount",
+  "type": "cash_discount_too_late",
+  "reason": "2% taken 34 days after the invoice, 10 are agreed: accept or claim."
+ },
+ "w3-0207": {
+  "code": "two_candidates",
+  "type": "name_cut_off_two_fit",
+  "reason": "The payer's name is cut off and fits two customers with the same open amount."
+ },
+ "w3-0239": {
+  "code": "amount_differs",
+  "type": "invoice_differs_from_order",
+  "reason": "Ordered 1260.00, invoiced 1134.00: 10% off, or goods missing."
+ },
+ "w3-0304": {
+  "code": "gap_unlisted",
+  "type": "paid_short_no_explanation",
+  "reason": "364.20 short, nothing said: part payment, complaint or goods returned."
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "name": "Nachtfahrt Events",
+ "processors": {
+  "swiftcard": [
+   "SWIFTCARD",
+   "SWC"
+  ],
+  "handi": [
+   "HANDI"
+  ]
+ },
+ "methods": {
+  "card": "swiftcard",
+  "paylink": "handi"
+ },
+ "platforms": {
+  "pulse": [
+   "PULSE"
+  ],
+  "orbit": [
+   "ORBIT"
+  ]
+ },
+ "bank_fee_words": [
+  "ACCOUNT FEE"
+ ],
+ "incoming_charges": [
+  "7.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "swiftcard/eu": {
+   "percent": "0.014",
+   "fixed": "0.25"
+  },
+  "handi/eu": {
+   "percent": "0.0150",
+   "fixed": "0.00"
+  }
+ },
+ "chargeback_fee": {
+  "swiftcard": "15.00",
+  "handi": "12.00"
+ },
+ "payout_days": 5
+}

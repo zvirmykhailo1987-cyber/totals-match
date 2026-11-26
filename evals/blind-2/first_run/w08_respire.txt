@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Misha\vitryny\totals-match\src\totalsmatch\evals.py", line 561, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Misha\vitryny\totals-match\src\totalsmatch\evals.py", line 530, in main
+    out = score_folder(a.folder) if a.folder else score_blind(a.blind)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Misha\vitryny\totals-match\src\totalsmatch\evals.py", line 453, in score_folder
+    return _folder(folder)[0]
+           ^^^^^^^^^^^^^^^
+  File "C:\Misha\vitryny\totals-match\src\totalsmatch\evals.py", line 487, in _folder
+    got, res, times = evaluate(world, truth)
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Misha\vitryny\totals-match\src\totalsmatch\evals.py", line 294, in evaluate
+    lookup = lookup_matches(world)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Misha\vitryny\totals-match\src\totalsmatch\lookup.py", line 178, in lookup_matches
+    return Lookup(w).run()
+           ^^^^^^^^^^^^^^^
+  File "C:\Misha\vitryny\totals-match\src\totalsmatch\lookup.py", line 51, in run
+    self.sales()
+  File "C:\Misha\vitryny\totals-match\src\totalsmatch\lookup.py", line 67, in sales
+    same = sorted(
+           ^^^^^^^
+TypeError: can't compare datetime.datetime to datetime.date
