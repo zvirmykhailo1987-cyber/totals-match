@@ -968,6 +968,19 @@ def test_h8_runs_and_a_polling_console_side_by_side(tmp_path, quick, monkeypatch
     monkeypatch.setenv("TM_AUDIT", str(tmp_path / "audit.db"))
     monkeypatch.setenv("TM_LOCK_WAIT_S", "30")
     pipeline.run(url, tmp_path / "in", tmp_path / "out", settings())
+    held = threading.Event()
+
+    def read_slowly():
+        with pipeline.reading(url):
+            held.set()
+            time.sleep(0.5)
+
+    reader = threading.Thread(target=read_slowly)
+    reader.start()
+    held.wait()
+    with pipeline.warehouse_lock(url):  # a run that meets a reader waits for it, every time, not only when the timing allows
+        pass
+    reader.join()
     live = snapshot.Live(every_s=0)
     stop, broken = threading.Event(), []
 
