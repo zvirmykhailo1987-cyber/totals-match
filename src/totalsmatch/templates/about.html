@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block content %}
+<div class="prose">
+<h1>About</h1>
+<p>totals-match brings together what a small business already has (shop orders, processor lines and payouts, invoices, ad spend, bank lines), finds what belongs together, and proves the result to the cent. It proposes; a person decides.</p>
+<h2>How it decides</h2>
+<ul>
+<li><strong>An amount alone never decides.</strong> A match needs two independent facts (a number, a counterparty, a descriptor, a customer token, a day in the expected window, an amount), and no other explanation may have the same facts.</li>
+<li><strong>Everything else is a question</strong> for the accountant, with those answers that would tie.</li>
+<li><strong>Nothing leaks.</strong> A match that does not add up cannot be made; what is not matched stays open; both are proved again for every page.</li>
+</ul>
+<h2>What it does not do</h2>
+<ul>
+<li>It books nothing, pays nothing and sends nothing.</li>
+<li>It does not decide about tax, or whether a customer is right.</li>
+<li>It reads reference rates, contracts and known bank charges from the settings; wrong settings give wrong explanations (the totals still tie).</li>
+</ul>
+<h2>Models</h2>
+<p>Off by default, and off in this demo. When switched on, a model may be asked about a question with two or more answers. Its opinion is shown next to the question only if code finds its quotes word for word in the line and the answer. It can never answer.</p>
+<h2>Privacy</h2>
+<p>{% if demo %}This demo holds synthetic data only. Your visit gets a random session cookie and, when you change something, its own copy of the books in memory; both are gone after two idle hours. Names you type stay in that copy. Do not upload real data.{% else %}The books stay in this installation: the warehouse, the audit log and the reports. Nothing is sent to anyone.{% endif %}</p>
+<h2>Open source</h2>
+<p>MIT licence. Fonts: IBM Plex (SIL Open Font License). Icons: Lucide (ISC).</p>
+</div>
+{% endblock %}

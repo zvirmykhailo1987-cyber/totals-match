@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Open items{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Open items</h1><p class="lead">What no match explains yet, and how long it has been open. Invoices count from their due date.</p></div></div>
+<form class="filters" method="get">
+  <label class="field">Where<select name="leg"><option value="">Everywhere</option>{% for x in LEGS %}<option value="{{ x }}"{% if f.leg == x %} selected{% endif %}>{{ LEG_NAME[x] }}</option>{% endfor %}</select></label>
+  <label class="field">What<select name="kind"><option value="">Anything</option>{% for k, n in counts.most_common() %}<option value="{{ k }}"{% if f.kind == k %} selected{% endif %}>{{ k.replace('_', ' ') | capitalize }} ({{ n }})</option>{% endfor %}</select></label>
+  <button class="btn" type="submit">{{ m.icon('filter') }}Show</button>
+</form>
+{% if rows %}
+<div class="card"><h2 class="h3">By age, EUR</h2><div class="hbars gap">{% for b in bands %}<div class="hbar"><span>{{ b.name }} <span class="muted small">{{ b.n }} line{{ '' if b.n == 1 else 's' }}</span></span>{{ m.meter(b.w, 'fg') }}{{ m.amt(b.amount) }}</div>{% endfor %}</div></div>
+<div class="table-wrap rows gap"><table><thead><tr><th scope="col">Line</th><th scope="col">Where</th><th scope="col">About</th><th scope="col" class="n">Age, days</th><th scope="col" class="n">Open</th><th scope="col" class="n">EUR</th></tr></thead><tbody>
+{% for r in rows %}<tr><td class="main">{{ m.line(r.item, r.leg) }}<br><span class="small muted">{{ r.item.day | day }}</span></td><td>{{ LEG_NAME[r.leg] }}</td><td class="say small wrap-any">{{ r.item.party or r.item.sender }}{% if r.item.text %} · {{ r.item.text }}{% endif %}</td><td class="n" data-l="Age, days">{{ r.age }}</td><td class="n" data-l="Open">{{ m.amt(r.rem, r.item.currency) }}</td><td class="n key">{{ m.amt(r.base) }}</td></tr>{% endfor %}
+</tbody></table></div>
+{{ m.pager(total, page_n, pages, qs, 'open lines, largest first') }}
+{% else %}<div class="card">{{ m.empty('Nothing is open here.', 'check', '/open', 'Show all open items') }}</div>{% endif %}
+{% endblock %}

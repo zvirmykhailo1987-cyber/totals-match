@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ KIND_NAME.get(m_.kind, m_.kind) }}{% endblock %}
+{% block content %}
+<div class="head"><div><div class="eyebrow">{{ LEG_TITLE[m_.leg] }} · match {{ m_.key }}</div><h1>{{ KIND_NAME.get(m_.kind, m_.kind) }}</h1></div><div class="actions">{{ m.state(m_) }}</div></div>
+<div class="split">
+<div>
+<div class="t-account">
+  <div class="t-cols">
+    <div class="t-col"><h2 class="h3">{{ 'What should be' }}</h2>
+    {% for i, a in left[:12] %}{{ m.t_line(i, a, m_.leg) }}{% else %}<p class="muted small">Nothing on this side: the line explains itself.</p>{% endfor %}
+    {% if left | length > 12 %}<details><summary>{{ left | length - 12 }} more lines</summary>{% for i, a in left[12:] %}{{ m.t_line(i, a, m_.leg) }}{% endfor %}</details>{% endif %}</div>
+    <div class="t-col"><h2 class="h3">What there is</h2>
+    {% for i, a in right %}<div class="t-line"><span>{{ m.line(i, m_.leg) }}{% if a.amount != i.amount %} <span class="tag">part of {{ i.amount | money(i.currency) }}</span>{% endif %}</span>{{ m.amt(a.base) }}<span class="more">{{ i.day | day }}{% if i.party %} · {{ i.party }}{% endif %}{% if i.text %} · {{ i.text }}{% endif %}{% if i.currency != 'EUR' %} · {{ a.amount | money(i.currency) }}{% endif %}</span></div>{% endfor %}
+    {% for c in m_.components %}<div class="t-line part"><span>{{ COMPONENTS[c.kind] }}</span>{{ m.amt(c.base) }}</div>{% endfor %}</div>
+  </div>
+  <div class="t-sum"><div><span>EUR</span><span class="double">{{ m.amt(left_sum) }}</span></div><div><span>EUR</span><span class="double">{{ m.amt(right_sum) }}</span></div></div>
+</div>
+</div>
+<aside class="stack">
+  <div class="card"><h2 class="h3">Why</h2><ul class="why">{% for w in m_.why %}<li>{{ m.icon('check') }}<span>{{ w }}</span></li>{% endfor %}</ul>
+  {% if about %}<p class="small muted gap">About {% for i in about %}{{ m.line(i, m_.leg) }}{{ ', ' if not loop.last }}{% endfor %}.</p>{% endif %}</div>
+  <div class="card"><h2 class="h3">Is it wrong?</h2><p class="small muted gap-s">Undoing is an entry in the audit log. {% if confirmed %}The question comes back.{% else %}The lines become a question, and this exact match is not made again.{% endif %}</p>
+  <form class="undo gap" method="post" action="/matches/{{ m_.key }}/undo"><input type="hidden" name="csrf" value="{{ csrf }}">
+    {% if demo %}<label class="field">Who<input type="text" name="who" value="{{ who }}" maxlength="60" required autocomplete="off"></label>{% endif %}
+    <label class="field">Why<input type="text" name="reason" maxlength="300" required autocomplete="off"></label>
+    <button class="btn" type="submit">{{ m.icon('undo') }}Undo this match</button></form></div>
+</aside>
+</div>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Proof{% endblock %}
+{% block content %}
+<div class="head"><div><h1>The proof</h1><p class="lead">Recomputed from the lines and the matches each time, from scratch. Two things must hold, to the cent: what the sources sum to is matched, in question or open; and what matched on the left is what matched on the right plus named differences.</p></div></div>
+{% set excluded = not_converted %}{% if excluded %}<div class="note bad flash">{{ m.icon('alert') }}<span>{{ excluded | length }} rows are in a currency without a reference rate and are outside the proof: {% for s_, k, v, c in excluded[:5] %}{{ k }} ({{ v | money(c) }}){{ ', ' if not loop.last }}{% endfor %}{% if excluded | length > 5 %} and more{% endif %}.</span></div>{% endif %}
+{% for leg in LEGS %}{% set p = proofs[leg] %}
+<section{% if loop.first %} class="gap-l"{% endif %}>
+<h2>{{ LEG_TITLE[leg] }}</h2><p class="sub">{{ LEG_SAYS[leg] }}. EUR.</p>
+<div class="t-account"><div class="t-cols">
+<div class="t-col"><h3>What should be</h3>
+ <div class="t-line"><span>Matched</span>{{ m.amt(p.left_matched) }}</div><div class="t-line"><span>In question</span>{{ m.amt(p.left_asked) }}</div><div class="t-line"><span>Open</span>{{ m.amt(p.left_open) }}</div></div>
+<div class="t-col"><h3>What there is</h3>
+ <div class="t-line"><span>Matched</span>{{ m.amt(p.right_matched) }}</div><div class="t-line"><span>In question</span>{{ m.amt(p.right_asked) }}</div><div class="t-line"><span>Open</span>{{ m.amt(p.right_open) }}</div></div>
+</div><div class="t-sum"><div><span>Source total</span><span class="double">{{ m.amt(p.left_total) }}</span></div><div><span>Source total</span><span class="double">{{ m.amt(p.right_total) }}</span></div></div></div>
+<div class="proof-two gap">
+<div class="card"><h3>Left matched less right matched</h3><table class="sum gap-s">
+<tr><td>Left matched</td><td>{{ m.amt(p.left_matched) }}</td></tr><tr><td>Right matched</td><td>{{ m.amt(-p.right_matched) }}</td></tr>
+{% for k, v in p.components.items() %}<tr><td>{{ COMPONENTS[k] }}</td><td>{{ m.amt(-v) }}</td></tr>{% endfor %}
+<tr class="total"><td>Off by</td><td><span class="double">{{ m.amt(p.difference) }}</span></td></tr></table></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">Source</th><th scope="col" class="n">Lines</th><th scope="col" class="n">Total</th><th scope="col" class="n">Matched</th><th scope="col" class="n">In question</th><th scope="col" class="n">Open</th></tr></thead><tbody>
+{% for l in p.lines %}<tr><td class="nowrap">{{ l.kind.replace('_', ' ') | capitalize }} <span class="tag">{{ l.currency }}</span></td><td class="n">{{ l.count | num }}</td><td class="n">{{ m.amt(l.total) }}</td><td class="n">{{ m.amt(l.matched) }}</td><td class="n">{{ m.amt(l.asked) }}</td><td class="n">{{ m.amt(l.open) }}</td></tr>{% endfor %}
+</tbody></table></div></div>
+</section>{% endfor %}
+{% endblock %}

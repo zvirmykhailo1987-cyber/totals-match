@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block title %}Overview{% endblock %}
+{% block content %}
+<div class="head">
+  <div><h1>Do the totals match?</h1>
+  <p class="lead">Orders, processor lines, payouts, invoices, ad spend and bank lines up to {{ as_of | day }}, compared to the cent.</p></div>
+  <div class="actions"><a class="btn" href="/report">{{ m.icon('doc') }}Report</a><a class="btn" href="/export.xlsx">{{ m.icon('download') }}Workbook</a></div>
+</div>
+
+<div class="verdict {{ '' if ties and bridge.ties else 'bad' }}">
+  <div>
+    <p class="say">{% if ties and bridge.ties %}Every match ties to the cent.{% else %}The totals do not tie.{% endif %}</p>
+    <p class="gap-s muted">{{ s.auto | num }} matches were made by rules, {{ s.confirmed | num }} by a person. {{ s.questions | num }} lines could not be decided without guessing, so they are questions.</p>
+    <p class="gap"><a class="btn primary" href="/questions">{{ m.icon('ask') }}Answer {{ s.questions | num }} questions</a></p>
+  </div>
+  <table class="sum">
+    <tr><td>Bank lines explained</td><td>{{ m.amt(s.bank_explained) }}</td></tr>
+    <tr><td>In question</td><td>{{ m.amt(s.bank_asked) }}</td></tr>
+    <tr><td>Open, no document explains them</td><td>{{ m.amt(s.bank_open) }}</td></tr>
+    <tr class="total"><td>Everything that moved at the bank, EUR</td><td><span class="double">{{ m.amt(s.bank_total) }}</span></td></tr>
+    <tr><td class="muted">Difference inside all matches</td><td>{{ m.amt(s.difference) }}</td></tr>
+  </table>
+</div>
+
+<div class="cards">
+  <a class="card kpi" href="/alerts"><div class="v">{{ costs['owed to us'] | money }}</div><div class="l">EUR owed to the shop: payouts, fees, invoices, orders</div></a>
+  <a class="card kpi" href="/alerts"><div class="v">{{ costs['we owe'] | money }}</div><div class="l">EUR the shop owes back: paid or charged twice</div></a>
+  <a class="card kpi" href="/alerts"><div class="v">{{ costs['lost'] | money }}</div><div class="l">EUR lost to chargebacks and their fees</div></a>
+  <a class="card kpi ask" href="/questions"><div class="v">{{ s.question_base | money }}</div><div class="l">EUR in the {{ s.questions }} lines that wait for an answer</div></a>
+</div>
+
+<section>
+  <h2>From orders to the bank</h2>
+  <p class="sub">Each bold row is summed on its own from its source; the rows between two bold ones are taken from the matches. They have to meet. {% if bridge.ties %}They do.{% else %}<strong>They do not.</strong>{% endif %} Amounts in EUR.</p>
+  <div class="card">
+    <div class="fall-axis" aria-hidden="true"><span></span><div class="scale">{% for t in fall.ticks[:-1] %}<span>{{ t.v | num }}</span>{% endfor %}</div><span class="right">EUR</span></div>
+    <div class="fall">
+    {% for r in fall.rows %}
+      <div class="fall-row {{ r.kind }}"><span>{{ r.label }}{% if r.note %}<small>{{ r.note }}</small>{% endif %}</span>
+      <svg class="bar" viewBox="0 0 100 18" preserveAspectRatio="none" role="img" aria-label="{{ r.label }}: {{ r.amount | money('EUR') }}">{% for t in fall.ticks %}<line class="tick" x1="{{ t.x }}" x2="{{ t.x }}" y1="0" y2="18"/>{% endfor %}<rect class="{{ r.kind }}" x="{{ r.x }}" y="2" width="{{ r.w }}" height="14"/></svg>
+      <span class="amt">{{ r.amount | money(none, r.kind != 'total') }}</span></div>
+    {% endfor %}
+    </div>
+    <div class="legend"><span><i></i>Sum of a source</span><span><i class="open"></i>Takes away</span><span><i class="s1"></i>Adds</span></div>
+  </div>
+</section>
+
+<div class="two">
+  <section>
+    <h2>Largest questions</h2>
+    <p class="sub">An amount alone never decides. These had too few facts, or facts that disagree.</p>
+    <div class="card">{% if asks %}<ul class="list">{% for a, i, v in asks %}
+      <li><a href="/questions/{{ a.key }}">{{ REASON_NAME.get(a.reason, a.reason) }}</a>{{ m.amt(v) }}<span class="more">{{ describe(i) }}{% if i.party %}, {{ i.party }}{% endif %} · {{ a.candidates | length }} possible answer{{ '' if a.candidates | length == 1 else 's' }}</span></li>{% endfor %}</ul>
+      {% else %}{{ m.empty('No questions are open.') }}{% endif %}</div>
+  </section>
+  <section>
+    <h2>Alerts</h2>
+    <p class="sub">What stands out, with what it costs. Costs of different meaning are not added up.</p>
+    <div class="card">{% if alerts %}<ul class="list">{% for a in alerts %}
+      <li><a href="/alerts/{{ a.id }}">{{ a.title }}</a>{{ m.amt(a.cost) }}<span class="more">{{ a.rows | length }} line{{ '' if a.rows | length == 1 else 's' }} · {{ a.cost_means }}</span></li>{% endfor %}</ul>
+      {% else %}{{ m.empty('Nothing stands out.') }}{% endif %}</div>
+  </section>
+</div>
+
+<div class="two">
+  <section>
+    <h2>What the bank lines turned out to be</h2>
+    <p class="sub">Money in and out, absolute, EUR.</p>
+    <div class="card"><div class="hbars">{% for r in bank %}<div class="hbar"><span>{{ r.name }}</span>{{ m.meter(r.w, r.cls) }}{{ m.amt(r.amount) }}</div>{% endfor %}</div></div>
+  </section>
+  <section>
+    <h2>How the matches were made</h2>
+    <p class="sub">{{ s.matches | num }} matches by what they needed.</p>
+    <div class="card"><div class="hbars">{% for k in kinds[:9] %}<div class="hbar"><a href="/matches?kind={{ k.kind }}">{{ KIND_NAME.get(k.kind, k.kind) }}</a>{{ m.meter('%.2f' | format(100 * k.n / kinds[0].n)) }}<span class="amt">{{ k.n | num }}</span></div>{% endfor %}</div></div>
+  </section>
+</div>
+{% endblock %}

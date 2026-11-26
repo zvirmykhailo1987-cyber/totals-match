@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Questions{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Questions for the accountant</h1>
+<p class="lead">Lines the rules would have had to guess. Every offered answer ties to the cent; choosing one is an entry in the audit log and can be taken back.</p></div></div>
+<form class="filters" method="get">
+  <label class="field">Where<select name="leg"><option value="">Everywhere</option>{% for x in LEGS %}<option value="{{ x }}"{% if f.leg == x %} selected{% endif %}>{{ LEG_NAME[x] }}</option>{% endfor %}</select></label>
+  <label class="field">Why<select name="reason"><option value="">Any reason</option>{% for k, n in counts.most_common() %}<option value="{{ k }}"{% if f.reason == k %} selected{% endif %}>{{ REASON_NAME.get(k, k) }} ({{ n }})</option>{% endfor %}</select></label>
+  <label class="field grow">Text or number<input type="search" name="q" value="{{ f.q }}" maxlength="80" placeholder="customer, invoice, order"></label>
+  <button class="btn" type="submit">{{ m.icon('filter') }}Show</button>
+</form>
+{% if rows %}
+<div class="table-wrap rows"><table><thead><tr><th scope="col">Question</th><th scope="col">Line</th><th scope="col" class="n">EUR</th><th scope="col" class="n">Answers</th></tr></thead><tbody>
+{% for a, i, v in rows %}<tr><td class="main"><a href="/questions/{{ a.key }}">{{ REASON_NAME.get(a.reason, a.reason) }}</a><br><span class="small muted">{{ a.question }}</span></td>
+<td class="say"><span class="nowrap">{{ describe(i) }}</span><br><span class="small">{{ i.day | day }}{% if i.party %} · {{ i.party }}{% endif %}</span></td><td class="n key">{{ m.amt(v) }}</td><td class="n" data-l="Answers">{{ a.candidates | length }}</td></tr>{% endfor %}
+</tbody></table></div>
+{{ m.pager(total, page_n, pages, qs, 'questions, largest first') }}
+{% else %}<div class="card">{{ m.empty('No open question fits this filter.' if f.leg or f.reason or f.q else 'No questions are open.', 'check', '/questions' if f.leg or f.reason or f.q else '/', 'Show all questions' if f.leg or f.reason or f.q else 'Back to the overview') }}</div>{% endif %}
+{% endblock %}

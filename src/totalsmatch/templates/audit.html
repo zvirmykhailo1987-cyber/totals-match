@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Audit log{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Audit log</h1><p class="lead">Every answer, undo and upload. Entries are only ever added; each carries the hash of the one before, so a changed or missing entry shows.</p></div><div class="actions">{% if ok %}<span class="chip ok">{{ m.icon('lock') }}chain intact</span>{% else %}<span class="chip bad">{{ m.icon('alert') }}{{ head }}</span>{% endif %}</div></div>
+{% if entries %}
+{% if ok %}<p class="note small">Last hash <span class="hash">{{ head }}</span>. Write it down elsewhere to be able to tell that nobody cut the end off.</p>{% endif %}
+<div class="table-wrap rows gap"><table><thead><tr><th scope="col" class="n">No.</th><th scope="col">When, UTC</th><th scope="col">Who</th><th scope="col">What</th><th scope="col">Reason</th><th scope="col">In force</th></tr></thead><tbody>
+{% for e in entries %}<tr><td class="n key">{{ e.seq }}</td><td class="nowrap">{{ e.at[:19].replace('T', ' ') }}</td><td class="nowrap">{{ e.who }}</td>
+<td class="main">{% if e.action == 'choose' %}Answered: {{ KIND_NAME.get(e.payload.candidate.kind, e.payload.candidate.kind) | lower }}<br><span class="small muted wrap-any">{{ e.payload.pivot }}</span>{% elif e.action == 'leave' %}Left open<br><span class="small muted wrap-any">{{ e.payload.pivot }}</span>{% elif e.action == 'undo' %}Undid a match: {{ KIND_NAME.get(e.payload.kind, e.payload.kind) | lower }}<br><span class="small muted wrap-any">{{ e.payload['items'][:4] | join(', ') }}</span>{% elif e.action == 'revoke' %}Took back entry {{ e.payload.seq }}{% elif e.action == 'resolve' %}Dealt with what was not loaded, number {{ e.payload.id }}{% else %}Added a file: {{ e.payload.file }}<br><span class="small muted">{{ e.payload.new }} new, {{ e.payload.changed }} changed</span>{% endif %}<br><span class="hash faint">{{ e.hash[:16] }}</span></td>
+<td class="wrap-any muted">{{ e.payload.reason or '' }}</td>
+<td class="take">{% if e.seq in live %}<form class="undo" method="post" action="/audit/{{ e.seq }}/revoke"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="who" value="{{ who or 'visitor' }}"><label class="sr" for="r{{ e.seq }}">Why take back entry {{ e.seq }}</label><input id="r{{ e.seq }}" type="text" name="reason" maxlength="300" required placeholder="why take it back"><button class="btn quiet" type="submit">{{ m.icon('undo') }}Take back</button></form>{% else %}<span class="faint">no</span>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>
+{% else %}<div class="card">{{ m.empty('The log is empty: nobody has answered anything yet.', 'lock', '/questions', 'Answer the first question') }}</div>{% endif %}
+{% endblock %}

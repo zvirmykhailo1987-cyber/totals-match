@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Alerts{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Alerts</h1><p class="lead">Each says what stands out, what it costs in EUR and what that number means. Nothing is sent; a person decides what to do.</p></div></div>
+<div class="cards">
+  <div class="card kpi"><div class="v">{{ costs['owed to us'] | money }}</div><div class="l">Owed to the shop</div></div>
+  <div class="card kpi"><div class="v">{{ costs['we owe'] | money }}</div><div class="l">The shop owes back</div></div>
+  <div class="card kpi"><div class="v">{{ costs['lost'] | money }}</div><div class="l">Lost</div></div>
+  <div class="card kpi ask"><div class="v">{{ costs['to check'] | money }}</div><div class="l">To check</div></div>
+</div>
+{% if alerts %}<div class="table-wrap rows gap-l"><table><thead><tr><th scope="col">Alert</th><th scope="col">Severity</th><th scope="col" class="n">Lines</th><th scope="col" class="n">EUR</th><th scope="col">Means</th></tr></thead><tbody>
+{% for a in alerts %}<tr><td class="main"><a href="/alerts/{{ a.id }}">{{ a.title }}</a><br><span class="small muted">{{ a.why }}</span></td><td><span class="chip {{ a.severity }}">{{ a.severity }}</span></td><td class="n" data-l="Lines">{{ a.rows | length }}</td><td class="n key">{{ m.amt(a.cost) }}</td><td class="nowrap">{{ a.cost_means }}</td></tr>{% endfor %}
+</tbody></table></div>{% else %}<div class="card gap-l">{{ m.empty('Nothing stands out.') }}</div>{% endif %}
+{% endblock %}

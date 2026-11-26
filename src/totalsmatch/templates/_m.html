@@ -1,0 +1,30 @@
+{# Shared pieces of the design system (docs/DESIGN.md). #}
+{% macro icon(name, cls='') -%}
+<svg class="i {{ cls }}" aria-hidden="true" focusable="false"><use href="/static/icons.svg#{{ name }}"></use></svg>
+{%- endmacro %}
+{% macro amt(v, cur='') -%}<span class="amt">{{ v | money(cur or none) }}</span>{%- endmacro %}
+{% macro state(m) -%}
+{%- if m.status == 'confirmed' -%}<span class="chip ok">{{ icon('approve') }}by {{ m.by or 'a person' }}</span>
+{%- else -%}<span class="chip">automatic</span>{%- endif -%}
+{%- endmacro %}
+{% macro line(item, leg) -%}<a href="/lines/{{ leg }}/{{ item.id | q }}">{{ describe(item) }}</a>{%- endmacro %}
+{% macro meter(w, cls='fg') -%}
+<svg class="bar" viewBox="0 0 100 14" preserveAspectRatio="none" aria-hidden="true"><rect class="bg" width="100" height="14" rx="2"/><rect class="{{ cls }}" width="{{ w }}" height="14" rx="2"/></svg>
+{%- endmacro %}
+{% macro empty(text, ic='check', href='/', action='Back to the overview') -%}
+<div class="empty" data-state="empty">{{ icon(ic) }}<p>{{ text }}</p><p><a class="btn" href="{{ href }}">{{ action }}</a></p></div>
+{%- endmacro %}
+{% macro pager(total, page_n, pages, qs, noun) -%}
+<div class="table-foot"><span>{{ total | num }} {{ noun }}{% if pages > 1 %}, page {{ page_n }} of {{ pages }}{% endif %}</span>
+{% if pages > 1 %}<span class="pager">{% if page_n > 1 %}<a href="{{ qs(page_n=page_n - 1) }}">Newer</a>{% else %}<span>Newer</span>{% endif %}{% if page_n < pages %}<a href="{{ qs(page_n=page_n + 1) }}">Older</a>{% else %}<span>Older</span>{% endif %}</span>{% endif %}</div>
+{%- endmacro %}
+{% macro columns(c, label) -%}
+<div class="chart-scroll"><svg class="chart" viewBox="0 0 {{ c.w }} {{ c.h }}" role="img" aria-label="{{ label }}">
+{% for t in c.ticks %}<line class="grid" x1="{{ c.x0 }}" x2="{{ c.x1 }}" y1="{{ t.y }}" y2="{{ t.y }}"/><text x="{{ c.x0 - 8 }}" y="{{ t.y | float + 4 }}" text-anchor="end">{{ t.v | num }}</text>{% endfor %}
+{% for b in c.bars %}<rect class="s{{ b.s }}" x="{{ b.x }}" y="{{ b.y }}" width="{{ b.w }}" height="{{ b.h }}" rx="1.5"><title>{{ b.tip }}</title></rect>{% endfor %}
+<line class="axis" x1="{{ c.x0 }}" x2="{{ c.x1 }}" y1="{{ c.base }}" y2="{{ c.base }}"/>
+{% for l in c.labels %}<text x="{{ l.x }}" y="{{ c.base + 20 }}" text-anchor="middle">{{ l.text }}</text>{% endfor %}
+</svg></div>
+{%- endmacro %}
+{% macro t_line(i, a, leg) -%}
+<div class="t-line"><span>{{ line(i, leg) }}{% if a.amount != i.amount %} <span class="tag">part of {{ i.amount | money(i.currency) }}</span>{% endif %}</span>{{ amt(a.base) }}<span class="more">{{ i.day | day }}{% if i.party %} · {{ i.party }}{% endif %}{% if i.currency != 'EUR' %} · {{ a.amount | money(i.currency) }}{% endif %}</span></div>{% endmacro %}

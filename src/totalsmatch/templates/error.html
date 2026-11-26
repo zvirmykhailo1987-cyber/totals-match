@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}{{ code }}{% endblock %}
+{% block content %}
+<div class="card center-page empty" data-state="error">{{ m.icon('alert') }}<h1>{{ {404: 'Not found', 403: 'Not allowed', 409: 'That did not work', 413: 'Too large', 429: 'Slow down'}.get(code, 'Something is off') }}</h1><p class="gap-s">{{ message }}</p><p><a class="btn" href="/">Back to the overview</a></p></div>
+{% endblock %}

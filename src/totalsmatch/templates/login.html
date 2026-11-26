@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="color-scheme" content="light dark"><title>Log in · totals-match</title><link rel="stylesheet" href="/static/app.css?v={{ version }}"><link rel="icon" href="/static/favicon.svg" type="image/svg+xml"></head>
+<body><main class="center-page"><form class="card stack" method="post" action="/login"><a class="brand" href="/login"><img src="/static/favicon.svg" alt="" width="26" height="26">totals-match</a>
+<h1>Log in</h1>{% if error %}<p class="note bad" role="alert">{{ error }}</p>{% endif %}
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<label class="field">Your name, for the audit log<input type="text" name="who" maxlength="60" required autocomplete="name"></label>
+<label class="field">Access code<input type="password" name="access" required autocomplete="current-password"></label>
+<p><button class="btn primary" type="submit">Log in</button></p></form></main></body></html>

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}{{ a.title }}{% endblock %}
+{% block content %}
+<div class="head"><div><div class="eyebrow">Alert · {{ a.cost_means }}</div><h1>{{ a.title }}</h1><p class="lead">{{ a.why }}</p></div><div class="actions"><span class="chip {{ a.severity }}">{{ a.severity }}</span><a class="btn" href="/alerts">All alerts</a></div></div>
+<div class="table-wrap rows"><table><thead><tr><th scope="col">Line</th><th scope="col">Detail</th><th scope="col">Day</th><th scope="col" class="n">EUR</th></tr></thead><tbody>
+{% for r in a.rows %}<tr><td class="main"><a href="/lines/{{ r.leg }}/{{ r.item | q }}">{{ r.item.partition(':')[2] if not r.item.startswith('bank:h:') else 'Bank line' }}</a></td><td class="say wrap-any">{{ r.label }}</td><td class="nowrap">{{ r.day | day }}</td><td class="n key">{{ m.amt(r.cost) }}</td></tr>{% endfor %}
+<tr class="total"><td class="main">Total</td><td></td><td></td><td class="n key"><span class="double">{{ m.amt(a.cost) }}</span></td></tr>
+</tbody></table></div>
+{% endblock %}

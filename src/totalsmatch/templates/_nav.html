@@ -1,0 +1,17 @@
+{% macro a(href, ic, text, on, n=none, cls='') -%}
+<a href="{{ href }}"{% if on %} aria-current="page"{% endif %}><svg class="i" aria-hidden="true"><use href="/static/icons.svg#{{ ic }}"></use></svg>{{ text }}{% if n is not none %}<span class="n {{ cls }}">{{ n }}</span>{% endif %}</a>
+{%- endmacro %}
+<nav class="nav" aria-label="Main">
+{{ a('/', 'home', 'Overview', path == '/') }}
+{{ a('/questions', 'ask', 'Questions', path.startswith('/questions'), n_asks, 'ask' if n_asks else '') }}
+{{ a('/matches', 'link', 'Matches', path.startswith('/matches')) }}
+{{ a('/open', 'inbox', 'Open items', path.startswith('/open')) }}
+{{ a('/alerts', 'alert', 'Alerts', path.startswith('/alerts'), n_alerts) }}
+{{ a('/proof', 'scale', 'Proof', path == '/proof') }}
+{{ a('/sales', 'trend', 'Sales and ads', path == '/sales') }}
+<div class="sep"></div>
+{{ a('/loads', 'db', 'Loads', path in ('/loads', '/upload')) }}
+{{ a('/audit', 'lock', 'Audit log', path == '/audit') }}
+{{ a('/quality', 'flask', 'Quality', path == '/quality') }}
+{{ a('/about', 'book', 'About', path == '/about') }}
+</nav>

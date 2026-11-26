@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reconciliation up to {{ s.as_of }}</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#1d2433;--mute:#566072;--line:#d9dee6;--accent:#0f6e6a;--bad:#a3242f}
+@media (prefers-color-scheme:dark){:root{--bg:#12171a;--ink:#e9eef0;--mute:#a9b4b8;--line:#323c41;--accent:#6fd0c8;--bad:#ff9a9a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:28px 16px 48px}h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}h2{font-size:17px;margin:30px 0 8px}
+p{margin:0 0 10px}.m{color:var(--mute)}.ok{color:var(--accent);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.w{overflow-x:auto;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}tr:last-child td{border-bottom:0}th{font-weight:500;color:var(--mute);font-size:12.5px}
+.n{text-align:right;white-space:nowrap}ul{padding-left:20px;margin:0}li{margin:6px 0}
+@media print{main{max-width:none}.w{border:0}}
+</style></head><body><main>
+<h1>{{ name }}</h1>
+<p class="m">Reconciliation up to {{ s.as_of }}{% if run %} · run {{ run.run_id }}{% endif %} · all amounts in EUR</p>
+<p>{% if s.ties %}<span class="ok">Ties to the cent.</span>{% else %}<span class="bad">DOES NOT TIE.</span>{% endif %}
+{{ s.matches }} matches: {{ s.auto }} automatic, {{ s.confirmed }} confirmed by a person. {{ s.questions }} questions wait for the accountant.</p>
+<h2>The proof</h2>
+<div class="w"><table><thead><tr><th scope="col">Leg</th><th scope="col" class="n">Left matched</th><th scope="col" class="n">Right matched</th><th scope="col" class="n">Differences explained</th><th scope="col" class="n">In question, left</th><th scope="col" class="n">right</th><th scope="col" class="n">Open, left</th><th scope="col" class="n">right</th><th scope="col" class="n">Off by</th></tr></thead><tbody>
+{% for leg in legs %}{% set p = proofs[leg] %}<tr><td>{{ leg_title[leg] }}</td><td class="n">{{ p.left_matched | money }}</td><td class="n">{{ p.right_matched | money }}</td><td class="n">{{ (p.components.values() | sum) | money if p.components else '0.00' }}</td><td class="n">{{ p.left_asked | money }}</td><td class="n">{{ p.right_asked | money }}</td><td class="n">{{ p.left_open | money }}</td><td class="n">{{ p.right_open | money }}</td><td class="n {{ 'ok' if p.ties else 'bad' }}">{{ p.difference | money }}</td></tr>
+{% endfor %}</tbody></table></div>
+{% if outside.refused or outside.rejected or excluded %}<h2>Not in these numbers</h2><ul>
+{% for x in outside.refused %}<li><strong class="bad">File {{ x.origin }} was refused whole:</strong> {{ x.reason }}</li>{% endfor %}
+{% for x in outside.rejected %}<li>{{ x.rows }} rows of {{ x.origin }} could not be read<ul>{% for w in x.what[:20] %}<li>row {{ w.row }}: {{ w.reason }}</li>{% endfor %}</ul></li>{% endfor %}
+{% for src, cur, amount in excluded %}<li><strong class="bad">{{ sources[src].title }}: {{ amount | money(cur) }}</strong> without a reference rate, not converted</li>{% endfor %}
+</ul>{% endif %}
+<h2>What explains the differences</h2>
+<div class="w"><table><tbody>
+{% for leg in legs %}{% for k, v in proofs[leg].components.items() %}<tr><td>{{ components[k] }}</td><td class="m">{{ leg_title[leg] }}</td><td class="n">{{ v | money }}</td></tr>{% endfor %}{% endfor %}
+</tbody></table></div>
+<h2>Alerts</h2>
+{% if alerts %}<div class="w"><table><thead><tr><th scope="col">Alert</th><th scope="col" class="n">Lines</th><th scope="col" class="n">EUR</th><th scope="col">The number means</th></tr></thead><tbody>
+{% for a in alerts %}<tr><td>{{ a.title }}<br><span class="m">{{ a.why }}</span></td><td class="n">{{ a.rows | length }}</td><td class="n">{{ a.cost | money }}</td><td>{{ a.cost_means }}</td></tr>
+{% endfor %}</tbody></table></div>{% else %}<p class="m">None.</p>{% endif %}
+<h2>Largest questions</h2>
+{% if asks %}<ul>{% for a, i, b in asks %}<li><strong>{{ describe(i) }}</strong>, {{ b | money }} EUR. {{ a.question }}</li>{% endfor %}</ul>{% else %}<p class="m">None open.</p>{% endif %}
+<p class="m" style="margin-top:28px">Audit log {{ 'intact, last entry ' ~ audit[1][:16] if audit[0] else 'BROKEN: ' ~ audit[1] }}. Written by rules; no model was asked. Nothing was sent anywhere.</p>
+</main></body></html>

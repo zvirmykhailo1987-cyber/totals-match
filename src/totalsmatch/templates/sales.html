@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Sales and ads{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Sales and ads</h1><p class="lead">From the same reconciled lines as the proof. Foreign orders in EUR at the day's reference rate, cancelled orders left out.</p></div></div>
+{% if weeks %}
+<section class="gap"><h2>Orders per week</h2><p class="sub">EUR, weeks starting on Monday. The first and the last week are not whole.</p><div class="card">{{ m.columns(chart, 'Orders per week in EUR') }}</div></section>
+<section><h2>Ad spend per week</h2><p class="sub">EUR, as the platforms report it.</p><div class="card">{{ m.columns(ads, 'Ad spend per week in EUR, by platform') }}<div class="legend">{% for p in platforms %}<span><i class="s{{ loop.index0 }}"></i>{{ p }}</span>{% endfor %}</div></div></section>
+<section><h2>By channel</h2><p class="sub">The channel is the last one the shop recorded for an order. It does not prove that the ad caused the sale.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Channel</th><th scope="col" class="n">Orders</th><th scope="col" class="n">Sales</th><th scope="col" class="n">Refunds</th><th scope="col" class="n">Ad spend</th><th scope="col" class="n">Left</th><th scope="col" class="n">Net sales per ad euro</th></tr></thead><tbody>
+{% for c in channels %}<tr><td>{{ c.name }}</td><td class="n">{{ c.orders | num }}</td><td class="n">{{ m.amt(c.sales) }}</td><td class="n">{{ m.amt(c.refunds) }}</td><td class="n">{% if c.ads %}{{ m.amt(c.ads) }}{% else %}<span class="faint">none</span>{% endif %}</td><td class="n">{{ m.amt(c.left) }}</td><td class="n">{% if c.per_euro is not none %}{{ m.amt(c.per_euro) }}{% else %}<span class="faint">—</span>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div></section>
+<section><h2>Processor fees against the contract</h2><p class="sub">Fees on charges, EUR. The contract is the one in the settings.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Processor, cards</th><th scope="col" class="n">Charged</th><th scope="col" class="n">Fees</th><th scope="col" class="n">Share</th><th scope="col" class="n">By contract</th><th scope="col" class="n">Too much</th></tr></thead><tbody>
+{% for f in fees %}<tr><td>{{ f.sender }}, {{ f.region }}</td><td class="n">{{ m.amt(f.gross) }}</td><td class="n">{{ m.amt(f.fee) }}</td><td class="n">{% if f.gross %}{{ '%.2f' | format(100 * f.fee / f.gross) }}%{% else %}—{% endif %}</td><td class="n">{{ m.amt(f.agreed) }}</td><td class="n">{% if f.over %}<strong>{{ m.amt(f.over) }}</strong>{% else %}<span class="faint">0.00</span>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div></section>
+{% else %}<div class="card">{{ m.empty('No orders are loaded yet.', 'inbox', '/loads', 'See the loads') }}</div>{% endif %}
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}{{ REASON_NAME.get(a.reason, a.reason) }}{% endblock %}
+{% block content %}
+<div class="head"><div><div class="eyebrow">Question {{ at }} of {{ of }} · {{ LEG_NAME[a.leg] }}</div><h1>{{ REASON_NAME.get(a.reason, a.reason) }}</h1></div>
+<div class="actions">{% if before %}<a class="btn" href="/questions/{{ before }}">Previous</a>{% endif %}{% if after %}<a class="btn" href="/questions/{{ after }}">Next</a>{% endif %}<a class="btn" href="/questions">All</a></div></div>
+<div class="q-line">
+  <div class="what"><strong>{{ m.line(i, a.leg) }}</strong>{{ m.amt(i.amount, i.currency) }}</div>
+  <div class="small muted">{{ i.day | day }}{% if i.sender %} · {{ i.sender }}{% endif %}{% if lg.rem[i.id] != i.amount %} · {{ lg.rem[i.id] | money(i.currency) }} left of it{% endif %}</div>
+  {% if i.party or i.text %}<div class="text">{{ i.party }}{% if i.party and i.text %} · {% endif %}{{ i.text }}</div>{% endif %}
+  <p class="ask-text">{{ a.question }}</p>
+</div>
+<form method="post" action="/questions/{{ a.key }}">
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<fieldset class="answers"><legend class="sr">Answers</legend>
+{% for c, left, right in answers %}
+<label class="answer"><input type="radio" name="choice" value="{{ c.key }}" required>
+<span><span class="top"><strong>{{ KIND_NAME.get(c.kind, c.kind) }}</strong>{% if suggestion and suggestion.candidate == c.key %}<span class="chip ok">{{ m.icon('flask') }}a model would choose this</span>{% endif %}</span>
+<span class="small muted">{{ c.why | join('. ') }}</span>
+<table class="calc">
+{% for x, part in left %}<tr><td>{{ describe(x) }}{% if x.party and x.party != i.party %}, {{ x.party }}{% endif %}{% if x.kind != 'ad_spend' %}, {{ x.day | day }}{% endif %}{% if part is not none %} <span class="tag">part</span>{% endif %}</td><td>{{ m.amt(part if part is not none else lg.rem[x.id], x.currency) }}</td></tr>{% endfor %}
+{% for k in c.components %}<tr><td>{{ COMPONENTS[k.kind] }}</td><td>{{ m.amt(-k.amount if k.amount else -k.base, k.currency) }}</td></tr>{% endfor %}
+{% for x, part in right %}<tr class="total"><td>{{ describe(x) }}</td><td>{{ m.amt(part if part is not none else lg.rem[x.id], x.currency) }}</td></tr>{% endfor %}
+</table></span></label>
+{% endfor %}
+{% if not answers %}<p class="note">No combination of open documents adds up to this line, so there is nothing to choose. Leave it open with a reason; when the missing document arrives, it is looked at again.</p>{% endif %}
+<label class="answer"><input type="radio" name="choice" value="leave" required><span><strong>Leave it open</strong><br><span class="small muted">None of these, or not now. It stays in the open items with your reason and is not asked again.</span></span></label>
+</fieldset>
+{% if suggestion %}<p class="note model gap">A model's opinion, for you to check: {{ suggestion.explanation }} It points to “{{ suggestion.line_quote }}” and “{{ suggestion.answer_quote }}”. It cannot decide anything.</p>{% endif %}
+<div class="decide">
+  {% if demo %}<label class="field">Who decides<input type="text" name="who" value="{{ who }}" maxlength="60" required placeholder="any name" autocomplete="off"></label>{% else %}<span class="small muted">Recorded as<br><strong>{{ who }}</strong></span>{% endif %}
+  <label class="field">Why (required when it stays open)<input type="text" name="reason" maxlength="300" placeholder="asked the customer, see mail of 3 Nov" autocomplete="off"></label>
+  <button class="btn primary" type="submit">{{ m.icon('check') }}Record the answer</button>
+</div>
+</form>
+{% endblock %}

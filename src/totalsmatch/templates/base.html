@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>{% block title %}Overview{% endblock %} · totals-match</title>
+<meta name="description" content="Reconciliation that ties to the cent and says why.">
+<link rel="preload" href="/static/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/app.css?v={{ version }}">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+{% import "_m.html" as m with context %}
+<a class="sr" href="#content">Skip to content</a>
+<div class="frame">
+<aside class="side">
+  <a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="26" height="26">totals-match</a>
+  <div class="shop">{{ shop }}</div>
+  {% include "_nav.html" %}
+  <div class="side-foot">
+    {% if demo %}<p>Your own copy of the demo books.{% if changed %} You changed it.{% endif %}</p>
+    {% if changed %}<form method="post" action="/reset"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn quiet" type="submit">{{ m.icon('undo') }}Start over</button></form>{% endif %}
+    {% else %}<p>{{ who }}</p><form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn quiet" type="submit">{{ m.icon('logout') }}Log out</button></form>{% endif %}
+  </div>
+</aside>
+<div>
+<div class="topbar"><div><a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="26" height="26">totals-match</a>
+  <details><summary>{{ m.icon('menu') }}Menu</summary>{% include "_nav.html" %}</details></div></div>
+<main id="content" data-state="{{ state | default('ready') }}">
+{% if log_problem %}<div class="note bad" role="alert">{{ m.icon('alert') }}<span><strong>No decision is applied.</strong> {{ log_problem | capitalize }}. Compare the log with a backup before anything is booked.</span></div>{% endif %}
+{% if outside.refused or outside.rejected or excluded %}<div class="note warn" role="status">{{ m.icon('alert') }}<span>Not in these numbers: {% if outside.refused %}{{ outside.refused | length }} refused file{{ 's' if outside.refused | length > 1 }}{% endif %}{% if outside.refused and (outside.rejected or excluded) %}, {% endif %}{% if outside.rejected %}{% set gone = outside.rejected | sum(attribute='rows') %}{{ gone }} rejected row{{ 's' if gone > 1 }}{% endif %}{% if outside.rejected and excluded %}, {% endif %}{% if excluded %}{{ excluded }} amount{{ 's' if excluded > 1 }} without a reference rate{% endif %}. <a href="/loads">What is missing</a></span></div>{% endif %}
+{% for kind, text in flash %}<div class="note flash {{ kind }}" role="status">{{ m.icon('check' if kind == 'ok' else 'alert') }}<span>{{ text }}</span></div>{% endfor %}
+{% block content %}{% endblock %}
+</main>
+<footer class="foot">
+  <p>{% if demo %}Synthetic data of an invented shop, up to {{ as_of | day }}. No person and no company in it is real.{% else %}Data up to {{ as_of | day }}, from {{ origin }}.{% endif %} Decided by rules; no model decides anything. Nothing is sent anywhere.</p>
+  <p>© 2026 Mykhailo Zvir · MIT · v{{ version }}</p>
+</footer>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Add a file{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Add a file</h1><p class="lead">A CSV export, as the sender writes it: commas or semicolons, decimal points or commas, known column names. {% if demo %}It goes into your own copy of the books, in memory, and is gone after two idle hours. <strong>Do not upload real data here.</strong>{% endif %}</p></div></div>
+{% if error %}<div class="note bad flash">{{ m.icon('alert') }}<span>{{ error }}</span></div>{% endif %}
+{% if result %}
+<div class="note {{ 'ok' if result.ok else 'bad' }} flash">{{ m.icon('check' if result.ok else 'alert') }}<span>{% if result.ok %}Read {{ result.read }} rows: {{ result.new }} new, {{ result.changed }} changed, {{ result.unchanged }} unchanged, {{ result.rejected }} rejected.{% else %}The file was refused whole, nothing was added.{% endif %}</span></div>
+<div class="two">
+<div class="card"><h2 class="h3">What changed in the books</h2><table class="sum three gap-s">
+<tr><td></td><td>before</td><td>now</td></tr>
+<tr><td>Matches</td><td><span class="amt">{{ result.before.matches | num }}</span></td><td><span class="amt">{{ result.after.matches | num }}</span></td></tr>
+<tr><td>Questions</td><td><span class="amt">{{ result.before.questions | num }}</span></td><td><span class="amt">{{ result.after.questions | num }}</span></td></tr>
+<tr><td>Bank explained, EUR</td><td>{{ m.amt(result.before.bank_explained) }}</td><td>{{ m.amt(result.after.bank_explained) }}</td></tr>
+<tr class="total"><td>Difference inside matches, EUR</td><td>{{ m.amt(result.before.difference) }}</td><td><span class="double">{{ m.amt(result.after.difference) }}</span></td></tr></table></div>
+<div class="card"><h2 class="h3">Rejected rows</h2>{% if result.rejects %}<ul class="list gap-s">{% for r in result.rejects %}<li><span>{{ r.reason }}</span><span class="tag">{{ 'row ' ~ r.row if r.row else 'file' }}</span></li>{% endfor %}</ul>{% else %}<p class="muted gap-s">None.</p>{% endif %}{% if result.events %}<h3 class="gap">Noticed</h3><ul class="list gap-s">{% for e in result.events %}<li><span>{{ e }}</span></li>{% endfor %}</ul>{% endif %}</div>
+</div>{% endif %}
+<div class="split gap-l">
+<form class="card stack" method="post" action="/upload" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label class="field">What the file holds<select name="source">{% for k, s in SOURCES.items() %}<option value="{{ k }}"{% if source == k %} selected{% endif %}>{{ s.title }}</option>{% endfor %}</select></label>
+<label class="field">File, up to 2 MB<input type="file" name="file" accept=".csv,text/csv,text/plain" required></label>
+<p><button class="btn primary" type="submit">{{ m.icon('upload') }}Load it</button></p></form>
+<aside class="card"><h2 class="h3">Try it</h2><p class="small muted gap-s">A late bank export: lines that arrived after the books were closed, one line that is already there and one that cannot be read. Load it twice: the second time nothing is new.</p><p class="gap"><a class="btn" href="/sample/late-bank-lines.csv">{{ m.icon('download') }}Sample file</a></p></aside>
+</div>
+{% endblock %}

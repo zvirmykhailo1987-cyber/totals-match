@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Matches{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Matches</h1><p class="lead">What belongs together, and the facts that say so. Open one to see both sides and the sum.</p></div></div>
+<form class="filters" method="get">
+  <label class="field">Where<select name="leg"><option value="">Everywhere</option>{% for x in LEGS %}<option value="{{ x }}"{% if f.leg == x %} selected{% endif %}>{{ LEG_NAME[x] }}</option>{% endfor %}</select></label>
+  <label class="field">Kind<select name="kind"><option value="">Any kind</option>{% for k, v in KIND_NAME.items() %}<option value="{{ k }}"{% if f.kind == k %} selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+  <label class="field">Made by<select name="status"><option value="">Anyone</option><option value="auto"{% if f.status == 'auto' %} selected{% endif %}>Rules</option><option value="confirmed"{% if f.status == 'confirmed' %} selected{% endif %}>A person</option></select></label>
+  <label class="field grow">Number, customer or bank text<input type="search" name="q" value="{{ f.q }}" maxlength="80" placeholder="R20015, INV-2026-0201, Tarn"></label>
+  <button class="btn" type="submit">{{ m.icon('filter') }}Show</button>
+</form>
+{% if rows %}
+<div class="table-wrap rows"><table><thead><tr><th scope="col">Day</th><th scope="col">What</th><th scope="col">Kind</th><th scope="col">Why</th><th scope="col" class="n">Differences</th><th scope="col" class="n">EUR</th></tr></thead><tbody>
+{% for r in rows %}<tr><td class="nowrap">{{ r.day | day }}</td><td class="main"><a href="/matches/{{ r.m.key }}">{{ r.title }}</a><br><span class="small muted">{{ LEG_NAME[r.m.leg] }}</span></td><td>{{ KIND_NAME.get(r.m.kind, r.m.kind) }}{% if r.m.status == 'confirmed' %}<br>{{ m.state(r.m) }}{% endif %}</td><td class="say small">{{ r.m.why | join('. ') }}</td><td class="n" data-l="Differences">{% if r.diff %}{{ m.amt(r.diff) }}{% else %}<span class="faint">0.00</span>{% endif %}</td><td class="n key">{{ m.amt(r.base) }}</td></tr>{% endfor %}
+</tbody></table></div>
+{{ m.pager(total, page_n, pages, qs, 'matches, newest first') }}
+{% else %}<div class="card">{{ m.empty('No match fits this filter.', 'search', '/matches', 'Show all matches') }}</div>{% endif %}
+{% endblock %}

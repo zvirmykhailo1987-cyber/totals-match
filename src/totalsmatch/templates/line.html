@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ describe(i) }}{% endblock %}
+{% block content %}
+<div class="head"><div><div class="eyebrow">{{ LEG_SAYS[leg] }}</div><h1>{{ describe(i) }}</h1></div><div class="actions">{% if ask %}<span class="chip ask">{{ m.icon('ask') }}in question</span>{% elif not lg.open(i.id) %}<span class="chip ok">{{ m.icon('check') }}matched in full</span>{% elif matches %}<span class="chip">matched in part</span>{% else %}<span class="chip">open</span>{% endif %}</div></div>
+<div class="two">
+<div class="card"><h2 class="h3">The line</h2><dl class="facts gap-s">
+<dt>Day</dt><dd>{{ i.day | day }}{% if i.at %}, {{ i.at.strftime('%H:%M') }}{% endif %}</dd>
+<dt>Amount</dt><dd>{{ m.amt(i.amount, i.currency) }}</dd>
+{% if i.currency != 'EUR' %}<dt>In EUR</dt><dd>{{ m.amt(i.base) }} at the day's reference rate</dd>{% endif %}
+<dt>Still open</dt><dd>{{ m.amt(lg.rem[i.id], i.currency) }}</dd>
+{% if i.party %}<dt>Party</dt><dd>{{ i.party }}</dd>{% endif %}{% if i.sender %}<dt>Sender</dt><dd>{{ i.sender }}</dd>{% endif %}
+{% if i.ref %}<dt>Refers to</dt><dd>{{ i.ref }}</dd>{% endif %}{% if i.text %}<dt>Text</dt><dd class="mono">{{ i.text }}</dd>{% endif %}
+{% if i.extra.get('due') %}<dt>Due</dt><dd>{{ i.extra.due | day }}</dd>{% endif %}
+</dl>{% if others %}<p class="small gap">Also seen in {% for o in others %}<a href="/lines/{{ o }}/{{ i.id | q }}">{{ LEG_NAME[o] | lower }}</a>{{ ' and ' if not loop.last }}{% endfor %}.</p>{% endif %}</div>
+<div class="card"><h2 class="h3">What it was matched with</h2>
+{% if matches or about %}<ul class="list gap-s">{% for x in matches %}<li><a href="/matches/{{ x.key }}">{{ KIND_NAME.get(x.kind, x.kind) }}</a>{{ m.amt(x.base) }}<span class="more">{{ x.why | join('. ') }}</span></li>{% endfor %}{% for x in about %}<li><a href="/matches/{{ x.key }}">{{ KIND_NAME.get(x.kind, x.kind) }}</a>{{ m.amt(x.base) }}<span class="more">refers to this line</span></li>{% endfor %}</ul>
+{% elif ask %}<p class="gap-s">{{ ask.question }}</p>{% else %}<p class="muted gap-s">Nothing yet. No document of the loaded data explains it.</p>{% endif %}
+{% if ask %}<p class="gap"><a class="btn primary" href="/questions/{{ ask.key }}">{{ m.icon('ask') }}Answer the question</a></p>{% endif %}</div>
+</div>
+{% endblock %}
