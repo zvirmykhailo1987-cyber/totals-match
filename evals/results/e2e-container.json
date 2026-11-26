@@ -1,0 +1,85 @@
+{
+ "at": "2026-11-25T16:28:07+00:00",
+ "all_ok": true,
+ "books_from_pipeline_run": true,
+ "checks": [
+  {
+   "check": "books tie over HTTP",
+   "ok": true,
+   "skipped": false,
+   "info": "3125 matches, 152 questions"
+  },
+  {
+   "check": "bank explained + asked + open = moved",
+   "ok": true,
+   "skipped": false,
+   "info": "569679.34"
+  },
+  {
+   "check": "18 pages answer, CSP without scripts, no foreign URL",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "unknown page is 404",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "an answer is recorded and everything still ties",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "another visitor does not see it",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "a late file is loaded, and the second time nothing is new",
+   "ok": true,
+   "skipped": false,
+   "info": "('3', '0', '1', '1') then ('0', '0', '4', '1')"
+  },
+  {
+   "check": "it ties after the upload",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "an undo is recorded",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "a form without its token is refused",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "a huge upload is refused",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "the workbook downloads",
+   "ok": true,
+   "skipped": false,
+   "info": "1019 kB"
+  },
+  {
+   "check": "load: 400 requests, 16 at a time, all 200",
+   "ok": true,
+   "skipped": false,
+   "info": "p50 83 ms, p95 180 ms, 167 req/s"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "at": "2026-11-25T16:17:28+00:00",
+ "all_ok": true,
+ "books_from_pipeline_run": true,
+ "checks": [
+  {
+   "check": "books tie over HTTP",
+   "ok": true,
+   "skipped": false,
+   "info": "3125 matches, 158 questions"
+  },
+  {
+   "check": "bank explained + asked + open = moved",
+   "ok": true,
+   "skipped": false,
+   "info": "569679.34"
+  },
+  {
+   "check": "18 pages answer, CSP without scripts, no foreign URL",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "unknown page is 404",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "an answer is recorded and everything still ties",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "another visitor does not see it",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "a late file is loaded, and the second time nothing is new",
+   "ok": true,
+   "skipped": false,
+   "info": "('3', '0', '1', '1') then ('0', '0', '4', '1')"
+  },
+  {
+   "check": "it ties after the upload",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "an undo is recorded",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "a form without its token is refused",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "a huge upload is refused",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "the workbook downloads",
+   "ok": true,
+   "skipped": false,
+   "info": "1020 kB"
+  },
+  {
+   "check": "load: 400 requests, 16 at a time, all 200",
+   "ok": true,
+   "skipped": false,
+   "info": "p50 59 ms, p95 95 ms, 226 req/s"
+  },
+  {
+   "check": "MCP lists its six read-only tools",
+   "ok": true,
+   "skipped": false,
+   "info": "alerts, explain, match, questions, summary, tie_out"
+  },
+  {
+   "check": "MCP summary = the console's",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "MCP explains a line",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "MCP says when a line is unknown",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "CLI matches the demo folder and it ties",
+   "ok": true,
+   "skipped": false,
+   "info": "3125 matches"
+  },
+  {
+   "check": "pipeline: API and files, dbt, match, report",
+   "ok": true,
+   "skipped": false,
+   "info": "3125 matches (3125 automatic), 158 questions, difference 0.00 EUR, 32 s"
+  },
+  {
+   "check": "pipeline: a second run loads nothing new and still says what was rejected",
+   "ok": true,
+   "skipped": false,
+   "info": "0 new rows"
+  },
+  {
+   "check": "pipeline: resolved by a person, the run ends with 0 and the log holds it",
+   "ok": true,
+   "skipped": false,
+   "info": "5cdc54abdc90e6d19b9 (holds the last entry the warehouse saw)"
+  }
+ ]
+}

@@ -1,0 +1,1538 @@
+{
+ "measured": "2026-11-25",
+ "bugs": 255,
+ "caught": 255,
+ "survived": [],
+ "results": [
+  {
+   "bug": "Floats are accepted as money",
+   "file": "src/totalsmatch/money.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_floats_and_bools_are_refused"
+  },
+  {
+   "bug": "Half cents are rounded to even",
+   "file": "src/totalsmatch/money.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_rounding_is_half_up_both_ways"
+  },
+  {
+   "bug": "A third decimal is silently rounded away",
+   "file": "src/totalsmatch/money.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_a_cent_never_appears_or_vanishes"
+  },
+  {
+   "bug": "Allocation drops the remainder",
+   "file": "src/totalsmatch/money.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_allocation_loses_nothing"
+  },
+  {
+   "bug": "An ambiguous thousands mark is guessed",
+   "file": "src/totalsmatch/money.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_ambiguous_and_mixed_columns_are_refused"
+  },
+  {
+   "bug": "A bracketed amount is read as positive",
+   "file": "src/totalsmatch/money.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_every_spelling_reads_back_exactly"
+  },
+  {
+   "bug": "A file without a required column is half loaded",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_a_refused_page_is_outstanding_until_it_is_read_when_asked_again"
+  },
+  {
+   "bug": "Day and month are guessed",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_sources.py::test_dates_that_do_not_say_day_or_month_stop_the_file"
+  },
+  {
+   "bug": "Processor lines need not add up",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_sources.py::test_processor_lines_must_add_up"
+  },
+  {
+   "bug": "Two equal bank lines become one",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_sources.py::test_round_trip_of_every_source"
+  },
+  {
+   "bug": "A negative order is loaded",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_sources.py::test_negative_orders_and_bad_numbers_are_refused"
+  },
+  {
+   "bug": "Control characters reach the books",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_sources.py::test_control_characters_never_reach_the_books"
+  },
+  {
+   "bug": "A JSON float is taken as money",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_sources.py::test_negative_orders_and_bad_numbers_are_refused"
+  },
+  {
+   "bug": "A match that does not tie is accepted",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_in_one_foreign_currency_a_cent_is_not_called_a_rate"
+  },
+  {
+   "bug": "A component whose two numbers differ is accepted",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_match_that_is_off_by_a_cent_cannot_be_made"
+  },
+  {
+   "bug": "More than an item has can be taken",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_match_that_is_off_by_a_cent_cannot_be_made"
+  },
+  {
+   "bug": "The proof trusts the running balances",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_the_proof_does_not_believe_the_running_balances"
+  },
+  {
+   "bug": "The proof forgets the components",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_the_proof_finds_a_forged_match"
+  },
+  {
+   "bug": "Base balances are not reduced",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_duplicate_charge_is_owed_back_and_its_return_closes_it"
+  },
+  {
+   "bug": "An old reference rate is used for ever",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_rate_older_than_a_week_is_not_used"
+  },
+  {
+   "bug": "Rows without a rate vanish without a word",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_rows_without_a_rate_are_outside_and_said_so"
+  },
+  {
+   "bug": "A pure fee line is dropped",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_fee_line_without_gross_moves_the_payout"
+  },
+  {
+   "bug": "A misspelled setting is ignored",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_unknown_settings_are_refused"
+  },
+  {
+   "bug": "An amount alone decides",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_amount_alone_never_decides"
+  },
+  {
+   "bug": "A contradicted order number is believed",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_number_that_two_facts_contradict_is_taken_as_a_slip"
+  },
+  {
+   "bug": "A second basket is called a duplicate",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_second_basket_is_not_called_a_duplicate"
+  },
+  {
+   "bug": "A duplicate is returned twice",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_duplicate_charge_is_owed_back_and_its_return_closes_it"
+  },
+  {
+   "bug": "A payout that is a cent off is accepted",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_payout_is_gross_minus_fees_to_the_cent"
+  },
+  {
+   "bug": "One of two late lines is taken",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_late_line_fills_the_gap_only_when_one_can"
+  },
+  {
+   "bug": "One line goes into two payouts' gap",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_late_line_fills_the_gap_only_when_one_can"
+  },
+  {
+   "bug": "Another processor's line fills a payout",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_payout_without_lines_or_with_foreign_lines"
+  },
+  {
+   "bug": "An undone match is made again",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_leave_open_and_undo"
+  },
+  {
+   "bug": "A line left open is asked again",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_leave_open_and_undo"
+  },
+  {
+   "bug": "Offered answers need not tie",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_number_that_two_facts_contradict_is_taken_as_a_slip"
+  },
+  {
+   "bug": "Payouts are found outside their days",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_bank_payout_by_number_and_by_day"
+  },
+  {
+   "bug": "Two equal payouts, one line: the first is taken",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_bank_payout_by_number_and_by_day"
+  },
+  {
+   "bug": "Two explanations: the first is taken",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_split_answers_are_few_however_many_lines_fit"
+  },
+  {
+   "bug": "A descriptor inside a word counts",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_a_descriptor_counts_at_the_start_of_a_word_only"
+  },
+  {
+   "bug": "The days of a bill in question go to the next",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_the_days_of_a_bill_in_question_are_not_given_to_the_next"
+  },
+  {
+   "bug": "A large debit counts as a bank fee",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_bank_fees_are_small_debits_the_bank_names"
+  },
+  {
+   "bug": "A number that disagrees with the amount is believed",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_number_and_amount_that_disagree"
+  },
+  {
+   "bug": "A discount is granted late",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_early_discount_only_in_time"
+  },
+  {
+   "bug": "Two payments, one invoice: the first wins",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_invoice_by_payer_and_amount"
+  },
+  {
+   "bug": "An invoice in question is given away",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_invoice_by_payer_and_amount"
+  },
+  {
+   "bug": "Numbers in names do not matter",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_how_alike_two_names_must_be_to_ask[Nord"
+  },
+  {
+   "bug": "A shared short number counts",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c4a_numbers_and_rows_in_any_script"
+  },
+  {
+   "bug": "A longer number contains a shorter one",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c1_a_number_we_do_not_know_is_asked_about_even_when_it_is_one_digit_off[have6-INV-2026-09011]"
+  },
+  {
+   "bug": "The same row again is a new version",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_the_same_again_is_a_no_op_and_a_change_is_a_version"
+  },
+  {
+   "bug": "The cursor is saved after the transaction",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_a_batch_is_all_or_nothing"
+  },
+  {
+   "bug": "Late rows are not marked",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_late_rows_are_marked_per_sender"
+  },
+  {
+   "bug": "A refused page counts as loaded",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_a_refused_page_is_asked_for_again"
+  },
+  {
+   "bug": "An interrupted load starts from the beginning",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_an_interrupted_load_goes_on_from_its_page"
+  },
+  {
+   "bug": "Retry-After is ignored",
+   "file": "src/totalsmatch/apiclient.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_everything_arrives_through_bad_manners"
+  },
+  {
+   "bug": "A cut page is taken as the end",
+   "file": "src/totalsmatch/apiclient.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_everything_arrives_through_bad_manners"
+  },
+  {
+   "bug": "A cursor that repeats loops for ever",
+   "file": "src/totalsmatch/apiclient.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_pages_that_are_not_pages[body3-repeats]"
+  },
+  {
+   "bug": "A failed run looks finished",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_a_failed_run_is_recorded"
+  },
+  {
+   "bug": "The schedule does not back off",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_the_schedule_waits_skips_and_backs_off"
+  },
+  {
+   "bug": "The result is appended, not replaced",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_saving_a_result_replaces_it_whole"
+  },
+  {
+   "bug": "A changed entry is not noticed",
+   "file": "src/totalsmatch/audit.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_log_is_append_only_and_chained"
+  },
+  {
+   "bug": "A missing entry is not noticed",
+   "file": "src/totalsmatch/audit.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_a_missing_entry_is_noticed"
+  },
+  {
+   "bug": "The log can be edited",
+   "file": "src/totalsmatch/audit.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_log_is_append_only_and_chained"
+  },
+  {
+   "bug": "Taking an answer back does nothing",
+   "file": "src/totalsmatch/audit.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_a_new_answer_replaces_the_old_one"
+  },
+  {
+   "bug": "Staying open needs no reason",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_leaving_open_needs_a_reason_and_an_answer_needs_a_name"
+  },
+  {
+   "bug": "Pages show the books as they were",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_an_upload_with_bad_rows_says_so_in_the_books"
+  },
+  {
+   "bug": "The bridge need not meet",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_bridge_says_when_it_does_not_meet"
+  },
+  {
+   "bug": "Fees are compared with a wrong contract",
+   "file": "src/totalsmatch/alerts.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_fee_above_the_contract_costs_exactly_the_difference"
+  },
+  {
+   "bug": "A returned duplicate is still owed",
+   "file": "src/totalsmatch/alerts.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_twice"
+  },
+  {
+   "bug": "Money in question is called overdue",
+   "file": "src/totalsmatch/alerts.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_overdue_chargebacks_refunds_orders_charges"
+  },
+  {
+   "bug": "Forms need no token",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_visitors_do_not_see_each_other"
+  },
+  {
+   "bug": "Visitors share their changes",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_visitors_do_not_see_each_other"
+  },
+  {
+   "bug": "Real books need no code",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_real_books_need_the_code"
+  },
+  {
+   "bug": "The name in the form counts over the login",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_real_books_are_shared_and_survive_a_restart"
+  },
+  {
+   "bug": "The session survives the login",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_real_books_need_the_code"
+  },
+  {
+   "bug": "Scripts may run",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_every_page_answers_and_runs_no_script[/]"
+  },
+  {
+   "bug": "Uploads of any size are read",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_the_body_limit_reads_no_more_than_it_has_to"
+  },
+  {
+   "bug": "A body that lies about its length is read",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_the_body_limit_reads_no_more_than_it_has_to"
+  },
+  {
+   "bug": "Text is not escaped in the report",
+   "file": "src/totalsmatch/report.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_hostile_text_is_only_ever_text"
+  },
+  {
+   "bug": "A bank text runs as a formula",
+   "file": "src/totalsmatch/xlsx.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_text_that_looks_like_a_formula_stays_text"
+  },
+  {
+   "bug": "The summary is pasted numbers",
+   "file": "src/totalsmatch/xlsx.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_workbook_is_formulas_over_details"
+  },
+  {
+   "bug": "A model's quote is not checked",
+   "file": "src/totalsmatch/suggest.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_an_opinion_that_does_not_hold_is_thrown_away[bad2]"
+  },
+  {
+   "bug": "A model may quote another answer",
+   "file": "src/totalsmatch/suggest.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_an_opinion_that_does_not_hold_is_thrown_away[bad4]"
+  },
+  {
+   "bug": "A model may invent numbers",
+   "file": "src/totalsmatch/suggest.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_an_opinion_that_does_not_hold_is_thrown_away[bad5]"
+  },
+  {
+   "bug": "The spend cap is not checked",
+   "file": "src/totalsmatch/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_model_is_off_capped_and_never_fatal"
+  },
+  {
+   "bug": "The model is on by default",
+   "file": "src/totalsmatch/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_model_is_off_capped_and_never_fatal"
+  },
+  {
+   "bug": "A lucky guess on an ambiguous case counts as right",
+   "file": "src/totalsmatch/evals.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_score_counts_what_it_says"
+  },
+  {
+   "bug": "A wrong match is not counted",
+   "file": "src/totalsmatch/evals.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_score_counts_what_it_says"
+  },
+  {
+   "bug": "The sign of a presentment amount is believed",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_a_presentment_amount_of_the_other_sign_is_not_believed"
+  },
+  {
+   "bug": "A search that was cut short counts as complete",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c4e_a_search_that_was_cut_short_decides_nothing"
+  },
+  {
+   "bug": "Ad bills reach back for years",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_an_ad_bill_reaches_back_two_months"
+  },
+  {
+   "bug": "Payouts in a row may lie weeks apart",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_payouts_in_a_row_must_be_near_the_line"
+  },
+  {
+   "bug": "A card's rate may be anything",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_a_cards_rate_is_a_percent_worse_at_most"
+  },
+  {
+   "bug": "A charge months after its order is ordinary",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_a_charge_ten_days_after_its_order_is_odd"
+  },
+  {
+   "bug": "Two missing lines at most",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_three_lines_may_be_missing_from_a_payout_and_four_are_asked_about"
+  },
+  {
+   "bug": "Four missing lines are filled in",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_three_lines_may_be_missing_from_a_payout_and_four_are_asked_about"
+  },
+  {
+   "bug": "A chargeback's currency does not matter",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_a_chargeback_in_another_currency_is_not_counted_against_its_charge"
+  },
+  {
+   "bug": "The API is not asked again for the days before",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_the_api_is_asked_again_for_two_days_back"
+  },
+  {
+   "bug": "The chain need not join",
+   "file": "src/totalsmatch/audit.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_the_chain_is_checked_entry_by_entry"
+  },
+  {
+   "bug": "The session before the login stays logged in",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_visitors_without_a_session_push_nobody_out"
+  },
+  {
+   "bug": "Uploads have no end",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_uploads_into_one_copy_of_the_books_have_an_end"
+  },
+  {
+   "bug": "A busy demo drops one's own changes",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_a_busy_demo_drops_the_oldest_copy_and_says_so"
+  },
+  {
+   "bug": "A positive chargeback is loaded",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_signs_of_chargebacks_are_checked_at_load"
+  },
+  {
+   "bug": "Ten cents over the contract are rounding",
+   "file": "src/totalsmatch/alerts.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_a_fee_a_cent_over_the_contract_is_rounding_two_cents_are_not"
+  },
+  {
+   "bug": "Questions are markup in the Markdown report",
+   "file": "src/totalsmatch/report.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_m6_the_markdown_report_holds_no_markup_of_others"
+  },
+  {
+   "bug": "Names are markup in the Markdown report",
+   "file": "src/totalsmatch/report.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_m6_the_markdown_report_holds_no_markup_of_others"
+  },
+  {
+   "bug": "The rate tolerance is doubled",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_a_cards_rate_is_a_percent_worse_at_most"
+  },
+  {
+   "bug": "A refund in another currency may be any amount",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_a_refund_in_another_currency_must_be_near"
+  },
+  {
+   "bug": "Parts take more euros than there are",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_parts_of_an_item_never_take_more_than_its_euros"
+  },
+  {
+   "bug": "One currency may have two amounts",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c1_a_charge_with_two_amounts_in_one_currency_is_refused"
+  },
+  {
+   "bug": "A match that does not tie stops everything",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c1_a_match_that_does_not_tie_becomes_a_question"
+  },
+  {
+   "bug": "Two signs in one amount",
+   "file": "src/totalsmatch/money.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c2_amounts_with_two_signs_or_odd_groups_are_refused[-12.30"
+  },
+  {
+   "bug": "Four digits before a thousands mark",
+   "file": "src/totalsmatch/money.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c2_amounts_with_two_signs_or_odd_groups_are_refused[1234,567]"
+  },
+  {
+   "bug": "Another currency in the cell is ignored",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c2_an_amount_that_names_another_currency_than_its_row_is_refused"
+  },
+  {
+   "bug": "Accounts share their line numbers",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c3_two_accounts_may_use_one_line_number"
+  },
+  {
+   "bug": "The last of two rows under one key wins",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_two_different_rows_under_one_key_stay_until_one_is_read"
+  },
+  {
+   "bug": "The batch is not compared with the warehouse",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c3_the_batch_is_compared_with_what_the_warehouse_holds"
+  },
+  {
+   "bug": "Letters that are not ASCII do not count",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c4a_numbers_and_rows_in_any_script"
+  },
+  {
+   "bug": "A date is an invoice number",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c4b_a_date_is_not_an_invoice_number[refund"
+  },
+  {
+   "bug": "Anybody's short payment is a bank charge",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_a_name_that_is_only_alike_books_nothing[Meyer"
+  },
+  {
+   "bug": "A bank charge may be half of the invoice",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h1_a_charge_is_small"
+  },
+  {
+   "bug": "Another customer's number is believed",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_a_name_that_is_only_alike_books_nothing[Meyer"
+  },
+  {
+   "bug": "An incomplete search decides",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c4e_a_search_that_was_cut_short_decides_nothing"
+  },
+  {
+   "bug": "A round sum decides",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c4_round_sums_and_on_account"
+  },
+  {
+   "bug": "On account is ignored",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c4_round_sums_and_on_account"
+  },
+  {
+   "bug": "Equal rows of one day are told apart",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_two_equal_debits_of_one_day_are_not_billed_one_after_the_other"
+  },
+  {
+   "bug": "A pending line and its booking are two",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_h7_a_line_without_a_number_under_two_texts_is_asked_about"
+  },
+  {
+   "bug": "Equal payouts are paired by guess",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_equal_payouts_are_paired_only_when_all_are_there"
+  },
+  {
+   "bug": "Equal refunds within minutes are paired",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_the_second_blind_set_is_read_whole"
+  },
+  {
+   "bug": "A refunded charge can be charged back too",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_m8_refunded_and_charged_back_is_more_than_was_charged"
+  },
+  {
+   "bug": "A charge on a cancelled order is sold",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_cancelled_orders_and_invoiced_orders"
+  },
+  {
+   "bug": "The order's invoice takes the card order",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_an_order_paid_in_part_is_a_question_and_its_documents_come_after_its_charges"
+  },
+  {
+   "bug": "A charge that contradicts its number is dropped",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_h8_a_contradicted_number_is_asked_about_not_dropped"
+  },
+  {
+   "bug": "Local time is a contradiction",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_h8_neither_local_time_nor_other_tokens_count_as_a_contradiction"
+  },
+  {
+   "bug": "An answer holds for any amount",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c5_an_answer_between_currencies_goes_stale_when_an_amount_changes"
+  },
+  {
+   "bug": "Left open holds for any amount",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_c5_left_open_holds_for_the_amount_too"
+  },
+  {
+   "bug": "Items come in the order of the rows",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_h6_the_result_does_not_depend_on_the_order_of_the_rows"
+  },
+  {
+   "bug": "A text can mean NULL",
+   "file": "src/totalsmatch/warehouse.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_m1_a_backslash_n_is_text"
+  },
+  {
+   "bug": "A broken log still decides",
+   "file": "src/totalsmatch/audit.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_m3_a_broken_log_decides_nothing_and_takes_nothing"
+  },
+  {
+   "bug": "A log that was cut off is intact",
+   "file": "src/totalsmatch/audit.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m7_the_audit_command_compares_with_what_the_warehouse_saw"
+  },
+  {
+   "bug": "An entry can be replaced",
+   "file": "src/totalsmatch/audit.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_m3_insert_or_replace_is_refused"
+  },
+  {
+   "bug": "Uploads are gone after a restart",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h5_the_first_version_uploaded_once_more_counts_again"
+  },
+  {
+   "bug": "A refused file is not said",
+   "file": "src/totalsmatch/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_status_report_exit_code_and_schedule_all_say_it"
+  },
+  {
+   "bug": "Files are read in the order of letters",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_m13_files_are_read_in_the_order_of_their_numbers"
+  },
+  {
+   "bug": "The warehouse is not locked",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h8_runs_and_a_polling_console_side_by_side"
+  },
+  {
+   "bug": "Visitors without a name are kept",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_sessions_end_and_busy_demos_drop_the_oldest_changes"
+  },
+  {
+   "bug": "The shop is named before the login",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_nothing_about_the_books_is_shown_before_the_login"
+  },
+  {
+   "bug": "Any forwarded address is believed",
+   "file": "src/totalsmatch/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_behind_a_proxy_the_limits_count_per_visitor"
+  },
+  {
+   "bug": "A packed page is unpacked",
+   "file": "src/totalsmatch/apiclient.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_m7_a_page_is_given_up_before_it_is_unpacked"
+  },
+  {
+   "bug": "A third party's fee is the bank's",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m9_a_bank_is_a_word"
+  },
+  {
+   "bug": "The lookup join takes the first of two",
+   "file": "src/totalsmatch/lookup.py",
+   "caught": true,
+   "caught_by": "tests/test_parts.py::test_the_lookup_join_never_matches_when_two_fit"
+  },
+  {
+   "bug": "The baseline compares a time with a day",
+   "file": "src/totalsmatch/lookup.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_the_baseline_sorts_documents_that_have_a_time_and_ones_that_do_not[0]"
+  },
+  {
+   "bug": "Dates in document numbers are dates only",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c1_a_number_we_do_not_know_is_asked_about_even_when_it_is_one_digit_off[have1-RE-2026-06-13]"
+  },
+  {
+   "bug": "An unknown document number is ignored",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_a_slip_in_the_number_and_an_unknown_number"
+  },
+  {
+   "bug": "A part of a number is enough for anybody",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c1_a_date_as_a_number_needs_the_payer"
+  },
+  {
+   "bug": "Two orders that fit: the first is taken",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_amount_and_customer_token"
+  },
+  {
+   "bug": "Two charges that fit one order: the first is taken",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_amount_and_minute_only_when_nothing_else_fits"
+  },
+  {
+   "bug": "Another customer's order is taken",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_amount_and_customer_token"
+  },
+  {
+   "bug": "A charge that names an order is given to another",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_number_that_two_facts_contradict_is_taken_as_a_slip"
+  },
+  {
+   "bug": "A cancelled order takes a charge",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m2_a_cancelled_order_is_not_closed_while_a_charge_may_be_its_own"
+  },
+  {
+   "bug": "A cancelled order is closed while its charge is in question",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m2_a_cancelled_order_is_not_closed_while_a_charge_may_be_its_own"
+  },
+  {
+   "bug": "More is charged back than was charged",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_chargebacks"
+  },
+  {
+   "bug": "More is won back than was charged back",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m1_no_more_is_won_back_than_was_charged_back"
+  },
+  {
+   "bug": "One common token makes a common name space",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c4_a_token_both_sides_happen_to_use_makes_no_common_names[1]"
+  },
+  {
+   "bug": "Tokens of two systems are compared",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c4_a_token_both_sides_happen_to_use_makes_no_common_names[0]"
+  },
+  {
+   "bug": "A token of everybody is somebody's",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c4_tokens_of_one_name_space_still_contradict"
+  },
+  {
+   "bug": "A shared token proves the customer",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c4_a_shared_token_is_no_evidence_either"
+  },
+  {
+   "bug": "A second charge is a duplicate whatever else is unpaid",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_engine.py::test_a_second_basket_is_not_called_a_duplicate"
+  },
+  {
+   "bug": "Another customer's second charge is a duplicate",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h3_a_second_charge_and_another_order_of_the_amount"
+  },
+  {
+   "bug": "Payouts without numbers start anywhere",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m5_a_run_of_lines_that_could_start_elsewhere_is_a_question"
+  },
+  {
+   "bug": "A run of lines need not be the only one",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m5_a_run_of_lines_that_could_start_elsewhere_is_a_question"
+  },
+  {
+   "bug": "Two items with one id",
+   "file": "src/totalsmatch/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c5_a_leg_refuses_two_items_with_one_id"
+  },
+  {
+   "bug": "Line numbers that read like account and number",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c5_no_two_lines_share_an_id[lines0]"
+  },
+  {
+   "bug": "Ids written out may clash again",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c5_no_two_lines_share_an_id[lines2]"
+  },
+  {
+   "bug": "Listed charges are booked unless told",
+   "file": "src/totalsmatch/world.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h1_the_setting_is_off_unless_told"
+  },
+  {
+   "bug": "The setting for bank charges is ignored",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_bank_payout_grouped_split_charged"
+  },
+  {
+   "bug": "A charge in another currency is taken as listed",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h1_credit_notes_discounts_and_currencies_stop_it"
+  },
+  {
+   "bug": "A charge is booked against the payer's words",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h1_words_stop_it[INV-2026-0901"
+  },
+  {
+   "bug": "A payout's charge is booked against the words",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h1_credit_notes_discounts_and_currencies_stop_it"
+  },
+  {
+   "bug": "A charge is booked beside an open credit note",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h1_credit_notes_discounts_and_currencies_stop_it"
+  },
+  {
+   "bug": "A charge that is the discount is booked",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h1_credit_notes_discounts_and_currencies_stop_it"
+  },
+  {
+   "bug": "A charge on the second payment is booked",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h1_the_rest_of_an_invoice_less_a_charge_is_asked"
+  },
+  {
+   "bug": "Cited payouts ignore the setting",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_bank_payout_grouped_split_charged"
+  },
+  {
+   "bug": "Payouts without a number ignore the setting",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_bank_payout_grouped_split_charged"
+  },
+  {
+   "bug": "Payouts not in a row are added up by rule",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_payouts_that_are_not_in_a_row_do_not_add_up_by_rule"
+  },
+  {
+   "bug": "A stranger's instalments count",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h2_parts_that_make_the_invoice_need_no_words"
+  },
+  {
+   "bug": "Instalments ignore a rival invoice",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h2_parts_that_make_the_invoice_need_no_words"
+  },
+  {
+   "bug": "A discount nobody said is granted",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_a_discount_needs_the_agreement_the_customer_and_the_word"
+  },
+  {
+   "bug": "A discount is granted although a credit note explains it",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_a_discount_needs_the_agreement_the_customer_and_the_word"
+  },
+  {
+   "bug": "A stranger's shortfall is his customer's discount",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_a_name_that_is_only_alike_books_nothing[Meyer"
+  },
+  {
+   "bug": "A stranger's payment is near enough in another currency",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_a_foreign_amount_is_near_only_for_its_own_customer"
+  },
+  {
+   "bug": "A foreign amount that is near needs no number",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_foreign_invoice"
+  },
+  {
+   "bug": "A similar name is the name",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c2_a_customers_payment_is_not_the_other_end_of_our_rent"
+  },
+  {
+   "bug": "Two customers of one name: one is taken",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_sister_companies"
+  },
+  {
+   "bug": "Two legal forms are one company",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_a_name_that_is_only_alike_books_nothing[Nordlys"
+  },
+  {
+   "bug": "An invoice paid twice swallows the second payment",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_paid_twice_is_owed_back"
+  },
+  {
+   "bug": "A duplicate is booked while something else is open",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h3_a_duplicate_is_booked_only_when_nothing_else_can_be_meant"
+  },
+  {
+   "bug": "A duplicate need not be the same payer's",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h3_otherwise_it_is_a_question[second0]"
+  },
+  {
+   "bug": "A duplicate may come any time",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h3_otherwise_it_is_a_question[second3]"
+  },
+  {
+   "bug": "A pending line is a second payment",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h3_otherwise_it_is_a_question[second5]"
+  },
+  {
+   "bug": "A payment that went back settles its invoice",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c3_what_went_back_leaves_the_invoice_to_a_person[back0]"
+  },
+  {
+   "bug": "Only the first of the lines that went back is doubted",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c3_what_went_back_leaves_the_invoice_to_a_person[back0]"
+  },
+  {
+   "bug": "What the numbers settle is asked all the same",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c3_what_the_numbers_decide_needs_no_question"
+  },
+  {
+   "bug": "Somebody else's return settles it",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c3_two_payments_and_a_return_by_somebody_else_are_a_question"
+  },
+  {
+   "bug": "A credit note paid out is a recall",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c3_what_the_numbers_decide_needs_no_question"
+  },
+  {
+   "bug": "A return with the bank's charge is missed",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c3_what_went_back_leaves_the_invoice_to_a_person[back11]"
+  },
+  {
+   "bug": "A return through the bank is missed",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c3_what_went_back_leaves_the_invoice_to_a_person[back4]"
+  },
+  {
+   "bug": "A payout that came back stays matched",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c3_a_payout_that_came_back_is_a_question"
+  },
+  {
+   "bug": "Any equal names make a transfer",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c2_only_the_businesss_own_name_on_both_lines_books_a_transfer"
+  },
+  {
+   "bug": "One account's lines are a transfer",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c2_a_transfer_that_could_be_two_is_asked_about"
+  },
+  {
+   "bug": "A transfer takes the first of two",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_c2_a_transfer_that_could_be_two_is_asked_about"
+  },
+  {
+   "bug": "A payment before the invoice existed is matched",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_cash.py::test_invoice_by_payer_and_amount"
+  },
+  {
+   "bug": "The answers for a split are endless",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_the_search_for_a_split_stops_when_it_is_not_certain"
+  },
+  {
+   "bug": "The search for similar names has no end",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h9_few_of_many_similar_names_are_offered"
+  },
+  {
+   "bug": "Sums depend on the order of the pool",
+   "file": "src/totalsmatch/text.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_the_sums_found_do_not_depend_on_the_order_of_the_pool"
+  },
+  {
+   "bug": "Documents are matched before charges",
+   "file": "src/totalsmatch/engine.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_an_order_paid_in_part_is_a_question_and_its_documents_come_after_its_charges"
+  },
+  {
+   "bug": "Uploads the warehouse has are laid over it again",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_audit1.py::test_h5_uploads_to_the_real_books_survive_a_restart_and_reach_the_warehouse"
+  },
+  {
+   "bug": "An upload is known by its bytes alone",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h5_the_first_version_uploaded_once_more_counts_again"
+  },
+  {
+   "bug": "Uploads are stored in no order",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h5_a_corrected_upload_counts_in_the_warehouse_too"
+  },
+  {
+   "bug": "The real books do not keep uploads",
+   "file": "src/totalsmatch/snapshot.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h5_the_real_books_keep_uploads_and_the_shared_ones_read_them"
+  },
+  {
+   "bug": "Rows an upload lost are not said",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_an_upload_with_bad_rows_says_so_in_the_books"
+  },
+  {
+   "bug": "A file is loaded every time",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_load.py::test_an_inbox_is_read_once"
+  },
+  {
+   "bug": "A file put back is ignored",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h5_the_first_version_uploaded_once_more_counts_again"
+  },
+  {
+   "bug": "A row that was read stays outstanding",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_a_rejected_row_is_outstanding_until_it_is_read"
+  },
+  {
+   "bug": "What was rejected is forgotten",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_a_rejected_row_is_outstanding_until_it_is_read"
+  },
+  {
+   "bug": "What was refused is forgotten",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_a_refused_file_is_not_made_up_for_by_the_next_one_of_that_name"
+  },
+  {
+   "bug": "A rejected row has no key",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_a_rejected_row_is_outstanding_until_it_is_read"
+  },
+  {
+   "bug": "A refused page is outstanding for ever",
+   "file": "src/totalsmatch/load.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_a_refused_page_is_outstanding_until_it_is_read_when_asked_again"
+  },
+  {
+   "bug": "Two versions on a page are refused",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_of_two_versions_on_one_page_the_later_one_counts"
+  },
+  {
+   "bug": "Rejected rows end a run with 0",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_status_report_exit_code_and_schedule_all_say_it"
+  },
+  {
+   "bug": "Money without a rate ends a run with 0",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_money_without_a_rate_is_in_the_exit_code"
+  },
+  {
+   "bug": "The schedule does not say what is missing",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_status_report_exit_code_and_schedule_all_say_it"
+  },
+  {
+   "bug": "The schedule ends with 0 whatever is missing",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_status_report_exit_code_and_schedule_all_say_it"
+  },
+  {
+   "bug": "A folder's rejected rows end with 0",
+   "file": "src/totalsmatch/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_a_folder_says_it_too"
+  },
+  {
+   "bug": "Something is resolved without a reason",
+   "file": "src/totalsmatch/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_status_report_exit_code_and_schedule_all_say_it"
+  },
+  {
+   "bug": "Resolving leaves no trace",
+   "file": "src/totalsmatch/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h6_status_report_exit_code_and_schedule_all_say_it"
+  },
+  {
+   "bug": "The audit command compares with nothing",
+   "file": "src/totalsmatch/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m7_the_audit_command_compares_with_what_the_warehouse_saw"
+  },
+  {
+   "bug": "Two runs at once",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_one_run_at_a_time"
+  },
+  {
+   "bug": "A reader takes no lock",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h8_polling_opens_nothing_while_the_warehouse_is_as_it_was"
+  },
+  {
+   "bug": "A poll opens the warehouse every time",
+   "file": "src/totalsmatch/snapshot.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h8_polling_opens_nothing_while_the_warehouse_is_as_it_was"
+  },
+  {
+   "bug": "A poll waits for a run",
+   "file": "src/totalsmatch/snapshot.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h8_polling_opens_nothing_while_the_warehouse_is_as_it_was"
+  },
+  {
+   "bug": "Nobody waits for a warehouse in use",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h8_runs_and_a_polling_console_side_by_side"
+  },
+  {
+   "bug": "A failed build takes the readers' rights",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h10_a_failed_build_takes_nobodys_rights"
+  },
+  {
+   "bug": "A run that died in a build takes the readers' rights",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h10_a_run_that_died_in_the_build_is_made_good_by_the_next"
+  },
+  {
+   "bug": "A line that is only a fee breaks the way to the bank",
+   "file": "src/totalsmatch/service.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m3_the_way_to_the_bank_ties_with_a_line_that_is_only_a_fee"
+  },
+  {
+   "bug": "A day with an offset is cut off",
+   "file": "src/totalsmatch/sources.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m8_a_day_with_an_offset_is_the_day_it_has_here[2026-05-31T23:30:00+00:00-2026-06-01]"
+  },
+  {
+   "bug": "A poster is a post office",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_m9_a_bank_is_a_word"
+  },
+  {
+   "bug": "Every supplier with a similar name is asked about",
+   "file": "src/totalsmatch/cash.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h4_money_out_to_a_name_that_is_only_alike_stays_open"
+  },
+  {
+   "bug": "A dbt that hangs holds the lock for ever",
+   "file": "src/totalsmatch/pipeline.py",
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_a_dbt_that_hangs_ends_the_run"
+  },
+  {
+   "bug": "Staging takes the first version of a row",
+   "file": "dbt/macros/names.sql",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_the_run_holds_the_engines_numbers"
+  },
+  {
+   "bug": "The marts forget the components",
+   "file": "dbt/models/marts/rpt_tie_out.sql",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_the_run_holds_the_engines_numbers"
+  },
+  {
+   "bug": "Cancelled orders count as sales",
+   "file": "dbt/models/marts/rpt_sales_by_channel.sql",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_the_run_holds_the_engines_numbers"
+  },
+  {
+   "bug": "Money is stored as a float",
+   "file": "dbt/macros/names.sql",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_the_run_holds_the_engines_numbers"
+  },
+  {
+   "bug": "Refunds of unknown orders are dropped",
+   "file": "dbt/models/marts/rpt_sales_by_channel.sql",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_money_without_a_rate_and_orphans_do_not_stop_a_run_and_do_not_vanish"
+  },
+  {
+   "bug": "Money without a rate is not counted",
+   "file": "dbt/tests/assert_items_equal_sources.sql",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_money_without_a_rate_and_orphans_do_not_stop_a_run_and_do_not_vanish"
+  },
+  {
+   "bug": "The fee share is cut, not rounded",
+   "file": "dbt/models/bi/bi_fees.sql",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_bigquery_files_are_up_to_date"
+  },
+  {
+   "bug": "Staging loses a row",
+   "file": "dbt/macros/names.sql",
+   "caught": true,
+   "caught_by": "tests/test_pipeline.py::test_money_without_a_rate_and_orphans_do_not_stop_a_run_and_do_not_vanish"
+  }
+ ]
+}

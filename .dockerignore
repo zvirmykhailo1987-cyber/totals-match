@@ -1,0 +1,16 @@
+.venv
+.git
+**/__pycache__
+.env*
+.coverage
+.claude
+out
+logs
+dbt/target
+dbt/logs
+**/*.duckdb
+.hypothesis
+.mypy_cache
+.ruff_cache
+.pytest_cache
+build

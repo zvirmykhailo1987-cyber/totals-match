@@ -1,0 +1,4 @@
+line_id;Account;Booking date;currency;amount;Name;Remittance
+B1;MAIN-EUR;31.06.2026;EUR;10,00;SOMEBODY;no such day
+B2;MAIN-EUR;30.06.2026;EUR;ten;SOMEBODY;not a number
+B3;MAIN-EUR;30.06.2026;XXX;10,00;SOMEBODY;unknown currency

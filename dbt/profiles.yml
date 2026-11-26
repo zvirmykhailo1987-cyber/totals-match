@@ -1,0 +1,17 @@
+totals_match:
+  target: "{{ env_var('TM_DBT_TARGET', 'duckdb') }}"
+  outputs:
+    duckdb:
+      type: duckdb
+      path: "{{ env_var('TM_DUCKDB', '../out/warehouse.duckdb') }}"
+      schema: main
+      threads: 1
+    postgres:
+      type: postgres
+      host: "{{ env_var('TM_PG_HOST', '127.0.0.1') }}"
+      port: "{{ env_var('TM_PG_PORT', '5464') | as_number }}"
+      user: "{{ env_var('TM_PG_USER', 'totals') }}"
+      password: "{{ env_var('TM_PG_PASSWORD', '') }}"
+      dbname: "{{ env_var('TM_PG_DB', 'totals') }}"
+      schema: public
+      threads: 2

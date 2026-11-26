@@ -1,0 +1,4370 @@
+{
+ "label": "NO LONGER BLIND: the code after the second audit and the second blind run, on worlds whose failures its author has read; settings as the worlds have them (listed charges are asked)",
+ "worlds": [
+  {
+   "world": "w1_subscriptions",
+   "ties": true,
+   "auto_matches": 351,
+   "wrong": 0,
+   "wrong_lookup": 0,
+   "wrong_naive": 69,
+   "recall": {
+    "k": 351,
+    "n": 353,
+    "rate": 0.9943,
+    "ci": [
+     0.9796,
+     0.9984
+    ]
+   },
+   "recall_lookup": {
+    "k": 334,
+    "n": 353,
+    "rate": 0.9462,
+    "ci": [
+     0.9175,
+     0.9653
+    ]
+   },
+   "questions": 14,
+   "questions_needed": 10,
+   "ambiguous_asked": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  {
+   "world": "w2_agency",
+   "ties": true,
+   "auto_matches": 103,
+   "wrong": 0,
+   "wrong_lookup": 2,
+   "wrong_naive": 18,
+   "recall": {
+    "k": 103,
+    "n": 109,
+    "rate": 0.945,
+    "ci": [
+     0.8851,
+     0.9745
+    ]
+   },
+   "recall_lookup": {
+    "k": 71,
+    "n": 109,
+    "rate": 0.6514,
+    "ci": [
+     0.5581,
+     0.7343
+    ]
+   },
+   "questions": 21,
+   "questions_needed": 14,
+   "ambiguous_asked": {
+    "k": 13,
+    "n": 13,
+    "rate": 1.0,
+    "ci": [
+     0.7719,
+     1.0
+    ]
+   }
+  },
+  {
+   "world": "w3_wholesale",
+   "ties": true,
+   "auto_matches": 281,
+   "wrong": 0,
+   "wrong_lookup": 0,
+   "wrong_naive": 1,
+   "recall": {
+    "k": 281,
+    "n": 290,
+    "rate": 0.969,
+    "ci": [
+     0.9421,
+     0.9836
+    ]
+   },
+   "recall_lookup": {
+    "k": 227,
+    "n": 290,
+    "rate": 0.7828,
+    "ci": [
+     0.7318,
+     0.8264
+    ]
+   },
+   "questions": 16,
+   "questions_needed": 7,
+   "ambiguous_asked": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  {
+   "world": "w4_marketplace",
+   "ties": true,
+   "auto_matches": 349,
+   "wrong": 0,
+   "wrong_lookup": 0,
+   "wrong_naive": 7,
+   "recall": {
+    "k": 349,
+    "n": 350,
+    "rate": 0.9971,
+    "ci": [
+     0.984,
+     0.9995
+    ]
+   },
+   "recall_lookup": {
+    "k": 340,
+    "n": 350,
+    "rate": 0.9714,
+    "ci": [
+     0.9482,
+     0.9844
+    ]
+   },
+   "questions": 15,
+   "questions_needed": 12,
+   "ambiguous_asked": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  {
+   "world": "w5_messy_solo",
+   "ties": true,
+   "auto_matches": 80,
+   "wrong": 0,
+   "wrong_lookup": 0,
+   "wrong_naive": 10,
+   "recall": {
+    "k": 80,
+    "n": 89,
+    "rate": 0.8989,
+    "ci": [
+     0.8189,
+     0.9459
+    ]
+   },
+   "recall_lookup": {
+    "k": 51,
+    "n": 89,
+    "rate": 0.573,
+    "ci": [
+     0.4693,
+     0.6707
+    ]
+   },
+   "questions": 26,
+   "questions_needed": 13,
+   "ambiguous_asked": {
+    "k": 9,
+    "n": 9,
+    "rate": 1.0,
+    "ci": [
+     0.7008,
+     1.0
+    ]
+   }
+  },
+  {
+   "world": "w6_clean_bookshop",
+   "ties": true,
+   "auto_matches": 202,
+   "wrong": 0,
+   "wrong_lookup": 0,
+   "wrong_naive": 14,
+   "recall": {
+    "k": 202,
+    "n": 202,
+    "rate": 1.0,
+    "ci": [
+     0.9813,
+     1.0
+    ]
+   },
+   "recall_lookup": {
+    "k": 202,
+    "n": 202,
+    "rate": 1.0,
+    "ci": [
+     0.9813,
+     1.0
+    ]
+   },
+   "questions": 0,
+   "questions_needed": 0,
+   "ambiguous_asked": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci": null
+   }
+  },
+  {
+   "world": "w7_exporter",
+   "ties": true,
+   "auto_matches": 145,
+   "wrong": 0,
+   "wrong_lookup": 0,
+   "wrong_naive": 0,
+   "recall": {
+    "k": 145,
+    "n": 155,
+    "rate": 0.9355,
+    "ci": [
+     0.8853,
+     0.9646
+    ]
+   },
+   "recall_lookup": {
+    "k": 129,
+    "n": 155,
+    "rate": 0.8323,
+    "ci": [
+     0.7656,
+     0.8829
+    ]
+   },
+   "questions": 16,
+   "questions_needed": 6,
+   "ambiguous_asked": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci": [
+     0.6097,
+     1.0
+    ]
+   }
+  },
+  {
+   "world": "w8_event_tickets",
+   "ties": true,
+   "auto_matches": 330,
+   "wrong": 0,
+   "wrong_lookup": 0,
+   "wrong_naive": 63,
+   "recall": {
+    "k": 330,
+    "n": 331,
+    "rate": 0.997,
+    "ci": [
+     0.9831,
+     0.9995
+    ]
+   },
+   "recall_lookup": {
+    "k": 306,
+    "n": 331,
+    "rate": 0.9245,
+    "ci": [
+     0.8909,
+     0.9483
+    ]
+   },
+   "questions": 12,
+   "questions_needed": 11,
+   "ambiguous_asked": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci": [
+     0.6097,
+     1.0
+    ]
+   }
+  }
+ ],
+ "all": {
+  "engine": {
+   "auto_matches": 1841,
+   "wrong_auto_matches": {
+    "k": 0,
+    "n": 1841,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.0021
+    ]
+   },
+   "wrong_per_leg": {
+    "cash": {
+     "k": 0,
+     "n": 528,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0072
+     ]
+    },
+    "payouts": {
+     "k": 0,
+     "n": 210,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.018
+     ]
+    },
+    "sales": {
+     "k": 0,
+     "n": 1103,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0035
+     ]
+    }
+   },
+   "wrong_auto_money_eur": "0.00",
+   "wrong_auto_on_ambiguous": 0,
+   "precision": {
+    "k": 1841,
+    "n": 1841,
+    "rate": 1.0,
+    "ci": [
+     0.9979,
+     1.0
+    ]
+   },
+   "recall": {
+    "k": 1841,
+    "n": 1879,
+    "rate": 0.9798,
+    "ci": [
+     0.9724,
+     0.9852
+    ]
+   },
+   "ambiguous_cases": 55,
+   "ambiguous_asked": {
+    "k": 55,
+    "n": 55,
+    "rate": 1.0,
+    "ci": [
+     0.9347,
+     1.0
+    ]
+   },
+   "questions": 120,
+   "questions_needed": {
+    "k": 73,
+    "n": 120,
+    "rate": 0.6083,
+    "ci": [
+     0.5189,
+     0.691
+    ]
+   },
+   "bank_eur": {
+    "moved": "860883.70",
+    "matched": "595218.06",
+    "in_question": "101303.77",
+    "in_question_but_decidable": "47499.11",
+    "open": "164361.87",
+    "open_but_decidable": "3352.00"
+   },
+   "by_kind": {
+    "cash/bank_fee": {
+     "auto": 32,
+     "wrong": 0
+    },
+    "cash/cancelled_by_credit_note": {
+     "auto": 1,
+     "wrong": 0
+    },
+    "cash/currency": {
+     "auto": 71,
+     "wrong": 0
+    },
+    "cash/discount": {
+     "auto": 10,
+     "wrong": 0
+    },
+    "cash/duplicate": {
+     "auto": 2,
+     "wrong": 0
+    },
+    "cash/duplicate_refund": {
+     "auto": 1,
+     "wrong": 0
+    },
+    "cash/exact": {
+     "auto": 335,
+     "wrong": 0
+    },
+    "cash/grouped": {
+     "auto": 59,
+     "wrong": 0
+    },
+    "cash/instalments": {
+     "auto": 7,
+     "wrong": 0
+    },
+    "cash/own_transfer": {
+     "auto": 2,
+     "wrong": 0
+    },
+    "cash/split": {
+     "auto": 8,
+     "wrong": 0
+    },
+    "payouts/late_line": {
+     "auto": 6,
+     "wrong": 0
+    },
+    "payouts/payout": {
+     "auto": 194,
+     "wrong": 0
+    },
+    "payouts/run_of_lines": {
+     "auto": 10,
+     "wrong": 0
+    },
+    "sales/cancelled": {
+     "auto": 23,
+     "wrong": 0
+    },
+    "sales/chargeback": {
+     "auto": 11,
+     "wrong": 0
+    },
+    "sales/chargeback_reversal": {
+     "auto": 4,
+     "wrong": 0
+    },
+    "sales/currency": {
+     "auto": 8,
+     "wrong": 0
+    },
+    "sales/duplicate": {
+     "auto": 8,
+     "wrong": 0
+    },
+    "sales/duplicate_refund": {
+     "auto": 5,
+     "wrong": 0
+    },
+    "sales/exact": {
+     "auto": 839,
+     "wrong": 0
+    },
+    "sales/fee_adjustment": {
+     "auto": 4,
+     "wrong": 0
+    },
+    "sales/invoiced": {
+     "auto": 106,
+     "wrong": 0
+    },
+    "sales/no_reference": {
+     "auto": 15,
+     "wrong": 0
+    },
+    "sales/refund": {
+     "auto": 76,
+     "wrong": 0
+    },
+    "sales/split": {
+     "auto": 4,
+     "wrong": 0
+    }
+   },
+   "by_type": {
+    "ad_platform_credit": {
+     "expect": "open",
+     "cases": 1,
+     "right": 0,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.7935
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "ads_irregular_period": {
+     "expect": "auto",
+     "cases": 15,
+     "right": 15,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "ci": [
+       0.7961,
+       1.0
+      ]
+     },
+     "auto_matches": 15,
+     "precision": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "ci": [
+       0.7961,
+       1.0
+      ]
+     }
+    },
+    "ads_month": {
+     "expect": "auto",
+     "cases": 7,
+     "right": 7,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     },
+     "auto_matches": 7,
+     "precision": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     }
+    },
+    "ads_month_fx": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 4,
+     "precision": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     }
+    },
+    "ads_not_billed_yet": {
+     "expect": "open",
+     "cases": 33,
+     "right": 33,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 33,
+      "n": 33,
+      "rate": 1.0,
+      "ci": [
+       0.8957,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "ads_threshold_cuts_days": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "ads_week": {
+     "expect": "auto",
+     "cases": 12,
+     "right": 12,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "ci": [
+       0.7575,
+       1.0
+      ]
+     },
+     "auto_matches": 12,
+     "precision": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "ci": [
+       0.7575,
+       1.0
+      ]
+     }
+    },
+    "ads_week_fx": {
+     "expect": "auto",
+     "cases": 20,
+     "right": 20,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci": [
+       0.8389,
+       1.0
+      ]
+     },
+     "auto_matches": 20,
+     "precision": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci": [
+       0.8389,
+       1.0
+      ]
+     }
+    },
+    "amount_digits_swapped": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "bank_error_reversed": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 0,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.6576
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "bank_fee": {
+     "expect": "auto",
+     "cases": 32,
+     "right": 32,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci": [
+       0.8928,
+       1.0
+      ]
+     },
+     "auto_matches": 32,
+     "precision": {
+      "k": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci": [
+       0.8928,
+       1.0
+      ]
+     }
+    },
+    "bank_line_fee_word_unknown": {
+     "expect": "open",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "cancelled_order_was_charged": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "cash_deposit": {
+     "expect": "open",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "cash_deposit_equals_open_invoice": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "cash_discount_in_time": {
+     "expect": "auto",
+     "cases": 9,
+     "right": 9,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "ci": [
+       0.7008,
+       1.0
+      ]
+     },
+     "auto_matches": 9,
+     "precision": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "ci": [
+       0.7008,
+       1.0
+      ]
+     }
+    },
+    "cash_discount_too_late": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "cash_discount_too_much": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "cash_discount_two_invoices": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "cash_withdrawal": {
+     "expect": "open",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "charge_differs_from_order": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "charge_without_order": {
+     "expect": "open",
+     "cases": 3,
+     "right": 3,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "chargeback_lost": {
+     "expect": "auto",
+     "cases": 7,
+     "right": 7,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     },
+     "auto_matches": 7,
+     "precision": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     }
+    },
+    "chargeback_reversal": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 4,
+     "precision": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     }
+    },
+    "chargeback_won": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 4,
+     "precision": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     }
+    },
+    "credit_note_cancels_invoice": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "credit_note_issued_after_payment": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 0,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.7935
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "credit_note_open": {
+     "expect": "open",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "credit_note_paid_out": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "duplicate_charge": {
+     "expect": "auto",
+     "cases": 8,
+     "right": 8,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     },
+     "auto_matches": 8,
+     "precision": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     }
+    },
+    "duplicate_charge_return": {
+     "expect": "auto",
+     "cases": 5,
+     "right": 5,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci": [
+       0.5655,
+       1.0
+      ]
+     },
+     "auto_matches": 5,
+     "precision": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci": [
+       0.5655,
+       1.0
+      ]
+     }
+    },
+    "duplicate_payment": {
+     "expect": "auto",
+     "cases": 3,
+     "right": 2,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 3,
+      "rate": 0.6667,
+      "ci": [
+       0.2077,
+       0.9385
+      ]
+     },
+     "auto_matches": 2,
+     "precision": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     }
+    },
+    "duplicate_payment_return": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 2,
+      "rate": 0.5,
+      "ci": [
+       0.0945,
+       0.9055
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "equal_amount_same_day_named": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 3,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "ci": [
+       0.3006,
+       0.9544
+      ]
+     },
+     "auto_matches": 3,
+     "precision": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     }
+    },
+    "equal_invoices_number_given": {
+     "expect": "auto",
+     "cases": 3,
+     "right": 3,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     },
+     "auto_matches": 3,
+     "precision": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     }
+    },
+    "equal_partial_refunds_same_minute": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "equal_retainers_named_payers": {
+     "expect": "auto",
+     "cases": 7,
+     "right": 7,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     },
+     "auto_matches": 7,
+     "precision": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     }
+    },
+    "equal_sales_no_reference": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "equal_subscriptions_no_reference": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "fee_adjustment": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 4,
+     "precision": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     }
+    },
+    "identical_bank_rows_same_day": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "invoice_differs_from_order": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "invoice_exact": {
+     "expect": "auto",
+     "cases": 117,
+     "right": 117,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 117,
+      "n": 117,
+      "rate": 1.0,
+      "ci": [
+       0.9682,
+       1.0
+      ]
+     },
+     "auto_matches": 117,
+     "precision": {
+      "k": 117,
+      "n": 117,
+      "rate": 1.0,
+      "ci": [
+       0.9682,
+       1.0
+      ]
+     }
+    },
+    "invoice_fx_and_charge": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "invoice_fx_bank_rate": {
+     "expect": "auto",
+     "cases": 39,
+     "right": 35,
+     "asked": 4,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 35,
+      "n": 39,
+      "rate": 0.8974,
+      "ci": [
+       0.7642,
+       0.9594
+      ]
+     },
+     "auto_matches": 35,
+     "precision": {
+      "k": 35,
+      "n": 35,
+      "rate": 1.0,
+      "ci": [
+       0.9011,
+       1.0
+      ]
+     }
+    },
+    "invoice_fx_far_off": {
+     "expect": "ask",
+     "cases": 4,
+     "right": 4,
+     "asked": 4,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "invoice_fx_rounded_by_bank": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "invoice_fx_two_fit": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "invoice_less_credit_note": {
+     "expect": "auto",
+     "cases": 5,
+     "right": 5,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci": [
+       0.5655,
+       1.0
+      ]
+     },
+     "auto_matches": 5,
+     "precision": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci": [
+       0.5655,
+       1.0
+      ]
+     }
+    },
+    "invoice_less_credit_note_unlisted": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "invoice_less_listed_bank_charge": {
+     "expect": "auto",
+     "cases": 10,
+     "right": 0,
+     "asked": 10,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.2775
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "invoice_name_and_amount": {
+     "expect": "auto",
+     "cases": 12,
+     "right": 12,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "ci": [
+       0.7575,
+       1.0
+      ]
+     },
+     "auto_matches": 12,
+     "precision": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "ci": [
+       0.7575,
+       1.0
+      ]
+     }
+    },
+    "invoice_order_number_quoted": {
+     "expect": "auto",
+     "cases": 11,
+     "right": 11,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "ci": [
+       0.7412,
+       1.0
+      ]
+     },
+     "auto_matches": 11,
+     "precision": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "ci": [
+       0.7412,
+       1.0
+      ]
+     }
+    },
+    "invoice_other_script": {
+     "expect": "auto",
+     "cases": 3,
+     "right": 3,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     },
+     "auto_matches": 3,
+     "precision": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     }
+    },
+    "invoice_own_currency_account": {
+     "expect": "auto",
+     "cases": 5,
+     "right": 5,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci": [
+       0.5655,
+       1.0
+      ]
+     },
+     "auto_matches": 5,
+     "precision": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci": [
+       0.5655,
+       1.0
+      ]
+     }
+    },
+    "invoice_paid_in_cash_not_in_bank": {
+     "expect": "open",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "invoice_payment_was_recalled": {
+     "expect": "open",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "invoice_short_unlisted": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "invoice_unpaid": {
+     "expect": "open",
+     "cases": 8,
+     "right": 8,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "name_cut_off_two_fit": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "number_already_paid_other_open": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "order_cancelled": {
+     "expect": "auto",
+     "cases": 23,
+     "right": 23,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 23,
+      "n": 23,
+      "rate": 1.0,
+      "ci": [
+       0.8569,
+       1.0
+      ]
+     },
+     "auto_matches": 23,
+     "precision": {
+      "k": 23,
+      "n": 23,
+      "rate": 1.0,
+      "ci": [
+       0.8569,
+       1.0
+      ]
+     }
+    },
+    "order_customer_only": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 4,
+     "precision": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     }
+    },
+    "order_exact": {
+     "expect": "auto",
+     "cases": 703,
+     "right": 703,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 703,
+      "n": 703,
+      "rate": 1.0,
+      "ci": [
+       0.9946,
+       1.0
+      ]
+     },
+     "auto_matches": 703,
+     "precision": {
+      "k": 703,
+      "n": 703,
+      "rate": 1.0,
+      "ci": [
+       0.9946,
+       1.0
+      ]
+     }
+    },
+    "order_foreign_currency": {
+     "expect": "auto",
+     "cases": 78,
+     "right": 78,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 78,
+      "n": 78,
+      "rate": 1.0,
+      "ci": [
+       0.9531,
+       1.0
+      ]
+     },
+     "auto_matches": 78,
+     "precision": {
+      "k": 78,
+      "n": 78,
+      "rate": 1.0,
+      "ci": [
+       0.9531,
+       1.0
+      ]
+     }
+    },
+    "order_fx_gross_only": {
+     "expect": "auto",
+     "cases": 8,
+     "right": 8,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     },
+     "auto_matches": 8,
+     "precision": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     }
+    },
+    "order_invoice": {
+     "expect": "auto",
+     "cases": 105,
+     "right": 105,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 105,
+      "n": 105,
+      "rate": 1.0,
+      "ci": [
+       0.9647,
+       1.0
+      ]
+     },
+     "auto_matches": 105,
+     "precision": {
+      "k": 105,
+      "n": 105,
+      "rate": 1.0,
+      "ci": [
+       0.9647,
+       1.0
+      ]
+     }
+    },
+    "order_invoiced_in_two_deliveries": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "order_not_invoiced_yet": {
+     "expect": "open",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "order_paid_but_no_charge": {
+     "expect": "open",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "order_paid_with_two_cards": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 4,
+     "precision": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     }
+    },
+    "order_reference_mistyped": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 0,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.6576
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "order_unique_amount_and_minute": {
+     "expect": "auto",
+     "cases": 7,
+     "right": 7,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     },
+     "auto_matches": 7,
+     "precision": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     }
+    },
+    "overpayment_kept": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "overpayment_returned": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "own_transfer": {
+     "expect": "auto",
+     "cases": 5,
+     "right": 2,
+     "asked": 3,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 5,
+      "rate": 0.4,
+      "ci": [
+       0.1176,
+       0.7693
+      ]
+     },
+     "auto_matches": 2,
+     "precision": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     }
+    },
+    "own_transfer_other_side_absent": {
+     "expect": "open",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "owner_deposit": {
+     "expect": "open",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "paid_before_invoice": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "paid_in_instalments": {
+     "expect": "auto",
+     "cases": 6,
+     "right": 6,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "ci": [
+       0.6097,
+       1.0
+      ]
+     },
+     "auto_matches": 6,
+     "precision": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "ci": [
+       0.6097,
+       1.0
+      ]
+     }
+    },
+    "paid_short_no_explanation": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "part_payment_named": {
+     "expect": "auto",
+     "cases": 3,
+     "right": 0,
+     "asked": 3,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.5615
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "payer_name_misspelt": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 0,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.6576
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "payment_recalled": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 0,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.6576
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "payout_amount_and_name": {
+     "expect": "auto",
+     "cases": 66,
+     "right": 66,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 66,
+      "n": 66,
+      "rate": 1.0,
+      "ci": [
+       0.945,
+       1.0
+      ]
+     },
+     "auto_matches": 66,
+     "precision": {
+      "k": 66,
+      "n": 66,
+      "rate": 1.0,
+      "ci": [
+       0.945,
+       1.0
+      ]
+     }
+    },
+    "payout_booked_days_later": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 4,
+     "precision": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     }
+    },
+    "payout_converted_by_bank": {
+     "expect": "auto",
+     "cases": 8,
+     "right": 8,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     },
+     "auto_matches": 8,
+     "precision": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     }
+    },
+    "payout_exact": {
+     "expect": "auto",
+     "cases": 184,
+     "right": 184,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 184,
+      "n": 184,
+      "rate": 1.0,
+      "ci": [
+       0.9795,
+       1.0
+      ]
+     },
+     "auto_matches": 184,
+     "precision": {
+      "k": 184,
+      "n": 184,
+      "rate": 1.0,
+      "ci": [
+       0.9795,
+       1.0
+      ]
+     }
+    },
+    "payout_late_row": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 2,
+     "precision": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     }
+    },
+    "payout_late_with_id": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "payout_less_listed_bank_charge": {
+     "expect": "auto",
+     "cases": 3,
+     "right": 0,
+     "asked": 3,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.5615
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "payout_negative": {
+     "expect": "auto",
+     "cases": 8,
+     "right": 8,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     },
+     "auto_matches": 8,
+     "precision": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     }
+    },
+    "payout_not_in_bank_export": {
+     "expect": "open",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "payout_one_row_without_id": {
+     "expect": "auto",
+     "cases": 6,
+     "right": 6,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "ci": [
+       0.6097,
+       1.0
+      ]
+     },
+     "auto_matches": 6,
+     "precision": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "ci": [
+       0.6097,
+       1.0
+      ]
+     }
+    },
+    "payout_rows_without_ids": {
+     "expect": "auto",
+     "cases": 10,
+     "right": 10,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci": [
+       0.7225,
+       1.0
+      ]
+     },
+     "auto_matches": 10,
+     "precision": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci": [
+       0.7225,
+       1.0
+      ]
+     }
+    },
+    "payout_short_unlisted": {
+     "expect": "ask",
+     "cases": 3,
+     "right": 3,
+     "asked": 3,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "payout_split_over_two_days": {
+     "expect": "auto",
+     "cases": 8,
+     "right": 8,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     },
+     "auto_matches": 8,
+     "precision": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     }
+    },
+    "payout_unexplained_difference": {
+     "expect": "ask",
+     "cases": 4,
+     "right": 4,
+     "asked": 4,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "payout_with_id": {
+     "expect": "auto",
+     "cases": 97,
+     "right": 97,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 97,
+      "n": 97,
+      "rate": 1.0,
+      "ci": [
+       0.9619,
+       1.0
+      ]
+     },
+     "auto_matches": 97,
+     "precision": {
+      "k": 97,
+      "n": 97,
+      "rate": 1.0,
+      "ci": [
+       0.9619,
+       1.0
+      ]
+     }
+    },
+    "payout_without_rows": {
+     "expect": "open",
+     "cases": 1,
+     "right": 0,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.7935
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "payouts_grouped": {
+     "expect": "auto",
+     "cases": 8,
+     "right": 8,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     },
+     "auto_matches": 8,
+     "precision": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     }
+    },
+    "payouts_grouped_with_ids": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 2,
+     "precision": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     }
+    },
+    "processor_line_without_payout": {
+     "expect": "open",
+     "cases": 1,
+     "right": 0,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.7935
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "processor_refund_unknown_to_shop": {
+     "expect": "open",
+     "cases": 1,
+     "right": 0,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.7935
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "reference_cut_off": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "refund_amounts_disagree": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "refund_full": {
+     "expect": "auto",
+     "cases": 20,
+     "right": 20,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci": [
+       0.8389,
+       1.0
+      ]
+     },
+     "auto_matches": 20,
+     "precision": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci": [
+       0.8389,
+       1.0
+      ]
+     }
+    },
+    "refund_later_month": {
+     "expect": "auto",
+     "cases": 30,
+     "right": 30,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci": [
+       0.8865,
+       1.0
+      ]
+     },
+     "auto_matches": 30,
+     "precision": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci": [
+       0.8865,
+       1.0
+      ]
+     }
+    },
+    "refund_linked_by_charge_only": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "refund_linked_by_order_only": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "refund_partial": {
+     "expect": "auto",
+     "cases": 5,
+     "right": 5,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci": [
+       0.5655,
+       1.0
+      ]
+     },
+     "auto_matches": 5,
+     "precision": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci": [
+       0.5655,
+       1.0
+      ]
+     }
+    },
+    "refund_partial_later_month": {
+     "expect": "auto",
+     "cases": 7,
+     "right": 7,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     },
+     "auto_matches": 7,
+     "precision": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci": [
+       0.6457,
+       1.0
+      ]
+     }
+    },
+    "refund_partial_second_equal": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 2,
+     "precision": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     }
+    },
+    "refund_sent_in_two_parts": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "refunds_sent_together": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "renamed_customer_no_number": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "renamed_customer_with_number": {
+     "expect": "auto",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "rent": {
+     "expect": "open",
+     "cases": 25,
+     "right": 25,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "ci": [
+       0.8668,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "round_amount_no_name_no_reference": {
+     "expect": "ask",
+     "cases": 3,
+     "right": 3,
+     "asked": 3,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "round_payment_on_account": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "row_not_paid_out_yet": {
+     "expect": "open",
+     "cases": 6,
+     "right": 6,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "ci": [
+       0.6097,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "salary": {
+     "expect": "open",
+     "cases": 38,
+     "right": 38,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 38,
+      "n": 38,
+      "rate": 1.0,
+      "ci": [
+       0.9082,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "same_customer_same_amount_twice": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "set_off_with_unknown_document": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "several_invoices_fx_listed": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 2,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 2,
+     "precision": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     }
+    },
+    "several_invoices_listed": {
+     "expect": "auto",
+     "cases": 6,
+     "right": 6,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "ci": [
+       0.6097,
+       1.0
+      ]
+     },
+     "auto_matches": 6,
+     "precision": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "ci": [
+       0.6097,
+       1.0
+      ]
+     }
+    },
+    "several_invoices_two_sets_fit": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "several_invoices_unlisted_one_fit": {
+     "expect": "auto",
+     "cases": 3,
+     "right": 3,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     },
+     "auto_matches": 3,
+     "precision": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     }
+    },
+    "shop_refund_as_credit_note": {
+     "expect": "auto",
+     "cases": 8,
+     "right": 8,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     },
+     "auto_matches": 8,
+     "precision": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "ci": [
+       0.6756,
+       1.0
+      ]
+     }
+    },
+    "shop_refund_larger_than_order": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "shop_refund_not_sent_yet": {
+     "expect": "open",
+     "cases": 1,
+     "right": 1,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "subscription_customer_only": {
+     "expect": "auto",
+     "cases": 4,
+     "right": 4,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     },
+     "auto_matches": 4,
+     "precision": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci": [
+       0.5101,
+       1.0
+      ]
+     }
+    },
+    "subscription_equal_amounts": {
+     "expect": "auto",
+     "cases": 58,
+     "right": 58,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 58,
+      "n": 58,
+      "rate": 1.0,
+      "ci": [
+       0.9379,
+       1.0
+      ]
+     },
+     "auto_matches": 58,
+     "precision": {
+      "k": 58,
+      "n": 58,
+      "rate": 1.0,
+      "ci": [
+       0.9379,
+       1.0
+      ]
+     }
+    },
+    "supplier": {
+     "expect": "open",
+     "cases": 3,
+     "right": 3,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "ci": [
+       0.4385,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "tax": {
+     "expect": "open",
+     "cases": 29,
+     "right": 29,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 29,
+      "n": 29,
+      "rate": 1.0,
+      "ci": [
+       0.883,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "third_party_payer_with_number": {
+     "expect": "auto",
+     "cases": 2,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 2,
+      "rate": 0.5,
+      "ci": [
+       0.0945,
+       0.9055
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "two_equal_invoices": {
+     "expect": "ask",
+     "cases": 2,
+     "right": 2,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci": [
+       0.3424,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "two_equal_payouts_same_day": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "two_equal_rows_fit_two_payouts": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "two_transfers_one_arrival": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "unknown_payer_round_amount": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "usd_invoice_paid_same_number_in_eur": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "utilities": {
+     "expect": "open",
+     "cases": 30,
+     "right": 30,
+     "asked": 0,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci": [
+       0.8865,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    },
+    "wrong_number_exists_nowhere": {
+     "expect": "auto",
+     "cases": 3,
+     "right": 1,
+     "asked": 2,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 3,
+      "rate": 0.3333,
+      "ci": [
+       0.0615,
+       0.7923
+      ]
+     },
+     "auto_matches": 1,
+     "precision": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "wrong_number_of_other_customer": {
+     "expect": "ask",
+     "cases": 1,
+     "right": 1,
+     "asked": 1,
+     "wrong": 0,
+     "missed": 0,
+     "recall": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci": [
+       0.2065,
+       1.0
+      ]
+     },
+     "auto_matches": 0,
+     "precision": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "ci": null
+     }
+    }
+   },
+   "wrong_examples": []
+  },
+  "engine_parts_joined": {
+   "auto_matches": 1841,
+   "wrong_auto_matches": {
+    "k": 0,
+    "n": 1841,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.0021
+    ]
+   },
+   "wrong_auto_money_eur": "0.00",
+   "recall": {
+    "k": 1841,
+    "n": 1879,
+    "rate": 0.9798,
+    "ci": [
+     0.9724,
+     0.9852
+    ]
+   }
+  },
+  "lookup": {
+   "auto_matches": 1662,
+   "wrong_auto_matches": {
+    "k": 2,
+    "n": 1662,
+    "rate": 0.0012,
+    "ci": [
+     0.0003,
+     0.0044
+    ]
+   },
+   "wrong_per_leg": {
+    "cash": {
+     "k": 2,
+     "n": 398,
+     "rate": 0.005,
+     "ci": [
+      0.0014,
+      0.0181
+     ]
+    },
+    "payouts": {
+     "k": 0,
+     "n": 194,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0194
+     ]
+    },
+    "sales": {
+     "k": 0,
+     "n": 1070,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0036
+     ]
+    }
+   },
+   "wrong_auto_money_eur": "3157.57",
+   "wrong_auto_on_ambiguous": 1,
+   "precision": {
+    "k": 1660,
+    "n": 1662,
+    "rate": 0.9988,
+    "ci": [
+     0.9956,
+     0.9997
+    ]
+   },
+   "recall": {
+    "k": 1660,
+    "n": 1879,
+    "rate": 0.8834,
+    "ci": [
+     0.8682,
+     0.8972
+    ]
+   },
+   "ambiguous_cases": 55,
+   "questions": 0,
+   "bank_eur": {
+    "moved": "860883.70",
+    "matched": "377775.21",
+    "in_question": "0.00",
+    "in_question_but_decidable": "0.00",
+    "open": "483108.49",
+    "open_but_decidable": "269965.93"
+   }
+  },
+  "naive": {
+   "auto_matches": 1599,
+   "wrong_auto_matches": {
+    "k": 182,
+    "n": 1599,
+    "rate": 0.1138,
+    "ci": [
+     0.0992,
+     0.1303
+    ]
+   },
+   "wrong_per_leg": {
+    "cash": {
+     "k": 28,
+     "n": 356,
+     "rate": 0.0787,
+     "ci": [
+      0.055,
+      0.1113
+     ]
+    },
+    "payouts": {
+     "k": 0,
+     "n": 194,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0194
+     ]
+    },
+    "sales": {
+     "k": 154,
+     "n": 1049,
+     "rate": 0.1468,
+     "ci": [
+      0.1267,
+      0.1695
+     ]
+    }
+   },
+   "wrong_auto_money_eur": "41984.07",
+   "wrong_auto_on_ambiguous": 29,
+   "precision": {
+    "k": 1417,
+    "n": 1599,
+    "rate": 0.8862,
+    "ci": [
+     0.8697,
+     0.9008
+    ]
+   },
+   "recall": {
+    "k": 1417,
+    "n": 1879,
+    "rate": 0.7541,
+    "ci": [
+     0.7341,
+     0.7731
+    ]
+   },
+   "ambiguous_cases": 55,
+   "questions": 0,
+   "bank_eur": {
+    "moved": "860883.70",
+    "matched": "387848.94",
+    "in_question": "0.00",
+    "in_question_but_decidable": "0.00",
+    "open": "473034.76",
+    "open_but_decidable": "270967.52"
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+*.xlsx binary
+*.gz binary
+data/** -text
+evals/blind-1/** -text
+evals/blind-2/** -text

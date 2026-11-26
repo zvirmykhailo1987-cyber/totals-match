@@ -1,0 +1,166 @@
+{
+ "label": "blind, with a repaired baseline: the frozen code of 2026-11-25 (sha256 3010a334...), scored once. The official command (python -m totalsmatch.evals --folder) crashed on every world in the baseline lookup.py (a time compared with a day); the figures come from evals/blind-2/score_wrapper.py, which changed that one sort key in memory and nothing of the engine. Added up from the ten stored files. The code has changed since.",
+ "set": {
+  "worlds": 10,
+  "cases": 3778,
+  "auto": 3051,
+  "ask": 314,
+  "open": 413
+ },
+ "totals_match": {
+  "auto_matches": 2999,
+  "wrong": {
+   "k": 21,
+   "n": 2999,
+   "rate": 0.007,
+   "ci": [
+    0.0046,
+    0.0107
+   ]
+  },
+  "wrong_eur": "22802.31",
+  "found": {
+   "k": 2978,
+   "n": 3051,
+   "rate": 0.9761,
+   "ci": [
+    0.97,
+    0.9809
+   ]
+  },
+  "ambiguous_asked": {
+   "k": 295,
+   "n": 314,
+   "rate": 0.9395,
+   "ci": [
+    0.9074,
+    0.9609
+   ]
+  },
+  "questions": 429,
+  "questions_needed": 357,
+  "wrong_per_leg": {
+   "cash": [
+    21,
+    1124
+   ],
+   "payouts": [
+    0,
+    299
+   ],
+   "sales": [
+    0,
+    1576
+   ]
+  },
+  "wrong_per_kind": {
+   "cash/exact": 8,
+   "cash/partial": 7,
+   "cash/split": 3,
+   "cash/discount": 3
+  },
+  "wrong_per_type": {
+   "retainer_then_balance": 7,
+   "similar_names_equal_amount": 5,
+   "discount_not_said": 3,
+   "payout_returned": 3,
+   "payout_sent_again": 3,
+   "returned_with_charge_inside": 3
+  },
+  "note": "a wrong match that touches two cases counts under both types"
+ },
+ "parts_of_one_invoice_counted_as_one_match": {
+  "auto_matches": 2999,
+  "wrong": {
+   "k": 21,
+   "n": 2999,
+   "rate": 0.007,
+   "ci": [
+    0.0046,
+    0.0107
+   ]
+  },
+  "wrong_eur": "22802.31",
+  "found": {
+   "k": 2978,
+   "n": 3051,
+   "rate": 0.9761,
+   "ci": [
+    0.97,
+    0.9809
+   ]
+  }
+ },
+ "lookup_join": {
+  "auto_matches": 2775,
+  "wrong": {
+   "k": 33,
+   "n": 2775,
+   "rate": 0.0119,
+   "ci": [
+    0.0085,
+    0.0167
+   ]
+  },
+  "wrong_eur": "23582.23",
+  "found": {
+   "k": 2742,
+   "n": 3051,
+   "rate": 0.8987,
+   "ci": [
+    0.8875,
+    0.9089
+   ]
+  },
+  "wrong_per_leg": {
+   "cash": [
+    33,
+    971
+   ],
+   "payouts": [
+    0,
+    296
+   ],
+   "sales": [
+    0,
+    1508
+   ]
+  }
+ },
+ "amount_date_join": {
+  "auto_matches": 2724,
+  "wrong": {
+   "k": 214,
+   "n": 2724,
+   "rate": 0.0786,
+   "ci": [
+    0.069,
+    0.0893
+   ]
+  },
+  "wrong_eur": "81664.20",
+  "found": {
+   "k": 2510,
+   "n": 3051,
+   "rate": 0.8227,
+   "ci": [
+    0.8087,
+    0.8358
+   ]
+  },
+  "wrong_per_leg": {
+   "cash": [
+    154,
+    924
+   ],
+   "payouts": [
+    0,
+    296
+   ],
+   "sales": [
+    60,
+    1504
+   ]
+  }
+ }
+}

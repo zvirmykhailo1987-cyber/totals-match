@@ -1,0 +1,58 @@
+{
+ "label": "blind: the frozen code of 2026-11-24, scored once; computed from the eight worlds with that code",
+ "strict": {
+  "auto_matches": 1835,
+  "wrong": 31,
+  "wrong_eur": "35683.16",
+  "recall": [
+   1804,
+   1879
+  ],
+  "ambiguous_asked": [
+   44,
+   55
+  ],
+  "questions": 105,
+  "questions_needed": 57,
+  "wrong_per_leg": {
+   "sales": [
+    7,
+    1096
+   ],
+   "payouts": [
+    0,
+    200
+   ],
+   "cash": [
+    24,
+    539
+   ]
+  },
+  "wrong_per_kind": {
+   "cash/partial": 17,
+   "cash/exact": 5,
+   "cash/duplicate": 2,
+   "sales/partial": 4,
+   "sales/refund": 2,
+   "sales/exact": 1
+  }
+ },
+ "parts_of_one_invoice_counted_as_one_match": {
+  "auto_matches": 1826,
+  "wrong": 17,
+  "wrong_eur": "11873.33",
+  "recall": [
+   1809,
+   1879
+  ]
+ },
+ "naive_join": {
+  "auto_matches": 1599,
+  "wrong": 182,
+  "wrong_eur": "41984.07",
+  "recall": [
+   1417,
+   1879
+  ]
+ }
+}

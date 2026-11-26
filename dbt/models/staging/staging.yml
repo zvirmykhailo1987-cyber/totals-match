@@ -1,0 +1,193 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: orders
+      - name: order_refunds
+      - name: processor_txns
+      - name: payouts
+      - name: invoices
+      - name: bank_lines
+      - name: ad_spend
+      - name: fx_rates
+  - name: rec
+    schema: rec
+    tables:
+      - name: items
+      - name: matches
+      - name: allocations
+      - name: components
+      - name: questions
+      - name: alerts
+      - name: excluded
+models:
+  - name: stg_orders
+    description: "Shop orders, latest version of every row, typed"
+    columns:
+      - name: natural_key
+        data_tests: [unique, not_null]
+      - name: order_id
+        data_tests:
+          - not_null
+      - name: created_at
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: total
+        data_tests:
+          - not_null
+      - name: payment_method
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [card, paylink, invoice]}}
+      - name: status
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [paid, cancelled]}}
+  - name: stg_order_refunds
+    description: "Shop refunds, latest version of every row, typed"
+    columns:
+      - name: natural_key
+        data_tests: [unique, not_null]
+      - name: refund_id
+        data_tests:
+          - not_null
+      - name: order_id
+        data_tests:
+          - not_null
+      - name: created_at
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: amount
+        data_tests:
+          - not_null
+  - name: stg_processor_txns
+    description: "Processor balance lines, latest version of every row, typed"
+    columns:
+      - name: natural_key
+        data_tests: [unique, not_null]
+      - name: txn_id
+        data_tests:
+          - not_null
+      - name: processor
+        data_tests:
+          - not_null
+      - name: type
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [charge, refund, chargeback, chargeback_reversal, fee_adjustment]}}
+      - name: created_at
+        data_tests:
+          - not_null
+      - name: settle_currency
+        data_tests:
+          - not_null
+      - name: gross
+        data_tests:
+          - not_null
+      - name: fee
+        data_tests:
+          - not_null
+      - name: net
+        data_tests:
+          - not_null
+  - name: stg_payouts
+    description: "Processor payouts, latest version of every row, typed"
+    columns:
+      - name: natural_key
+        data_tests: [unique, not_null]
+      - name: payout_id
+        data_tests:
+          - not_null
+      - name: processor
+        data_tests:
+          - not_null
+      - name: arrival_date
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: amount
+        data_tests:
+          - not_null
+  - name: stg_invoices
+    description: "Invoices, latest version of every row, typed"
+    columns:
+      - name: natural_key
+        data_tests: [unique, not_null]
+      - name: invoice_id
+        data_tests:
+          - not_null
+      - name: issued_on
+        data_tests:
+          - not_null
+      - name: due_on
+        data_tests:
+          - not_null
+      - name: customer_name
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: amount
+        data_tests:
+          - not_null
+  - name: stg_bank_lines
+    description: "Bank lines, latest version of every row, typed"
+    columns:
+      - name: natural_key
+        data_tests: [unique, not_null]
+      - name: account
+        data_tests:
+          - not_null
+      - name: booked_on
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: amount
+        data_tests:
+          - not_null
+  - name: stg_ad_spend
+    description: "Ad spend, latest version of every row, typed"
+    columns:
+      - name: natural_key
+        data_tests: [unique, not_null]
+      - name: platform
+        data_tests:
+          - not_null
+      - name: day
+        data_tests:
+          - not_null
+      - name: campaign
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: spend
+        data_tests:
+          - not_null
+  - name: stg_fx_rates
+    description: "Reference rates, latest version of every row, typed"
+    columns:
+      - name: natural_key
+        data_tests: [unique, not_null]
+      - name: day
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: rate
+        data_tests:
+          - not_null

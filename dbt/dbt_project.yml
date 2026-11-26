@@ -1,0 +1,29 @@
+name: totals_match
+version: "0.1.0"
+config-version: 2
+profile: totals_match
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target"]
+flags:
+  send_anonymous_usage_stats: false
+  partial_parse: true
+models:
+  totals_match:
+    staging:
+      +materialized: table
+      +schema: stg
+      +tags: ["staging"]
+    marts:
+      +materialized: table
+      +schema: mart
+      +tags: ["marts"]
+    bi:
+      +materialized: view
+      +schema: bi
+      +tags: ["marts"]
+data_tests:
+  totals_match:
+    +severity: error

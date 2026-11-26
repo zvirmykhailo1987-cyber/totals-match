@@ -1,0 +1,42 @@
+version: 2
+models:
+  - name: fct_items
+    description: "Every item of every leg with what is still open of it"
+    columns:
+      - name: item_id
+        data_tests: [not_null]
+      - name: leg
+        data_tests:
+          - accepted_values: {arguments: {values: [sales, payouts, cash]}}
+      - name: status
+        data_tests:
+          - accepted_values: {arguments: {values: [matched, partly, question, open]}}
+  - name: fct_matches
+    description: "One row per match; difference is always zero"
+    columns:
+      - name: match_key
+        data_tests: [unique, not_null]
+      - name: difference
+        data_tests:
+          - accepted_values: {arguments: {values: [0], quote: false}}
+  - name: fct_allocations
+    columns:
+      - name: match_key
+        data_tests:
+          - relationships: {arguments: {to: "ref('fct_matches')", field: match_key}}
+  - name: fct_components
+    columns:
+      - name: match_key
+        data_tests:
+          - relationships: {arguments: {to: "ref('fct_matches')", field: match_key}}
+  - name: rpt_tie_out
+    description: "The proof per leg"
+    columns:
+      - name: leg
+        data_tests: [unique, not_null]
+  - name: rpt_sales_by_channel
+  - name: rpt_processor_fees
+  - name: rpt_open_items
+    columns:
+      - name: item_id
+        data_tests: [not_null]

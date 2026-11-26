@@ -1,0 +1,9 @@
+{
+ "rows": 103929,
+ "build_s": 2.35,
+ "match_s": 5.56,
+ "lookup_s": 1.0,
+ "per_100k_rows_s": 7.61,
+ "matches": 49444,
+ "ties": true
+}

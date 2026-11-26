@@ -1,0 +1,44 @@
+{
+ "screens": 121,
+ "pages": [
+  "about",
+  "after-answer",
+  "alert",
+  "alerts",
+  "audit",
+  "audit-empty",
+  "error-404",
+  "home",
+  "line",
+  "loads",
+  "match-currency",
+  "match-duplicate",
+  "match-grouped",
+  "match-payout",
+  "match-split",
+  "matches",
+  "matches-empty",
+  "open",
+  "proof",
+  "quality",
+  "question",
+  "question-ad_bill_differs",
+  "question-equal_payouts",
+  "question-several_orders",
+  "question-short_payment",
+  "question-wrong_number",
+  "questions",
+  "questions-empty",
+  "sales",
+  "upload"
+ ],
+ "widths": [
+  1280,
+  375
+ ],
+ "schemes": [
+  "light",
+  "dark"
+ ],
+ "problems": []
+}
