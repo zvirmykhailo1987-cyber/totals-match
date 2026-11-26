@@ -105,6 +105,17 @@ def test_two_explanations_are_a_question():
     assert cash(r) == ask1("several_explanations") and len(r.asks[-1].candidates) == 2
 
 
+def test_two_groups_in_a_row_that_both_add_up_are_a_question():
+    ps = [
+        pay(amount="300.00", arrival_date="2026-06-03"),
+        pay("PCW3001X11", "200.00", arrival_date="2026-06-03"),
+        pay("PCW3002X11", "250.00", arrival_date="2026-06-04"),
+        pay("PCW3003X11", "250.00", arrival_date="2026-06-04"),
+    ]
+    r = run(payouts=ps, bank_lines=[pbank(amount="500.00", day="2026-06-04")])  # 300 + 200, or 250 + 250: both certain
+    assert cash(r) == ask1("several_explanations") and [c.kind for c in r.asks[-1].candidates] == ["grouped", "grouped"]
+
+
 def test_two_payouts_less_different_charges():
     ps = [pay(amount="330.00"), pay("PCW3001X11", "327.00")]  # 330 less 15, or 327 less 12
     r = run(payouts=ps, bank_lines=[pbank(amount="315.00")])

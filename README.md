@@ -222,7 +222,7 @@ Why it is built this way: [`docs/DESIGN.md`](docs/DESIGN.md).
 
 ## Tested
 
-* **568 tests, coverage 98%** (branches included): one test per matching rule, Hypothesis on amounts, readers, the
+* **569 tests, coverage 98%** (branches included): one test per matching rule, Hypothesis on amounts, readers, the
   totals and the order of the rows, hostile text in every field, and the warehouse on DuckDB and PostgreSQL 17 with equal
   digests. What the two audits and the blind runs found, with variations: [`tests/test_audit1.py`](tests/test_audit1.py) and
   [`tests/test_audit2.py`](tests/test_audit2.py); of the first 150 tests of the second file 109 fail on the code that audit
