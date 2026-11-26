@@ -1,0 +1,35 @@
+{
+ "name": "Studio Respire SARL",
+ "processors": {
+  "cartelle": [
+   "CARTELLE"
+  ],
+  "lienpaie": [
+   "LIENPAIE"
+  ]
+ },
+ "methods": {
+  "card": "cartelle",
+  "paylink": "lienpaie"
+ },
+ "platforms": {
+  "affichage": [
+   "AFFICHAGE NET"
+  ]
+ },
+ "bank_fee_words": [
+  "COTISATION CARTE",
+  "FRAIS DE TENUE"
+ ],
+ "incoming_charges": [
+  "6.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "cartelle/eu": {
+   "percent": "0.016",
+   "fixed": "0.15"
+  }
+ },
+ "payout_days": 5
+}

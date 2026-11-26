@@ -1,0 +1,3869 @@
+{
+ "cases": [
+  {
+   "id": "w05_blackthorn-0001",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00033"
+   ],
+   "amount": "163.99",
+   "why": "the dispute was won"
+  },
+  {
+   "id": "w05_blackthorn-0002",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:SO-01007"
+   ],
+   "right": [
+    "txn:ch_00006"
+   ],
+   "amount": "118.00",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w05_blackthorn-0003",
+   "leg": "sales",
+   "type": "shop_refund_not_executed",
+   "expect": "open",
+   "left": [
+    "shop_refund:RF-0002"
+   ],
+   "right": [],
+   "pivot": [
+    "shop_refund:RF-0002"
+   ],
+   "amount": "19.39",
+   "why": "the processor has not refunded"
+  },
+  {
+   "id": "w05_blackthorn-0004",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01054"
+   ],
+   "right": [
+    "txn:ch_00064"
+   ],
+   "amount": "49.23",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0005",
+   "leg": "sales",
+   "type": "two_equal_orders_two_charges",
+   "expect": "ask",
+   "left": [
+    "order:SO-01030",
+    "order:SO-01031"
+   ],
+   "right": [
+    "txn:ch_00031",
+    "txn:ch_00032"
+   ],
+   "pivot": [
+    "txn:ch_00031",
+    "txn:ch_00032"
+   ],
+   "amount": "309.20",
+   "why": "one customer, two equal orders, charges without number"
+  },
+  {
+   "id": "w05_blackthorn-0006",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01044"
+   ],
+   "right": [
+    "txn:ch_00051"
+   ],
+   "amount": "68.39",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0007",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01018"
+   ],
+   "right": [
+    "txn:ch_00017"
+   ],
+   "amount": "163.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0008",
+   "leg": "sales",
+   "type": "two_equal_refunds",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0009",
+    "shop_refund:RF-0010"
+   ],
+   "right": [
+    "txn:ch_00052",
+    "txn:ch_00053"
+   ],
+   "pivot": [
+    "txn:ch_00052",
+    "txn:ch_00053"
+   ],
+   "amount": "-64.06",
+   "why": "two equal refunds of one order on one day"
+  },
+  {
+   "id": "w05_blackthorn-0009",
+   "leg": "sales",
+   "type": "cancelled_but_charged",
+   "expect": "ask",
+   "left": [
+    "order:SO-01033"
+   ],
+   "right": [
+    "txn:ch_00036"
+   ],
+   "pivot": [
+    "txn:ch_00036"
+   ],
+   "amount": "136.99",
+   "why": "cancelled in the shop, charged by the processor, not refunded"
+  },
+  {
+   "id": "w05_blackthorn-0010",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01011"
+   ],
+   "right": [
+    "txn:ch_00010"
+   ],
+   "amount": "48.67",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0011",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:SO-01001"
+   ],
+   "right": [
+    "invoice:BJ0882"
+   ],
+   "amount": "266.97",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w05_blackthorn-0012",
+   "leg": "sales",
+   "type": "processor_refund_shop_does_not_know",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00054"
+   ],
+   "pivot": [
+    "txn:ch_00054"
+   ],
+   "amount": "-34.20",
+   "why": "no refund in the shop"
+  },
+  {
+   "id": "w05_blackthorn-0013",
+   "leg": "sales",
+   "type": "charge_differs_from_order",
+   "expect": "ask",
+   "left": [
+    "order:SO-01037"
+   ],
+   "right": [
+    "txn:ch_00043"
+   ],
+   "pivot": [
+    "txn:ch_00043"
+   ],
+   "amount": "73.81",
+   "why": "charged more than ordered"
+  },
+  {
+   "id": "w05_blackthorn-0014",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01046"
+   ],
+   "right": [
+    "txn:ch_00056"
+   ],
+   "amount": "153.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0015",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01048"
+   ],
+   "right": [
+    "txn:ch_00058"
+   ],
+   "amount": "33.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0016",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:SO-01002"
+   ],
+   "right": [
+    "invoice:BJ0880"
+   ],
+   "amount": "849.09",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w05_blackthorn-0017",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01027"
+   ],
+   "right": [
+    "txn:ch_00026"
+   ],
+   "amount": "49.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0018",
+   "leg": "sales",
+   "type": "invoice_of_card_order",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "invoice:BJ0925"
+   ],
+   "pivot": [
+    "invoice:BJ0925"
+   ],
+   "amount": "74.56",
+   "why": "the order was paid by card; receipt or second claim?"
+  },
+  {
+   "id": "w05_blackthorn-0019",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01052"
+   ],
+   "right": [
+    "txn:ch_00062"
+   ],
+   "amount": "83.38",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0020",
+   "leg": "sales",
+   "type": "refund_larger_than_order",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0006"
+   ],
+   "right": [
+    "txn:ch_00027"
+   ],
+   "pivot": [
+    "txn:ch_00027"
+   ],
+   "amount": "-49.35",
+   "why": "the processor returned more than the shop and the order say"
+  },
+  {
+   "id": "w05_blackthorn-0021",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01021"
+   ],
+   "right": [
+    "txn:ch_00019"
+   ],
+   "amount": "160.40",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0022",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01049"
+   ],
+   "right": [
+    "txn:ch_00059"
+   ],
+   "amount": "93.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0023",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0008"
+   ],
+   "right": [
+    "txn:ch_00048"
+   ],
+   "amount": "-179.40",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w05_blackthorn-0024",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01015"
+   ],
+   "right": [
+    "txn:ch_00014"
+   ],
+   "amount": "74.56",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0025",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01014"
+   ],
+   "right": [
+    "txn:ch_00012"
+   ],
+   "amount": "132.72",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0026",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0003"
+   ],
+   "right": [
+    "txn:ch_00013"
+   ],
+   "amount": "-37.25",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w05_blackthorn-0027",
+   "leg": "sales",
+   "type": "cancelled_without_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01017"
+   ],
+   "right": [],
+   "amount": "80.59",
+   "why": "cancelled and never charged"
+  },
+  {
+   "id": "w05_blackthorn-0028",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00035"
+   ],
+   "amount": "-49.43",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w05_blackthorn-0029",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01024"
+   ],
+   "right": [
+    "txn:ch_00022"
+   ],
+   "amount": "98.96",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0030",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01040"
+   ],
+   "right": [
+    "txn:ch_00047"
+   ],
+   "amount": "14.65",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0031",
+   "leg": "sales",
+   "type": "refund_partial",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0004"
+   ],
+   "right": [
+    "txn:ch_00016"
+   ],
+   "amount": "-15.34",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w05_blackthorn-0032",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01036"
+   ],
+   "right": [
+    "txn:ch_00040"
+   ],
+   "amount": "174.35",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0033",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01009"
+   ],
+   "right": [
+    "txn:ch_00008"
+   ],
+   "amount": "43.82",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0034",
+   "leg": "sales",
+   "type": "charge_of_unknown_order",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00042"
+   ],
+   "pivot": [
+    "txn:ch_00042"
+   ],
+   "amount": "46.21",
+   "why": "an order that is not in the shop"
+  },
+  {
+   "id": "w05_blackthorn-0035",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01025"
+   ],
+   "right": [
+    "txn:ch_00024"
+   ],
+   "amount": "42.85",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0036",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01008"
+   ],
+   "right": [
+    "txn:ch_00007"
+   ],
+   "amount": "48.48",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0037",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01028"
+   ],
+   "right": [
+    "txn:ch_00029"
+   ],
+   "amount": "44.81",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0038",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01047"
+   ],
+   "right": [
+    "txn:ch_00057"
+   ],
+   "amount": "124.16",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0039",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01029"
+   ],
+   "right": [
+    "txn:ch_00030"
+   ],
+   "amount": "145.93",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0040",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01005"
+   ],
+   "right": [
+    "txn:ch_00004"
+   ],
+   "amount": "80.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0041",
+   "leg": "sales",
+   "type": "duplicate_charge_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00041"
+   ],
+   "amount": "-111.73",
+   "why": "refund of the second charge, no shop refund"
+  },
+  {
+   "id": "w05_blackthorn-0042",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01050"
+   ],
+   "right": [
+    "txn:ch_00060"
+   ],
+   "amount": "142.53",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0043",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01039"
+   ],
+   "right": [
+    "txn:ch_00045"
+   ],
+   "amount": "179.40",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0044",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:SO-01051"
+   ],
+   "right": [
+    "txn:ch_00061"
+   ],
+   "amount": "93.68",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w05_blackthorn-0045",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01022"
+   ],
+   "right": [
+    "txn:ch_00020"
+   ],
+   "amount": "65.47",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0046",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01010"
+   ],
+   "right": [
+    "txn:ch_00009"
+   ],
+   "amount": "149.55",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0047",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01034"
+   ],
+   "right": [
+    "txn:ch_00037"
+   ],
+   "amount": "111.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0048",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01026"
+   ],
+   "right": [
+    "txn:ch_00025"
+   ],
+   "amount": "137.52",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0049",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0005"
+   ],
+   "right": [
+    "invoice:BJ0941"
+   ],
+   "amount": "-44.43",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w05_blackthorn-0050",
+   "leg": "sales",
+   "type": "order_on_two_invoices",
+   "expect": "auto",
+   "left": [
+    "order:SO-01020"
+   ],
+   "right": [
+    "invoice:BJ0948",
+    "invoice:BJ0951"
+   ],
+   "amount": "1203.82",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w05_blackthorn-0051",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01006"
+   ],
+   "right": [
+    "txn:ch_00005"
+   ],
+   "amount": "105.95",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0052",
+   "leg": "sales",
+   "type": "cancelled_charged_refunded",
+   "expect": "auto",
+   "left": [
+    "order:SO-01012"
+   ],
+   "right": [
+    "txn:ch_00011"
+   ],
+   "amount": "37.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0053",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:SO-01004"
+   ],
+   "right": [
+    "txn:ch_00002",
+    "txn:ch_00003"
+   ],
+   "amount": "140.24",
+   "why": "both charges name the order and make it"
+  },
+  {
+   "id": "w05_blackthorn-0054",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01042"
+   ],
+   "right": [
+    "txn:ch_00049"
+   ],
+   "amount": "128.13",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0055",
+   "leg": "sales",
+   "type": "order_never_charged",
+   "expect": "open",
+   "left": [
+    "order:SO-01041"
+   ],
+   "right": [],
+   "pivot": [
+    "order:SO-01041"
+   ],
+   "amount": "44.10",
+   "why": "paid in the shop, no charge anywhere"
+  },
+  {
+   "id": "w05_blackthorn-0056",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01045"
+   ],
+   "right": [
+    "txn:ch_00055"
+   ],
+   "amount": "18.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0057",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01003"
+   ],
+   "right": [
+    "txn:ch_00001"
+   ],
+   "amount": "93.20",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0058",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01053"
+   ],
+   "right": [
+    "txn:ch_00063"
+   ],
+   "amount": "143.22",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0059",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01023"
+   ],
+   "right": [
+    "txn:ch_00021"
+   ],
+   "amount": "147.51",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0060",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01043"
+   ],
+   "right": [
+    "txn:ch_00050"
+   ],
+   "amount": "117.88",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0061",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00038"
+   ],
+   "amount": "111.73",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w05_blackthorn-0062",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01055"
+   ],
+   "right": [
+    "txn:ch_00065"
+   ],
+   "amount": "74.19",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0063",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00023"
+   ],
+   "amount": "98.96",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w05_blackthorn-0064",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00028"
+   ],
+   "amount": "-163.99",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w05_blackthorn-0065",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01035"
+   ],
+   "right": [
+    "txn:ch_00039"
+   ],
+   "amount": "176.84",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0066",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01032"
+   ],
+   "right": [
+    "txn:ch_00034"
+   ],
+   "amount": "167.96",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0067",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0007"
+   ],
+   "right": [
+    "txn:ch_00046"
+   ],
+   "amount": "-44.81",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w05_blackthorn-0068",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:SO-01013"
+   ],
+   "right": [
+    "invoice:BJ0922"
+   ],
+   "amount": "222.17",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w05_blackthorn-0069",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01038"
+   ],
+   "right": [
+    "txn:ch_00044"
+   ],
+   "amount": "126.96",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0070",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0001"
+   ],
+   "right": [
+    "invoice:BJ0892"
+   ],
+   "amount": "-849.09",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w05_blackthorn-0071",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:SO-01019"
+   ],
+   "right": [
+    "txn:ch_00018"
+   ],
+   "amount": "51.98",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w05_blackthorn-0072",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:SO-01016"
+   ],
+   "right": [
+    "txn:ch_00015"
+   ],
+   "amount": "164.44",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0073",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00018"
+   ],
+   "right": [
+    "payout:PO-0006"
+   ],
+   "amount": "50.74",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0074",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00056"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00056"
+   ],
+   "amount": "153.99",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w05_blackthorn-0075",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00061",
+    "txn:ch_00062",
+    "txn:ch_00063",
+    "txn:ch_00064"
+   ],
+   "right": [
+    "payout:PO-0017"
+   ],
+   "amount": "363.04",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0076",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00017",
+    "txn:ch_00019"
+   ],
+   "right": [
+    "payout:PO-0007"
+   ],
+   "amount": "318.71",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0077",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00020",
+    "txn:ch_00021",
+    "txn:ch_00022",
+    "txn:ch_00023",
+    "txn:ch_00024",
+    "txn:ch_00025"
+   ],
+   "right": [
+    "payout:PO-0008"
+   ],
+   "amount": "580.92",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0078",
+   "leg": "payouts",
+   "type": "negative_payout",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00045",
+    "txn:ch_00046",
+    "txn:ch_00047",
+    "txn:ch_00048"
+   ],
+   "right": [
+    "payout:PO-0014"
+   ],
+   "amount": "-33.56",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0079",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00057",
+    "txn:ch_00058",
+    "txn:ch_00059",
+    "txn:ch_00060"
+   ],
+   "right": [
+    "payout:PO-0016"
+   ],
+   "amount": "386.79",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0080",
+   "leg": "payouts",
+   "type": "negative_payout",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00035"
+   ],
+   "right": [
+    "payout:PO-0011"
+   ],
+   "amount": "-49.43",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0081",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00036",
+    "txn:ch_00037",
+    "txn:ch_00038",
+    "txn:ch_00040",
+    "txn:ch_00041",
+    "txn:ch_00042",
+    "txn:ch_00043"
+   ],
+   "right": [
+    "payout:PO-0012"
+   ],
+   "amount": "531.70",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0082",
+   "leg": "payouts",
+   "type": "payout_short_of_reserve_no_line",
+   "expect": "ask",
+   "left": [
+    "txn:ch_00007",
+    "txn:ch_00008",
+    "txn:ch_00009"
+   ],
+   "right": [
+    "payout:PO-0002"
+   ],
+   "pivot": [
+    "payout:PO-0002"
+   ],
+   "amount": "213.85",
+   "why": "a tenth is missing and no line says so"
+  },
+  {
+   "id": "w05_blackthorn-0083",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00001",
+    "txn:ch_00006"
+   ],
+   "right": [
+    "payout:PO-0003"
+   ],
+   "amount": "206.58",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0084",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00010",
+    "txn:ch_00011",
+    "txn:ch_00012",
+    "txn:ch_00013",
+    "txn:ch_00014"
+   ],
+   "right": [
+    "payout:PO-0004"
+   ],
+   "amount": "250.83",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0085",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00002",
+    "txn:ch_00003",
+    "txn:ch_00004",
+    "txn:ch_00005"
+   ],
+   "right": [
+    "payout:PO-0001"
+   ],
+   "amount": "320.76",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0086",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00015",
+    "txn:ch_00016"
+   ],
+   "right": [
+    "payout:PO-0005"
+   ],
+   "amount": "146.22",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0087",
+   "leg": "payouts",
+   "type": "negative_payout",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00026",
+    "txn:ch_00027",
+    "txn:ch_00028"
+   ],
+   "right": [
+    "payout:PO-0009"
+   ],
+   "amount": "-164.78",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0088",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00039",
+    "txn:ch_00044"
+   ],
+   "right": [
+    "payout:PO-0013"
+   ],
+   "amount": "297.32",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0089",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00029",
+    "txn:ch_00030",
+    "txn:ch_00031",
+    "txn:ch_00032",
+    "txn:ch_00033",
+    "txn:ch_00034"
+   ],
+   "right": [
+    "payout:PO-0010"
+   ],
+   "amount": "820.20",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0090",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00049",
+    "txn:ch_00050",
+    "txn:ch_00051",
+    "txn:ch_00052",
+    "txn:ch_00053",
+    "txn:ch_00054",
+    "txn:ch_00055"
+   ],
+   "right": [
+    "payout:PO-0015"
+   ],
+   "amount": "228.60",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w05_blackthorn-0091",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00065"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00065"
+   ],
+   "amount": "74.19",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w05_blackthorn-0092",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0985"
+   ],
+   "right": [
+    "bank:TX00146"
+   ],
+   "amount": "84.15",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0093",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0950"
+   ],
+   "right": [
+    "bank:TX00091"
+   ],
+   "amount": "790.76",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0094",
+   "leg": "cash",
+   "type": "ads_charge_differs",
+   "expect": "ask",
+   "left": [
+    "ad:localads|2026-05-07|EUR",
+    "ad:localads|2026-05-08|EUR",
+    "ad:localads|2026-05-09|EUR",
+    "ad:localads|2026-05-10|EUR",
+    "ad:localads|2026-05-11|EUR"
+   ],
+   "right": [
+    "bank:TX00002"
+   ],
+   "pivot": [
+    "bank:TX00002"
+   ],
+   "amount": "-299.38",
+   "why": "charged more than the spend of any run of days"
+  },
+  {
+   "id": "w05_blackthorn-0095",
+   "leg": "cash",
+   "type": "timber",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00148"
+   ],
+   "pivot": [
+    "bank:TX00148"
+   ],
+   "amount": "-1865.40",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0096",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0913"
+   ],
+   "right": [
+    "bank:TX00031"
+   ],
+   "amount": "1931.85",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0097",
+   "leg": "cash",
+   "type": "two_equal_invoices_one_payment",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ1003",
+    "invoice:BJ1007"
+   ],
+   "right": [
+    "bank:TX00169"
+   ],
+   "pivot": [
+    "bank:TX00169"
+   ],
+   "amount": "555.88",
+   "why": "two equal open invoices, no number"
+  },
+  {
+   "id": "w05_blackthorn-0098",
+   "leg": "cash",
+   "type": "duplicate_payment_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00075"
+   ],
+   "amount": "-1755.70",
+   "why": "sent back to the same payer, quotes the invoice"
+  },
+  {
+   "id": "w05_blackthorn-0099",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0002"
+   ],
+   "right": [
+    "bank:TX00030"
+   ],
+   "amount": "213.85",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0100",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0918"
+   ],
+   "right": [
+    "bank:TX00045"
+   ],
+   "amount": "2240.25",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w05_blackthorn-0101",
+   "leg": "cash",
+   "type": "cash_deposit_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0967"
+   ],
+   "right": [
+    "bank:TX00102"
+   ],
+   "amount": "467.58",
+   "why": "number and amount on the slip"
+  },
+  {
+   "id": "w05_blackthorn-0102",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0948"
+   ],
+   "right": [
+    "bank:TX00081"
+   ],
+   "amount": "481.53",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0103",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0971"
+   ],
+   "right": [
+    "bank:TX00122"
+   ],
+   "amount": "3636.76",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0104",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:BJ0903"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ0903"
+   ],
+   "amount": "2915.17",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w05_blackthorn-0105",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0923"
+   ],
+   "right": [
+    "bank:TX00049"
+   ],
+   "amount": "2751.67",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0106",
+   "leg": "cash",
+   "type": "retention_not_released",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0994"
+   ],
+   "right": [
+    "bank:TX00151"
+   ],
+   "pivot": [
+    "bank:TX00151"
+   ],
+   "amount": "3320.25",
+   "why": "a deduction of his own; contract retention or a cut?"
+  },
+  {
+   "id": "w05_blackthorn-0107",
+   "leg": "cash",
+   "type": "sister_company_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0983"
+   ],
+   "right": [
+    "bank:TX00127"
+   ],
+   "pivot": [
+    "bank:TX00127"
+   ],
+   "amount": "1462.47",
+   "why": "a company with a similar name and the amount"
+  },
+  {
+   "id": "w05_blackthorn-0108",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0922"
+   ],
+   "right": [
+    "bank:TX00050"
+   ],
+   "amount": "222.17",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0109",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0881"
+   ],
+   "right": [
+    "bank:TX00005"
+   ],
+   "amount": "1551.33",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w05_blackthorn-0110",
+   "leg": "cash",
+   "type": "digits_transposed_in_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0924"
+   ],
+   "right": [
+    "bank:TX00052"
+   ],
+   "pivot": [
+    "bank:TX00052"
+   ],
+   "amount": "1059.66",
+   "why": "two digits of the amount swapped; short, no reason given"
+  },
+  {
+   "id": "w05_blackthorn-0111",
+   "leg": "cash",
+   "type": "credit_note_not_used",
+   "expect": "open",
+   "left": [
+    "invoice:BJ1008"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ1008"
+   ],
+   "amount": "-366.15",
+   "why": "not netted, not paid out"
+  },
+  {
+   "id": "w05_blackthorn-0112",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0910"
+   ],
+   "right": [
+    "bank:TX00039"
+   ],
+   "amount": "552.70",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0113",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0951"
+   ],
+   "right": [
+    "bank:TX00087"
+   ],
+   "amount": "722.29",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0114",
+   "leg": "cash",
+   "type": "retainer_then_balance",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0961"
+   ],
+   "right": [
+    "bank:TX00064",
+    "bank:TX00098"
+   ],
+   "amount": "3508.89",
+   "why": "the balance quotes the invoice, the retainer and its day; together they tie"
+  },
+  {
+   "id": "w05_blackthorn-0115",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00094",
+    "bank:TX00095"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w05_blackthorn-0116",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ1010"
+   ],
+   "right": [
+    "bank:TX00173"
+   ],
+   "amount": "1564.21",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w05_blackthorn-0117",
+   "leg": "cash",
+   "type": "discount_taken_late",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0932"
+   ],
+   "right": [
+    "bank:TX00085"
+   ],
+   "pivot": [
+    "bank:TX00085"
+   ],
+   "amount": "760.50",
+   "why": "the discount days were over"
+  },
+  {
+   "id": "w05_blackthorn-0118",
+   "leg": "cash",
+   "type": "digits_transposed_in_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0982"
+   ],
+   "right": [
+    "bank:TX00128"
+   ],
+   "pivot": [
+    "bank:TX00128"
+   ],
+   "amount": "1570.82",
+   "why": "two digits of the amount swapped; short, no reason given"
+  },
+  {
+   "id": "w05_blackthorn-0119",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0946"
+   ],
+   "right": [
+    "bank:TX00073"
+   ],
+   "amount": "163.08",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w05_blackthorn-0120",
+   "leg": "cash",
+   "type": "discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0937"
+   ],
+   "right": [
+    "bank:TX00062"
+   ],
+   "amount": "1209.00",
+   "why": "agreed percent, in time, says so, number and payer fit"
+  },
+  {
+   "id": "w05_blackthorn-0121",
+   "leg": "cash",
+   "type": "listed_charge_foreign_payer",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0986"
+   ],
+   "right": [
+    "bank:TX00136"
+   ],
+   "pivot": [
+    "bank:TX00136"
+   ],
+   "amount": "1554.68",
+   "why": "short by a listed charge, but not from the customer"
+  },
+  {
+   "id": "w05_blackthorn-0122",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0904"
+   ],
+   "right": [
+    "bank:TX00042"
+   ],
+   "amount": "3018.64",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0123",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0905",
+    "invoice:BJ0914"
+   ],
+   "right": [
+    "bank:TX00040"
+   ],
+   "amount": "1141.58",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w05_blackthorn-0124",
+   "leg": "cash",
+   "type": "insurance_claim",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00178"
+   ],
+   "pivot": [
+    "bank:TX00178"
+   ],
+   "amount": "521.19",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0125",
+   "leg": "cash",
+   "type": "invoice_of_card_order",
+   "expect": "open",
+   "left": [
+    "invoice:BJ0925"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ0925"
+   ],
+   "amount": "74.56",
+   "why": "nobody paid it at the bank"
+  },
+  {
+   "id": "w05_blackthorn-0126",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0944"
+   ],
+   "right": [
+    "bank:TX00070"
+   ],
+   "amount": "1897.32",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0127",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0004"
+   ],
+   "right": [
+    "bank:TX00048"
+   ],
+   "amount": "250.83",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0128",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ1001"
+   ],
+   "right": [
+    "bank:TX00157",
+    "bank:TX00158"
+   ],
+   "pivot": [
+    "bank:TX00157",
+    "bank:TX00158"
+   ],
+   "amount": "357.36",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w05_blackthorn-0129",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0957"
+   ],
+   "right": [
+    "bank:TX00111"
+   ],
+   "amount": "439.74",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0130",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0980"
+   ],
+   "right": [
+    "bank:TX00130"
+   ],
+   "amount": "4536.62",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0131",
+   "leg": "cash",
+   "type": "overpaid",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0936"
+   ],
+   "right": [
+    "bank:TX00059"
+   ],
+   "pivot": [
+    "bank:TX00059"
+   ],
+   "amount": "614.61",
+   "why": "more than the invoice, reason unknown"
+  },
+  {
+   "id": "w05_blackthorn-0132",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0975"
+   ],
+   "right": [
+    "bank:TX00124"
+   ],
+   "amount": "756.61",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0133",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00168"
+   ],
+   "amount": "-9.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w05_blackthorn-0134",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ1009"
+   ],
+   "right": [
+    "bank:TX00174"
+   ],
+   "amount": "2536.37",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0135",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0893"
+   ],
+   "right": [
+    "bank:TX00027"
+   ],
+   "amount": "3876.38",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0136",
+   "leg": "cash",
+   "type": "old_number_quoted_again",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0919"
+   ],
+   "right": [
+    "bank:TX00047"
+   ],
+   "pivot": [
+    "bank:TX00047"
+   ],
+   "amount": "729.23",
+   "why": "amount of the new invoice, number of the paid one"
+  },
+  {
+   "id": "w05_blackthorn-0137",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0898",
+    "invoice:BJ0900",
+    "invoice:BJ0901"
+   ],
+   "right": [
+    "bank:TX00028"
+   ],
+   "amount": "3323.06",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w05_blackthorn-0138",
+   "leg": "cash",
+   "type": "discount_not_said",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0953"
+   ],
+   "right": [
+    "bank:TX00082"
+   ],
+   "pivot": [
+    "bank:TX00082"
+   ],
+   "amount": "2145.00",
+   "why": "the agreed percent, but the payment does not say why it is short"
+  },
+  {
+   "id": "w05_blackthorn-0139",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:BJ0973"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ0973"
+   ],
+   "amount": "1714.95",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w05_blackthorn-0140",
+   "leg": "cash",
+   "type": "one_payment_all_open_no_number",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0921",
+    "invoice:BJ0926",
+    "invoice:BJ0935"
+   ],
+   "right": [
+    "bank:TX00061"
+   ],
+   "amount": "2069.47",
+   "why": "payer, and the sum of everything he owes to the cent"
+  },
+  {
+   "id": "w05_blackthorn-0141",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:localads|2026-05-12|EUR",
+    "ad:localads|2026-05-13|EUR",
+    "ad:localads|2026-05-14|EUR",
+    "ad:localads|2026-05-15|EUR",
+    "ad:localads|2026-05-16|EUR"
+   ],
+   "right": [
+    "bank:TX00004"
+   ],
+   "amount": "-298.77",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w05_blackthorn-0142",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0989"
+   ],
+   "right": [
+    "bank:TX00144"
+   ],
+   "amount": "2015.07",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w05_blackthorn-0143",
+   "leg": "cash",
+   "type": "discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0990"
+   ],
+   "right": [
+    "bank:TX00137"
+   ],
+   "amount": "1989.00",
+   "why": "agreed percent, in time, says so, number and payer fit"
+  },
+  {
+   "id": "w05_blackthorn-0144",
+   "leg": "cash",
+   "type": "credit_note_netted_named",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0886",
+    "invoice:BJ0894"
+   ],
+   "right": [
+    "bank:TX00021"
+   ],
+   "amount": "1520.23",
+   "why": "both numbers, payer, the difference ties"
+  },
+  {
+   "id": "w05_blackthorn-0145",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:BJ1005"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ1005"
+   ],
+   "amount": "1454.67",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w05_blackthorn-0146",
+   "leg": "cash",
+   "type": "family_member_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0992"
+   ],
+   "right": [
+    "bank:TX00140"
+   ],
+   "amount": "420.99",
+   "why": "number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0147",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0896"
+   ],
+   "right": [
+    "bank:TX00019"
+   ],
+   "amount": "4366.64",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0148",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0963"
+   ],
+   "right": [
+    "bank:TX00118"
+   ],
+   "amount": "1858.42",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0149",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:BJ0981"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ0981"
+   ],
+   "amount": "1803.20",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w05_blackthorn-0150",
+   "leg": "cash",
+   "type": "bank_correction_of_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0899"
+   ],
+   "right": [
+    "bank:TX00018",
+    "bank:TX00017"
+   ],
+   "amount": "2359.05",
+   "why": "the bank corrects its own booking, both quote the invoice, together they tie"
+  },
+  {
+   "id": "w05_blackthorn-0151",
+   "leg": "cash",
+   "type": "retention_and_release",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0907"
+   ],
+   "right": [
+    "bank:TX00037",
+    "bank:TX00083"
+   ],
+   "amount": "2960.00",
+   "why": "retention and its release make the invoice, both quote it"
+  },
+  {
+   "id": "w05_blackthorn-0152",
+   "leg": "cash",
+   "type": "booked_again_by_bank",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ1002"
+   ],
+   "right": [
+    "bank:TX00163"
+   ],
+   "amount": "2382.29",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0153",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0920"
+   ],
+   "right": [
+    "bank:TX00041"
+   ],
+   "amount": "559.77",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w05_blackthorn-0154",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0016"
+   ],
+   "right": [
+    "bank:TX00167"
+   ],
+   "amount": "386.79",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0155",
+   "leg": "cash",
+   "type": "number_not_in_the_files",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00056"
+   ],
+   "pivot": [
+    "bank:TX00056"
+   ],
+   "amount": "622.65",
+   "why": "names a document that is not in the data; the payer has none here"
+  },
+  {
+   "id": "w05_blackthorn-0156",
+   "leg": "cash",
+   "type": "discount_too_high",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0891"
+   ],
+   "right": [
+    "bank:TX00011"
+   ],
+   "pivot": [
+    "bank:TX00011"
+   ],
+   "amount": "2605.50",
+   "why": "a higher percent than agreed"
+  },
+  {
+   "id": "w05_blackthorn-0157",
+   "leg": "cash",
+   "type": "cash_deposit_takings",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00026"
+   ],
+   "pivot": [
+    "bank:TX00026"
+   ],
+   "amount": "2150.00",
+   "why": "no document of this amount"
+  },
+  {
+   "id": "w05_blackthorn-0158",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00161",
+    "bank:TX00160"
+   ],
+   "amount": "0.00",
+   "why": "ten times the amount, taken back by the bank"
+  },
+  {
+   "id": "w05_blackthorn-0159",
+   "leg": "cash",
+   "type": "two_payments_do_not_make_it",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0988"
+   ],
+   "right": [
+    "bank:TX00132",
+    "bank:TX00141"
+   ],
+   "pivot": [
+    "bank:TX00132",
+    "bank:TX00141"
+   ],
+   "amount": "1423.91",
+   "why": "two payments that do not make the invoice and do not say why"
+  },
+  {
+   "id": "w05_blackthorn-0160",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0939"
+   ],
+   "right": [
+    "bank:TX00076"
+   ],
+   "amount": "3325.88",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0161",
+   "leg": "cash",
+   "type": "cash_deposit_takings",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00096"
+   ],
+   "pivot": [
+    "bank:TX00096"
+   ],
+   "amount": "1550.00",
+   "why": "no document of this amount"
+  },
+  {
+   "id": "w05_blackthorn-0162",
+   "leg": "cash",
+   "type": "subcontractor_deduction_kept",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0915"
+   ],
+   "right": [
+    "bank:TX00046"
+   ],
+   "pivot": [
+    "bank:TX00046"
+   ],
+   "amount": "1197.00",
+   "why": "withheld on his own account; the certificate is not in the data"
+  },
+  {
+   "id": "w05_blackthorn-0163",
+   "leg": "cash",
+   "type": "sister_company_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0996"
+   ],
+   "right": [
+    "bank:TX00153"
+   ],
+   "amount": "571.13",
+   "why": "number and amount"
+  },
+  {
+   "id": "w05_blackthorn-0164",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0999"
+   ],
+   "right": [
+    "bank:TX00150"
+   ],
+   "amount": "3499.89",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0165",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0997"
+   ],
+   "right": [
+    "bank:TX00162"
+   ],
+   "amount": "2864.20",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0166",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00164"
+   ],
+   "amount": "-2.50",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w05_blackthorn-0167",
+   "leg": "cash",
+   "type": "one_of_two_equal_credit_notes",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0940",
+    "invoice:BJ0942",
+    "invoice:BJ0943"
+   ],
+   "right": [
+    "bank:TX00074"
+   ],
+   "pivot": [
+    "bank:TX00074"
+   ],
+   "amount": "1653.69",
+   "why": "two equal credit notes, which one did he take?"
+  },
+  {
+   "id": "w05_blackthorn-0168",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0909",
+    "invoice:BJ0912"
+   ],
+   "right": [
+    "bank:TX00032"
+   ],
+   "pivot": [
+    "bank:TX00032"
+   ],
+   "amount": "490.75",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w05_blackthorn-0169",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0005"
+   ],
+   "right": [
+    "bank:TX00065"
+   ],
+   "amount": "146.22",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0170",
+   "leg": "cash",
+   "type": "unknown_payer_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0952"
+   ],
+   "right": [
+    "bank:TX00086"
+   ],
+   "pivot": [
+    "bank:TX00086"
+   ],
+   "amount": "652.33",
+   "why": "a stranger and an amount"
+  },
+  {
+   "id": "w05_blackthorn-0171",
+   "leg": "cash",
+   "type": "same_amount_again_no_number",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "bank:TX00089"
+   ],
+   "pivot": [
+    "bank:TX00089"
+   ],
+   "amount": "1897.32",
+   "why": "double payment or prepayment of the next order?"
+  },
+  {
+   "id": "w05_blackthorn-0172",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0979"
+   ],
+   "right": [
+    "bank:TX00135"
+   ],
+   "amount": "1400.26",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0173",
+   "leg": "cash",
+   "type": "listed_charge_too_large_a_share",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0955"
+   ],
+   "right": [
+    "bank:TX00110"
+   ],
+   "pivot": [
+    "bank:TX00110"
+   ],
+   "amount": "195.40",
+   "why": "a listed charge, but more than a twentieth of the invoice"
+  },
+  {
+   "id": "w05_blackthorn-0174",
+   "leg": "cash",
+   "type": "invoice_of_recalled_payment",
+   "expect": "open",
+   "left": [
+    "invoice:BJ0958"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ0958"
+   ],
+   "amount": "927.13",
+   "why": "the money went back"
+  },
+  {
+   "id": "w05_blackthorn-0175",
+   "leg": "cash",
+   "type": "payout_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00103",
+    "bank:TX00104"
+   ],
+   "amount": "0.00",
+   "why": "went back, both name the payout"
+  },
+  {
+   "id": "w05_blackthorn-0176",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0012"
+   ],
+   "right": [
+    "bank:TX00134"
+   ],
+   "amount": "531.70",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0177",
+   "leg": "cash",
+   "type": "payout_sent_again",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0009"
+   ],
+   "right": [
+    "bank:TX00109"
+   ],
+   "amount": "-164.78",
+   "why": "names the payout, amount ties"
+  },
+  {
+   "id": "w05_blackthorn-0178",
+   "leg": "cash",
+   "type": "van",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00023"
+   ],
+   "pivot": [
+    "bank:TX00023"
+   ],
+   "amount": "-317.93",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0179",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0929",
+    "invoice:BJ0934"
+   ],
+   "right": [
+    "bank:TX00055"
+   ],
+   "pivot": [
+    "bank:TX00055"
+   ],
+   "amount": "747.38",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w05_blackthorn-0180",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0003"
+   ],
+   "right": [
+    "bank:TX00033"
+   ],
+   "amount": "206.58",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0181",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00066"
+   ],
+   "amount": "1755.70",
+   "why": "the same number, payer and amount a second time"
+  },
+  {
+   "id": "w05_blackthorn-0182",
+   "leg": "cash",
+   "type": "van",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00092"
+   ],
+   "pivot": [
+    "bank:TX00092"
+   ],
+   "amount": "-352.35",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0183",
+   "leg": "cash",
+   "type": "insurance_claim",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00121"
+   ],
+   "pivot": [
+    "bank:TX00121"
+   ],
+   "amount": "715.79",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0184",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:BJ0931"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ0931"
+   ],
+   "amount": "855.38",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w05_blackthorn-0185",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0917"
+   ],
+   "right": [
+    "bank:TX00044"
+   ],
+   "amount": "1931.94",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w05_blackthorn-0186",
+   "leg": "cash",
+   "type": "unlisted_charge_deducted",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0889"
+   ],
+   "right": [
+    "bank:TX00025"
+   ],
+   "pivot": [
+    "bank:TX00025"
+   ],
+   "amount": "2985.57",
+   "why": "short by something nobody agreed"
+  },
+  {
+   "id": "w05_blackthorn-0187",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00171",
+    "bank:TX00172"
+   ],
+   "amount": "0.00",
+   "why": "same name and amount, the bank says that it corrects the day"
+  },
+  {
+   "id": "w05_blackthorn-0188",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0965"
+   ],
+   "right": [
+    "bank:TX00117"
+   ],
+   "amount": "3373.59",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0189",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0897"
+   ],
+   "right": [
+    "bank:TX00022"
+   ],
+   "amount": "3223.57",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0190",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0995"
+   ],
+   "right": [
+    "bank:TX00155"
+   ],
+   "amount": "547.87",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0191",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0906"
+   ],
+   "right": [
+    "bank:TX00029"
+   ],
+   "amount": "1499.54",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0192",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00143",
+    "bank:TX00149"
+   ],
+   "amount": "0.00",
+   "why": "same name and amount, the bank says that it corrects the day"
+  },
+  {
+   "id": "w05_blackthorn-0193",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0991"
+   ],
+   "right": [
+    "bank:TX00147"
+   ],
+   "amount": "1182.81",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w05_blackthorn-0194",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:localads|2026-05-17|EUR",
+    "ad:localads|2026-05-18|EUR",
+    "ad:localads|2026-05-19|EUR",
+    "ad:localads|2026-05-20|EUR",
+    "ad:localads|2026-05-21|EUR"
+   ],
+   "right": [
+    "bank:TX00008"
+   ],
+   "amount": "-362.92",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w05_blackthorn-0195",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0976"
+   ],
+   "right": [
+    "bank:TX00125"
+   ],
+   "amount": "694.95",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w05_blackthorn-0196",
+   "leg": "cash",
+   "type": "retainer_then_balance",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0945"
+   ],
+   "right": [
+    "bank:TX00034",
+    "bank:TX00078"
+   ],
+   "amount": "2260.02",
+   "why": "the balance quotes the invoice, the retainer and its day; together they tie"
+  },
+  {
+   "id": "w05_blackthorn-0197",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0895"
+   ],
+   "right": [
+    "bank:TX00024"
+   ],
+   "amount": "2202.58",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0198",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00133"
+   ],
+   "amount": "-9.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w05_blackthorn-0199",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0887"
+   ],
+   "right": [
+    "bank:TX00020"
+   ],
+   "amount": "692.16",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0200",
+   "leg": "cash",
+   "type": "van",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00175"
+   ],
+   "pivot": [
+    "bank:TX00175"
+   ],
+   "amount": "-355.51",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0201",
+   "leg": "cash",
+   "type": "discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0993"
+   ],
+   "right": [
+    "bank:TX00142"
+   ],
+   "amount": "2106.00",
+   "why": "agreed percent, in time, says so, number and payer fit"
+  },
+  {
+   "id": "w05_blackthorn-0202",
+   "leg": "cash",
+   "type": "paid_in_two_parts",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0947"
+   ],
+   "right": [
+    "bank:TX00072",
+    "bank:TX00088"
+   ],
+   "amount": "1578.46",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w05_blackthorn-0203",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ1006"
+   ],
+   "right": [
+    "bank:TX00170"
+   ],
+   "amount": "1901.37",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0204",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0883"
+   ],
+   "right": [
+    "bank:TX00006"
+   ],
+   "amount": "724.98",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0205",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0959"
+   ],
+   "right": [
+    "bank:TX00100"
+   ],
+   "amount": "529.90",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w05_blackthorn-0206",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0977"
+   ],
+   "right": [
+    "bank:TX00120"
+   ],
+   "amount": "1874.68",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0207",
+   "leg": "cash",
+   "type": "stage_payments_complete",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0916"
+   ],
+   "right": [
+    "bank:TX00035",
+    "bank:TX00069",
+    "bank:TX00106"
+   ],
+   "amount": "5509.89",
+   "why": "three stages, all quote the invoice and make it"
+  },
+  {
+   "id": "w05_blackthorn-0208",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:localads|2026-05-22|EUR",
+    "ad:localads|2026-05-23|EUR",
+    "ad:localads|2026-05-24|EUR",
+    "ad:localads|2026-05-25|EUR",
+    "ad:localads|2026-05-26|EUR"
+   ],
+   "right": [
+    "bank:TX00014"
+   ],
+   "amount": "-311.15",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w05_blackthorn-0209",
+   "leg": "cash",
+   "type": "insurance_claim",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00177"
+   ],
+   "pivot": [
+    "bank:TX00177"
+   ],
+   "amount": "308.36",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0210",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0964"
+   ],
+   "right": [
+    "bank:TX00112"
+   ],
+   "pivot": [
+    "bank:TX00112"
+   ],
+   "amount": "1557.47",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w05_blackthorn-0211",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0015"
+   ],
+   "right": [
+    "bank:TX00156"
+   ],
+   "amount": "228.60",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0212",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0962"
+   ],
+   "right": [
+    "bank:TX00108"
+   ],
+   "amount": "2377.30",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w05_blackthorn-0213",
+   "leg": "cash",
+   "type": "family_member_names_customer",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0987"
+   ],
+   "right": [
+    "bank:TX00131"
+   ],
+   "amount": "330.27",
+   "why": "names the customer in full, amount to the cent, his only invoice"
+  },
+  {
+   "id": "w05_blackthorn-0214",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0978"
+   ],
+   "right": [
+    "bank:TX00126"
+   ],
+   "amount": "695.96",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w05_blackthorn-0215",
+   "leg": "cash",
+   "type": "negative_payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0011"
+   ],
+   "right": [
+    "bank:TX00123"
+   ],
+   "amount": "-49.43",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0216",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0010"
+   ],
+   "right": [
+    "bank:TX00116"
+   ],
+   "amount": "820.20",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0217",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0902"
+   ],
+   "right": [
+    "bank:TX00036"
+   ],
+   "amount": "4756.63",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0218",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0968"
+   ],
+   "right": [
+    "bank:TX00107"
+   ],
+   "amount": "507.32",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w05_blackthorn-0219",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0014"
+   ],
+   "right": [
+    "bank:TX00145"
+   ],
+   "amount": "-33.56",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0220",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0911"
+   ],
+   "right": [
+    "bank:TX00043"
+   ],
+   "amount": "4310.24",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w05_blackthorn-0221",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0890"
+   ],
+   "right": [
+    "bank:TX00015"
+   ],
+   "amount": "514.24",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0222",
+   "leg": "cash",
+   "type": "retention_and_release",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0966"
+   ],
+   "right": [
+    "bank:TX00113",
+    "bank:TX00138"
+   ],
+   "amount": "4998.00",
+   "why": "retention and its release make the invoice, both quote it"
+  },
+  {
+   "id": "w05_blackthorn-0223",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00165"
+   ],
+   "amount": "-2.50",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w05_blackthorn-0224",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0970"
+   ],
+   "right": [
+    "bank:TX00119"
+   ],
+   "amount": "3365.96",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0225",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00013"
+   ],
+   "amount": "-9.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w05_blackthorn-0226",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00063"
+   ],
+   "amount": "-9.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w05_blackthorn-0227",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0001"
+   ],
+   "right": [
+    "bank:TX00016"
+   ],
+   "amount": "320.76",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0228",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:BJ0969"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ0969"
+   ],
+   "amount": "292.31",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w05_blackthorn-0229",
+   "leg": "cash",
+   "type": "retention_not_released",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ1004"
+   ],
+   "right": [
+    "bank:TX00166"
+   ],
+   "pivot": [
+    "bank:TX00166"
+   ],
+   "amount": "4889.65",
+   "why": "a deduction of his own; contract retention or a cut?"
+  },
+  {
+   "id": "w05_blackthorn-0230",
+   "leg": "cash",
+   "type": "retainer_then_balance",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0984"
+   ],
+   "right": [
+    "bank:TX00101",
+    "bank:TX00129"
+   ],
+   "amount": "2160.25",
+   "why": "the balance quotes the invoice, the retainer and its day; together they tie"
+  },
+  {
+   "id": "w05_blackthorn-0231",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0007"
+   ],
+   "right": [
+    "bank:TX00079"
+   ],
+   "amount": "318.71",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0232",
+   "leg": "cash",
+   "type": "subcontractor_deduction_kept",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0956"
+   ],
+   "right": [
+    "bank:TX00097"
+   ],
+   "pivot": [
+    "bank:TX00097"
+   ],
+   "amount": "1924.00",
+   "why": "withheld on his own account; the certificate is not in the data"
+  },
+  {
+   "id": "w05_blackthorn-0233",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0938"
+   ],
+   "right": [
+    "bank:TX00068"
+   ],
+   "amount": "2689.77",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w05_blackthorn-0234",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0885"
+   ],
+   "right": [
+    "bank:TX00003"
+   ],
+   "amount": "4267.46",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0235",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0884"
+   ],
+   "right": [
+    "bank:TX00010"
+   ],
+   "amount": "2523.84",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0236",
+   "leg": "cash",
+   "type": "cash_deposit_amount_only",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0888"
+   ],
+   "right": [
+    "bank:TX00009"
+   ],
+   "pivot": [
+    "bank:TX00009"
+   ],
+   "amount": "106.24",
+   "why": "an amount alone is never enough"
+  },
+  {
+   "id": "w05_blackthorn-0237",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0017"
+   ],
+   "right": [
+    "bank:TX00176"
+   ],
+   "amount": "363.04",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0238",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0013"
+   ],
+   "right": [
+    "bank:TX00139"
+   ],
+   "amount": "297.32",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0239",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0949"
+   ],
+   "right": [
+    "bank:TX00080"
+   ],
+   "amount": "1262.33",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0240",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0006"
+   ],
+   "right": [
+    "bank:TX00077"
+   ],
+   "amount": "50.74",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0241",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:BJ0972"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:BJ0972"
+   ],
+   "amount": "1007.70",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w05_blackthorn-0242",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0933"
+   ],
+   "right": [
+    "bank:TX00058"
+   ],
+   "amount": "337.01",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0243",
+   "leg": "cash",
+   "type": "wages",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00057"
+   ],
+   "pivot": [
+    "bank:TX00057"
+   ],
+   "amount": "-1202.80",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0244",
+   "leg": "cash",
+   "type": "retention_and_release",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0908"
+   ],
+   "right": [
+    "bank:TX00038",
+    "bank:TX00084"
+   ],
+   "amount": "3807.00",
+   "why": "retention and its release make the invoice, both quote it"
+  },
+  {
+   "id": "w05_blackthorn-0245",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:TX00099"
+   ],
+   "amount": "-9.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w05_blackthorn-0246",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0928"
+   ],
+   "right": [
+    "bank:TX00051"
+   ],
+   "amount": "1755.70",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w05_blackthorn-0247",
+   "leg": "cash",
+   "type": "wages",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00012"
+   ],
+   "pivot": [
+    "bank:TX00012"
+   ],
+   "amount": "-1548.12",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0248",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0941"
+   ],
+   "right": [
+    "bank:TX00067"
+   ],
+   "amount": "-44.43",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w05_blackthorn-0249",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0998"
+   ],
+   "right": [
+    "bank:TX00159"
+   ],
+   "amount": "995.46",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w05_blackthorn-0250",
+   "leg": "cash",
+   "type": "number_of_another_customer",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0930"
+   ],
+   "right": [
+    "bank:TX00060"
+   ],
+   "pivot": [
+    "bank:TX00060"
+   ],
+   "amount": "217.49",
+   "why": "quotes another customer's invoice, amount of his own"
+  },
+  {
+   "id": "w05_blackthorn-0251",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ1000"
+   ],
+   "right": [
+    "bank:TX00154"
+   ],
+   "amount": "-282.32",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w05_blackthorn-0252",
+   "leg": "cash",
+   "type": "invoice_cancelled_by_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0880",
+    "invoice:BJ0892"
+   ],
+   "right": [],
+   "amount": "0.00",
+   "why": "same customer, order and amount"
+  },
+  {
+   "id": "w05_blackthorn-0253",
+   "leg": "cash",
+   "type": "family_member_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0954"
+   ],
+   "right": [
+    "bank:TX00090"
+   ],
+   "pivot": [
+    "bank:TX00090"
+   ],
+   "amount": "211.40",
+   "why": "only a surname and an amount"
+  },
+  {
+   "id": "w05_blackthorn-0254",
+   "leg": "cash",
+   "type": "timber",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00001"
+   ],
+   "pivot": [
+    "bank:TX00001"
+   ],
+   "amount": "-1368.85",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0255",
+   "leg": "cash",
+   "type": "cash_deposit_amount_only",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0974"
+   ],
+   "right": [
+    "bank:TX00115"
+   ],
+   "pivot": [
+    "bank:TX00115"
+   ],
+   "amount": "634.80",
+   "why": "an amount alone is never enough"
+  },
+  {
+   "id": "w05_blackthorn-0256",
+   "leg": "cash",
+   "type": "timber",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00071"
+   ],
+   "pivot": [
+    "bank:TX00071"
+   ],
+   "amount": "-2123.93",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0257",
+   "leg": "cash",
+   "type": "retainer_before_any_invoice",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00105"
+   ],
+   "pivot": [
+    "bank:TX00105"
+   ],
+   "amount": "690.00",
+   "why": "no document of this customer yet"
+  },
+  {
+   "id": "w05_blackthorn-0258",
+   "leg": "cash",
+   "type": "listed_charge_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:BJ0960"
+   ],
+   "right": [
+    "bank:TX00114"
+   ],
+   "pivot": [
+    "bank:TX00114"
+   ],
+   "amount": "2073.57",
+   "why": "short by a listed charge, but names no invoice"
+  },
+  {
+   "id": "w05_blackthorn-0259",
+   "leg": "cash",
+   "type": "bank_correction_of_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0927"
+   ],
+   "right": [
+    "bank:TX00054",
+    "bank:TX00053"
+   ],
+   "amount": "2256.97",
+   "why": "the bank corrects its own booking, both quote the invoice, together they tie"
+  },
+  {
+   "id": "w05_blackthorn-0260",
+   "leg": "cash",
+   "type": "wages",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:TX00152"
+   ],
+   "pivot": [
+    "bank:TX00152"
+   ],
+   "amount": "-2175.00",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w05_blackthorn-0261",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0008"
+   ],
+   "right": [
+    "bank:TX00093"
+   ],
+   "amount": "580.92",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w05_blackthorn-0262",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:BJ0882"
+   ],
+   "right": [
+    "bank:TX00007"
+   ],
+   "amount": "266.97",
+   "why": "number, payer and amount"
+  }
+ ]
+}

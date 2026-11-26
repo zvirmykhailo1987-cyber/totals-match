@@ -1,0 +1,46 @@
+{
+ "name": "Bottega Lanza",
+ "processors": {
+  "kartago": [
+   "KARTAGO"
+  ],
+  "linkpago": [
+   "LINKPAGO"
+  ]
+ },
+ "methods": {
+  "card": "kartago",
+  "paylink": "linkpago"
+ },
+ "platforms": {
+  "vetrina": [
+   "VETRINA ADS"
+  ]
+ },
+ "bank_fee_words": [
+  "SPESE TENUTA CONTO"
+ ],
+ "incoming_charges": [
+  "12.00",
+  "15.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "kartago/eu": {
+   "percent": "0.014",
+   "fixed": "0.25"
+  },
+  "kartago/non_eu": {
+   "percent": "0.029",
+   "fixed": "0.25"
+  },
+  "linkpago/eu": {
+   "percent": "0.019",
+   "fixed": "0.35"
+  }
+ },
+ "chargeback_fee": {
+  "kartago": "15.00"
+ },
+ "payout_days": 5
+}

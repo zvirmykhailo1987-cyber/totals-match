@@ -1,0 +1,4791 @@
+{
+ "cases": [
+  {
+   "id": "w08_respire-0001",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00015"
+   ],
+   "amount": "-51.60",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w08_respire-0002",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:CMD1082"
+   ],
+   "right": [
+    "txn:ch_00091"
+   ],
+   "amount": "96.63",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w08_respire-0003",
+   "leg": "sales",
+   "type": "charge_differs_from_order",
+   "expect": "ask",
+   "left": [
+    "order:CMD1045"
+   ],
+   "right": [
+    "txn:ch_00050"
+   ],
+   "pivot": [
+    "txn:ch_00050"
+   ],
+   "amount": "42.90",
+   "why": "charged more than ordered"
+  },
+  {
+   "id": "w08_respire-0004",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1057"
+   ],
+   "right": [
+    "txn:ch_00065"
+   ],
+   "amount": "62.98",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0005",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1059"
+   ],
+   "right": [
+    "txn:ch_00067"
+   ],
+   "amount": "66.19",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0006",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1058"
+   ],
+   "right": [
+    "txn:ch_00066"
+   ],
+   "amount": "115.50",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0007",
+   "leg": "sales",
+   "type": "order_on_two_invoices",
+   "expect": "auto",
+   "left": [
+    "order:CMD1042"
+   ],
+   "right": [
+    "invoice:20483",
+    "invoice:20486"
+   ],
+   "amount": "720.40",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w08_respire-0008",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1076"
+   ],
+   "right": [
+    "txn:ch_00084"
+   ],
+   "amount": "24.72",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0009",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:CMD1089"
+   ],
+   "right": [
+    "txn:ch_00098",
+    "txn:ch_00099"
+   ],
+   "amount": "101.00",
+   "why": "both charges name the order and make it"
+  },
+  {
+   "id": "w08_respire-0010",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1056"
+   ],
+   "right": [
+    "txn:ch_00063"
+   ],
+   "amount": "13.42",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0011",
+   "leg": "sales",
+   "type": "duplicate_charge_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00032"
+   ],
+   "amount": "-14.17",
+   "why": "refund of the second charge, no shop refund"
+  },
+  {
+   "id": "w08_respire-0012",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1070"
+   ],
+   "right": [
+    "txn:ch_00079"
+   ],
+   "amount": "53.81",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0013",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:CMD1072"
+   ],
+   "right": [
+    "invoice:20523"
+   ],
+   "amount": "672.42",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w08_respire-0014",
+   "leg": "sales",
+   "type": "refund_partial",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0005"
+   ],
+   "right": [
+    "txn:ch_00054"
+   ],
+   "amount": "-11.68",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w08_respire-0015",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1017"
+   ],
+   "right": [
+    "txn:ch_00017"
+   ],
+   "amount": "69.84",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0016",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1043"
+   ],
+   "right": [
+    "txn:ch_00048"
+   ],
+   "amount": "93.97",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0017",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1080"
+   ],
+   "right": [
+    "txn:ch_00088"
+   ],
+   "amount": "109.12",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0018",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00037"
+   ],
+   "amount": "53.25",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w08_respire-0019",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00021"
+   ],
+   "amount": "51.60",
+   "why": "the dispute was won"
+  },
+  {
+   "id": "w08_respire-0020",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1065"
+   ],
+   "right": [
+    "txn:ch_00073"
+   ],
+   "amount": "78.61",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0021",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1044"
+   ],
+   "right": [
+    "txn:ch_00049"
+   ],
+   "amount": "104.66",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0022",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1035"
+   ],
+   "right": [
+    "txn:ch_00039"
+   ],
+   "amount": "25.74",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0023",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1084"
+   ],
+   "right": [
+    "txn:ch_00093"
+   ],
+   "amount": "80.01",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0024",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1028"
+   ],
+   "right": [
+    "txn:ch_00031"
+   ],
+   "amount": "107.53",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0025",
+   "leg": "sales",
+   "type": "charge_of_unknown_order",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00061"
+   ],
+   "pivot": [
+    "txn:ch_00061"
+   ],
+   "amount": "9.82",
+   "why": "an order that is not in the shop"
+  },
+  {
+   "id": "w08_respire-0026",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:CMD1068"
+   ],
+   "right": [
+    "txn:ch_00077"
+   ],
+   "amount": "9.46",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w08_respire-0027",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1052"
+   ],
+   "right": [
+    "txn:ch_00058"
+   ],
+   "amount": "105.26",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0028",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1012"
+   ],
+   "right": [
+    "txn:ch_00011"
+   ],
+   "amount": "118.29",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0029",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1092"
+   ],
+   "right": [
+    "txn:ch_00102"
+   ],
+   "amount": "82.03",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0030",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:CMD1085"
+   ],
+   "right": [
+    "txn:ch_00094"
+   ],
+   "amount": "65.15",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w08_respire-0031",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1015"
+   ],
+   "right": [
+    "txn:ch_00014"
+   ],
+   "amount": "90.54",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0032",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0006"
+   ],
+   "right": [
+    "invoice:20491"
+   ],
+   "amount": "-152.56",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w08_respire-0033",
+   "leg": "sales",
+   "type": "invoice_of_card_order",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "invoice:20488"
+   ],
+   "pivot": [
+    "invoice:20488"
+   ],
+   "amount": "36.25",
+   "why": "the order was paid by card; receipt or second claim?"
+  },
+  {
+   "id": "w08_respire-0034",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1061"
+   ],
+   "right": [
+    "txn:ch_00069"
+   ],
+   "amount": "72.80",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0035",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1054"
+   ],
+   "right": [
+    "txn:ch_00060"
+   ],
+   "amount": "20.38",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0036",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1006"
+   ],
+   "right": [
+    "txn:ch_00005"
+   ],
+   "amount": "106.01",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0037",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1046"
+   ],
+   "right": [
+    "txn:ch_00051"
+   ],
+   "amount": "36.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0038",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0008"
+   ],
+   "right": [
+    "invoice:20527"
+   ],
+   "amount": "-672.42",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w08_respire-0039",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1098"
+   ],
+   "right": [
+    "txn:ch_00108"
+   ],
+   "amount": "53.13",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0040",
+   "leg": "sales",
+   "type": "refund_larger_than_order",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0004"
+   ],
+   "right": [
+    "txn:ch_00047"
+   ],
+   "pivot": [
+    "txn:ch_00047"
+   ],
+   "amount": "-39.74",
+   "why": "the processor returned more than the shop and the order say"
+  },
+  {
+   "id": "w08_respire-0041",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1019"
+   ],
+   "right": [
+    "txn:ch_00019"
+   ],
+   "amount": "80.49",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0042",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:CMD1039"
+   ],
+   "right": [
+    "invoice:20469"
+   ],
+   "amount": "762.81",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w08_respire-0043",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1062"
+   ],
+   "right": [
+    "txn:ch_00070"
+   ],
+   "amount": "48.49",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0044",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1051"
+   ],
+   "right": [
+    "txn:ch_00057"
+   ],
+   "amount": "109.65",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0045",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0007"
+   ],
+   "right": [
+    "txn:ch_00075"
+   ],
+   "amount": "-9.51",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w08_respire-0046",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00029"
+   ],
+   "amount": "14.17",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w08_respire-0047",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1093"
+   ],
+   "right": [
+    "txn:ch_00103"
+   ],
+   "amount": "92.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0048",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1021"
+   ],
+   "right": [
+    "txn:ch_00023"
+   ],
+   "amount": "16.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0049",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1053"
+   ],
+   "right": [
+    "txn:ch_00059"
+   ],
+   "amount": "60.98",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0050",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1003"
+   ],
+   "right": [
+    "txn:ch_00003"
+   ],
+   "amount": "21.01",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0051",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1024"
+   ],
+   "right": [
+    "txn:ch_00026"
+   ],
+   "amount": "70.11",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0052",
+   "leg": "sales",
+   "type": "cancelled_but_charged",
+   "expect": "ask",
+   "left": [
+    "order:CMD1018"
+   ],
+   "right": [
+    "txn:ch_00018"
+   ],
+   "pivot": [
+    "txn:ch_00018"
+   ],
+   "amount": "64.36",
+   "why": "cancelled in the shop, charged by the processor, not refunded"
+  },
+  {
+   "id": "w08_respire-0053",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:CMD1029"
+   ],
+   "right": [
+    "invoice:20456"
+   ],
+   "amount": "709.40",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w08_respire-0054",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1002"
+   ],
+   "right": [
+    "txn:ch_00002"
+   ],
+   "amount": "51.60",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0055",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1079"
+   ],
+   "right": [
+    "txn:ch_00087"
+   ],
+   "amount": "29.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0056",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1037"
+   ],
+   "right": [
+    "txn:ch_00041"
+   ],
+   "amount": "70.75",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0057",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1091"
+   ],
+   "right": [
+    "txn:ch_00101"
+   ],
+   "amount": "85.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0058",
+   "leg": "sales",
+   "type": "cancelled_charged_refunded",
+   "expect": "auto",
+   "left": [
+    "order:CMD1081"
+   ],
+   "right": [
+    "txn:ch_00089"
+   ],
+   "amount": "31.79",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0059",
+   "leg": "sales",
+   "type": "processor_refund_shop_does_not_know",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00072"
+   ],
+   "pivot": [
+    "txn:ch_00072"
+   ],
+   "amount": "-57.75",
+   "why": "no refund in the shop"
+  },
+  {
+   "id": "w08_respire-0060",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1094"
+   ],
+   "right": [
+    "txn:ch_00104"
+   ],
+   "amount": "43.03",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0061",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1049"
+   ],
+   "right": [
+    "txn:ch_00055"
+   ],
+   "amount": "9.55",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0062",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1036"
+   ],
+   "right": [
+    "txn:ch_00040"
+   ],
+   "amount": "118.91",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0063",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1005"
+   ],
+   "right": [
+    "txn:ch_00004"
+   ],
+   "amount": "63.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0064",
+   "leg": "sales",
+   "type": "order_never_charged",
+   "expect": "open",
+   "left": [
+    "order:CMD1064"
+   ],
+   "right": [],
+   "pivot": [
+    "order:CMD1064"
+   ],
+   "amount": "32.49",
+   "why": "paid in the shop, no charge anywhere"
+  },
+  {
+   "id": "w08_respire-0065",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1025"
+   ],
+   "right": [
+    "txn:ch_00027"
+   ],
+   "amount": "116.65",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0066",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1048"
+   ],
+   "right": [
+    "txn:ch_00053"
+   ],
+   "amount": "9.51",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0067",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1009"
+   ],
+   "right": [
+    "txn:ch_00008"
+   ],
+   "amount": "114.72",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0068",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1055"
+   ],
+   "right": [
+    "txn:ch_00062"
+   ],
+   "amount": "9.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0069",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1050"
+   ],
+   "right": [
+    "txn:ch_00056"
+   ],
+   "amount": "57.04",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0070",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1075"
+   ],
+   "right": [
+    "txn:ch_00083"
+   ],
+   "amount": "72.95",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0071",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1040"
+   ],
+   "right": [
+    "txn:ch_00043"
+   ],
+   "amount": "33.24",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0072",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1034"
+   ],
+   "right": [
+    "txn:ch_00038"
+   ],
+   "amount": "18.06",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0073",
+   "leg": "sales",
+   "type": "two_equal_refunds",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0002",
+    "shop_refund:RF-0003"
+   ],
+   "right": [
+    "txn:ch_00045",
+    "txn:ch_00046"
+   ],
+   "pivot": [
+    "txn:ch_00045",
+    "txn:ch_00046"
+   ],
+   "amount": "-80.60",
+   "why": "two equal refunds of one order on one day"
+  },
+  {
+   "id": "w08_respire-0074",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1026"
+   ],
+   "right": [
+    "txn:ch_00028"
+   ],
+   "amount": "14.17",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0075",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1032"
+   ],
+   "right": [
+    "txn:ch_00035"
+   ],
+   "amount": "93.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0076",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1069"
+   ],
+   "right": [
+    "txn:ch_00078"
+   ],
+   "amount": "98.42",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0077",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1027"
+   ],
+   "right": [
+    "txn:ch_00030"
+   ],
+   "amount": "22.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0078",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1067"
+   ],
+   "right": [
+    "txn:ch_00076"
+   ],
+   "amount": "20.54",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0079",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1016"
+   ],
+   "right": [
+    "txn:ch_00016"
+   ],
+   "amount": "47.61",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0080",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1087"
+   ],
+   "right": [
+    "txn:ch_00096"
+   ],
+   "amount": "64.91",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0081",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1066"
+   ],
+   "right": [
+    "txn:ch_00074"
+   ],
+   "amount": "103.91",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0082",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1060"
+   ],
+   "right": [
+    "txn:ch_00068"
+   ],
+   "amount": "68.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0083",
+   "leg": "sales",
+   "type": "shop_refund_not_executed",
+   "expect": "open",
+   "left": [
+    "shop_refund:RF-0009"
+   ],
+   "right": [],
+   "pivot": [
+    "shop_refund:RF-0009"
+   ],
+   "amount": "9.89",
+   "why": "the processor has not refunded"
+  },
+  {
+   "id": "w08_respire-0084",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1041"
+   ],
+   "right": [
+    "txn:ch_00044"
+   ],
+   "amount": "161.20",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0085",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0010"
+   ],
+   "right": [
+    "txn:ch_00090"
+   ],
+   "amount": "-31.79",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w08_respire-0086",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1073"
+   ],
+   "right": [
+    "txn:ch_00081"
+   ],
+   "amount": "116.85",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0087",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1090"
+   ],
+   "right": [
+    "txn:ch_00100"
+   ],
+   "amount": "93.51",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0088",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1077"
+   ],
+   "right": [
+    "txn:ch_00085"
+   ],
+   "amount": "118.77",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0089",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1071"
+   ],
+   "right": [
+    "txn:ch_00080"
+   ],
+   "amount": "102.77",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0090",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1063"
+   ],
+   "right": [
+    "txn:ch_00071"
+   ],
+   "amount": "116.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0091",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1008"
+   ],
+   "right": [
+    "txn:ch_00007"
+   ],
+   "amount": "17.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0092",
+   "leg": "sales",
+   "type": "cancelled_without_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1004"
+   ],
+   "right": [],
+   "amount": "107.90",
+   "why": "cancelled and never charged"
+  },
+  {
+   "id": "w08_respire-0093",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1020"
+   ],
+   "right": [
+    "txn:ch_00022"
+   ],
+   "amount": "73.86",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0094",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1097"
+   ],
+   "right": [
+    "txn:ch_00107"
+   ],
+   "amount": "14.58",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0095",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1088"
+   ],
+   "right": [
+    "txn:ch_00097"
+   ],
+   "amount": "55.19",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0096",
+   "leg": "sales",
+   "type": "two_equal_orders_two_charges",
+   "expect": "ask",
+   "left": [
+    "order:CMD1010",
+    "order:CMD1011"
+   ],
+   "right": [
+    "txn:ch_00009",
+    "txn:ch_00010"
+   ],
+   "pivot": [
+    "txn:ch_00009",
+    "txn:ch_00010"
+   ],
+   "amount": "28.68",
+   "why": "one customer, two equal orders, charges without number"
+  },
+  {
+   "id": "w08_respire-0097",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1083"
+   ],
+   "right": [
+    "txn:ch_00092"
+   ],
+   "amount": "61.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0098",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1031"
+   ],
+   "right": [
+    "txn:ch_00034"
+   ],
+   "amount": "58.18",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0099",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1074"
+   ],
+   "right": [
+    "txn:ch_00082"
+   ],
+   "amount": "44.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0100",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1030"
+   ],
+   "right": [
+    "txn:ch_00033"
+   ],
+   "amount": "69.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0101",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1096"
+   ],
+   "right": [
+    "txn:ch_00106"
+   ],
+   "amount": "23.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0102",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1023"
+   ],
+   "right": [
+    "txn:ch_00025"
+   ],
+   "amount": "72.40",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0103",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1013"
+   ],
+   "right": [
+    "txn:ch_00012"
+   ],
+   "amount": "154.33",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0104",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1022"
+   ],
+   "right": [
+    "txn:ch_00024"
+   ],
+   "amount": "15.06",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0105",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:CMD1001"
+   ],
+   "right": [
+    "txn:ch_00001"
+   ],
+   "amount": "74.68",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w08_respire-0106",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1014"
+   ],
+   "right": [
+    "txn:ch_00013"
+   ],
+   "amount": "154.33",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0107",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1007"
+   ],
+   "right": [
+    "txn:ch_00006"
+   ],
+   "amount": "117.68",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0108",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1038"
+   ],
+   "right": [
+    "txn:ch_00042"
+   ],
+   "amount": "33.37",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0109",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00064"
+   ],
+   "amount": "-93.97",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w08_respire-0110",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:CMD1078"
+   ],
+   "right": [
+    "txn:ch_00086"
+   ],
+   "amount": "54.59",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w08_respire-0111",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1033"
+   ],
+   "right": [
+    "txn:ch_00036"
+   ],
+   "amount": "53.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0112",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1095"
+   ],
+   "right": [
+    "txn:ch_00105"
+   ],
+   "amount": "48.35",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0113",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1047"
+   ],
+   "right": [
+    "txn:ch_00052"
+   ],
+   "amount": "104.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0114",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:CMD1086"
+   ],
+   "right": [
+    "txn:ch_00095"
+   ],
+   "amount": "114.50",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w08_respire-0115",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0001"
+   ],
+   "right": [
+    "txn:ch_00020"
+   ],
+   "amount": "-47.61",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w08_respire-0116",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00101",
+    "txn:ch_00102",
+    "txn:ch_00103",
+    "txn:ch_00104"
+   ],
+   "right": [
+    "payout:PO-0029"
+   ],
+   "amount": "297.79",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0117",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00095",
+    "txn:ch_00096",
+    "txn:ch_00098",
+    "txn:ch_00099",
+    "txn:ch_00100"
+   ],
+   "right": [
+    "payout:PO-0028"
+   ],
+   "amount": "367.18",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0118",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00023",
+    "txn:ch_00024",
+    "txn:ch_00026",
+    "txn:ch_00027"
+   ],
+   "right": [
+    "payout:PO-0009"
+   ],
+   "amount": "213.81",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0119",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00097"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00097"
+   ],
+   "amount": "55.19",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w08_respire-0120",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00085",
+    "txn:ch_00086"
+   ],
+   "right": [
+    "payout:PO-0025"
+   ],
+   "amount": "170.29",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0121",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00108"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00108"
+   ],
+   "amount": "53.13",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w08_respire-0122",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00058",
+    "txn:ch_00059",
+    "txn:ch_00061",
+    "txn:ch_00062"
+   ],
+   "right": [
+    "payout:PO-0017"
+   ],
+   "amount": "182.18",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0123",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00083",
+    "txn:ch_00084"
+   ],
+   "right": [
+    "payout:PO-0024"
+   ],
+   "amount": "95.80",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0124",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00008",
+    "txn:ch_00009",
+    "txn:ch_00010",
+    "txn:ch_00011",
+    "txn:ch_00014",
+    "txn:ch_00015",
+    "txn:ch_00016"
+   ],
+   "right": [
+    "payout:PO-0005"
+   ],
+   "amount": "340.94",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0125",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00076",
+    "txn:ch_00077",
+    "txn:ch_00078",
+    "txn:ch_00079"
+   ],
+   "right": [
+    "payout:PO-0022"
+   ],
+   "amount": "178.72",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0126",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00012"
+   ],
+   "right": [
+    "payout:PO-0003"
+   ],
+   "amount": "151.04",
+   "why": "payout id and the net"
+  },
+  {
+   "id": "w08_respire-0127",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00069",
+    "txn:ch_00070",
+    "txn:ch_00071",
+    "txn:ch_00072"
+   ],
+   "right": [
+    "payout:PO-0019"
+   ],
+   "amount": "175.37",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0128",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00060",
+    "txn:ch_00063",
+    "txn:ch_00068"
+   ],
+   "right": [
+    "payout:PO-0021"
+   ],
+   "amount": "99.46",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0129",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00090",
+    "txn:ch_00091",
+    "txn:ch_00093",
+    "txn:ch_00094"
+   ],
+   "right": [
+    "payout:PO-0027"
+   ],
+   "amount": "205.68",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0130",
+   "leg": "payouts",
+   "type": "one_line_without_payout_id",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00004",
+    "txn:ch_00007"
+   ],
+   "right": [
+    "payout:PO-0002"
+   ],
+   "amount": "79.98",
+   "why": "the only unassigned line makes the payout to the cent"
+  },
+  {
+   "id": "w08_respire-0131",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00002",
+    "txn:ch_00003"
+   ],
+   "right": [
+    "payout:PO-0001"
+   ],
+   "amount": "71.14",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0132",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00021",
+    "txn:ch_00022"
+   ],
+   "right": [
+    "payout:PO-0008"
+   ],
+   "amount": "124.13",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0133",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00106"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00106"
+   ],
+   "amount": "23.27",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w08_respire-0134",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00105"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00105"
+   ],
+   "amount": "48.35",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w08_respire-0135",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00028",
+    "txn:ch_00029",
+    "txn:ch_00030",
+    "txn:ch_00031",
+    "txn:ch_00032",
+    "txn:ch_00033",
+    "txn:ch_00034",
+    "txn:ch_00035",
+    "txn:ch_00036",
+    "txn:ch_00037",
+    "txn:ch_00038"
+   ],
+   "right": [
+    "payout:PO-0012"
+   ],
+   "amount": "480.88",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0136",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00025"
+   ],
+   "right": [
+    "payout:PO-0010"
+   ],
+   "amount": "70.75",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0137",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00001",
+    "txn:ch_00005",
+    "txn:ch_00006"
+   ],
+   "right": [
+    "payout:PO-0006"
+   ],
+   "amount": "291.81",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0138",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00045",
+    "txn:ch_00046",
+    "txn:ch_00047",
+    "txn:ch_00048",
+    "txn:ch_00049",
+    "txn:ch_00050"
+   ],
+   "right": [
+    "payout:PO-0014"
+   ],
+   "amount": "116.96",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0139",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00041",
+    "txn:ch_00056",
+    "txn:ch_00057"
+   ],
+   "right": [
+    "payout:PO-0016"
+   ],
+   "amount": "232.09",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0140",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00073",
+    "txn:ch_00074",
+    "txn:ch_00075"
+   ],
+   "right": [
+    "payout:PO-0020"
+   ],
+   "amount": "169.79",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0141",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00107"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00107"
+   ],
+   "amount": "14.58",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w08_respire-0142",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00039",
+    "txn:ch_00040",
+    "txn:ch_00042"
+   ],
+   "right": [
+    "payout:PO-0011"
+   ],
+   "amount": "174.73",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0143",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00080",
+    "txn:ch_00081",
+    "txn:ch_00082"
+   ],
+   "right": [
+    "payout:PO-0023"
+   ],
+   "amount": "259.83",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0144",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00051",
+    "txn:ch_00052",
+    "txn:ch_00053",
+    "txn:ch_00054",
+    "txn:ch_00055"
+   ],
+   "right": [
+    "payout:PO-0015"
+   ],
+   "amount": "145.16",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0145",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00043",
+    "txn:ch_00044"
+   ],
+   "right": [
+    "payout:PO-0013"
+   ],
+   "amount": "191.03",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0146",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00087",
+    "txn:ch_00088",
+    "txn:ch_00089"
+   ],
+   "right": [
+    "payout:PO-0026"
+   ],
+   "amount": "166.74",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0147",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00013"
+   ],
+   "right": [
+    "payout:PO-0004"
+   ],
+   "amount": "151.04",
+   "why": "payout id and the net"
+  },
+  {
+   "id": "w08_respire-0148",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00064",
+    "txn:ch_00065",
+    "txn:ch_00066",
+    "txn:ch_00067"
+   ],
+   "right": [
+    "payout:PO-0018"
+   ],
+   "amount": "146.33",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0149",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00092"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00092"
+   ],
+   "amount": "61.90",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w08_respire-0150",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00017",
+    "txn:ch_00018",
+    "txn:ch_00019",
+    "txn:ch_00020"
+   ],
+   "right": [
+    "payout:PO-0007"
+   ],
+   "amount": "163.19",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w08_respire-0151",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20517"
+   ],
+   "right": [
+    "bank:OP00138"
+   ],
+   "amount": "3496.59",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0152",
+   "leg": "cash",
+   "type": "family_member_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:20489"
+   ],
+   "right": [
+    "bank:OP00099"
+   ],
+   "pivot": [
+    "bank:OP00099"
+   ],
+   "amount": "402.29",
+   "why": "only a surname and an amount"
+  },
+  {
+   "id": "w08_respire-0153",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20436"
+   ],
+   "right": [
+    "bank:OP00017"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0154",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:20473"
+   ],
+   "right": [
+    "bank:OP00086"
+   ],
+   "amount": "1324.03",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w08_respire-0155",
+   "leg": "cash",
+   "type": "transfer_own_accounts",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00123",
+    "bank:OP00127"
+   ],
+   "amount": "0.00",
+   "why": "own name on both ends, amount and days fit"
+  },
+  {
+   "id": "w08_respire-0156",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:20418"
+   ],
+   "right": [
+    "bank:OP00006"
+   ],
+   "amount": "108.89",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w08_respire-0157",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20498"
+   ],
+   "right": [
+    "bank:OP00111"
+   ],
+   "amount": "1443.15",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0158",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00057"
+   ],
+   "amount": "-7.80",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w08_respire-0159",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:20454"
+   ],
+   "right": [
+    "bank:OP00058"
+   ],
+   "amount": "951.10",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w08_respire-0160",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20466"
+   ],
+   "right": [
+    "bank:OP00073"
+   ],
+   "amount": "3775.90",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0161",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00093"
+   ],
+   "amount": "-7.80",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w08_respire-0162",
+   "leg": "cash",
+   "type": "teacher",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00048"
+   ],
+   "pivot": [
+    "bank:OP00048"
+   ],
+   "amount": "-472.02",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0163",
+   "leg": "cash",
+   "type": "number_not_in_the_files",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00061"
+   ],
+   "pivot": [
+    "bank:OP00061"
+   ],
+   "amount": "149.32",
+   "why": "names a document that is not in the data; the payer has none here"
+  },
+  {
+   "id": "w08_respire-0164",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0014"
+   ],
+   "right": [
+    "bank:OP00079"
+   ],
+   "amount": "116.96",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0165",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00116"
+   ],
+   "amount": "-4.00",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w08_respire-0166",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:20500",
+    "invoice:20501"
+   ],
+   "right": [
+    "bank:OP00109"
+   ],
+   "pivot": [
+    "bank:OP00109"
+   ],
+   "amount": "244.96",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w08_respire-0167",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0009"
+   ],
+   "right": [
+    "bank:OP00052"
+   ],
+   "amount": "213.81",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0168",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20461"
+   ],
+   "right": [
+    "bank:OP00071"
+   ],
+   "amount": "3217.19",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0169",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20536"
+   ],
+   "right": [
+    "bank:OP00163"
+   ],
+   "amount": "255.15",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0170",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20463"
+   ],
+   "right": [
+    "bank:OP00069"
+   ],
+   "amount": "1085.18",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0171",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:20419"
+   ],
+   "right": [
+    "bank:OP00005"
+   ],
+   "amount": "367.32",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w08_respire-0172",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:20524"
+   ],
+   "right": [
+    "bank:OP00142"
+   ],
+   "amount": "1833.09",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w08_respire-0173",
+   "leg": "cash",
+   "type": "credit_note_netted_not_named",
+   "expect": "auto",
+   "left": [
+    "invoice:20442",
+    "invoice:20445"
+   ],
+   "right": [
+    "bank:OP00040"
+   ],
+   "amount": "2094.31",
+   "why": "quotes the invoice, short by exactly his only credit note"
+  },
+  {
+   "id": "w08_respire-0174",
+   "leg": "cash",
+   "type": "two_equal_invoices_two_payments",
+   "expect": "ask",
+   "left": [
+    "invoice:20440",
+    "invoice:20443"
+   ],
+   "right": [
+    "bank:OP00042",
+    "bank:OP00050"
+   ],
+   "pivot": [
+    "bank:OP00042",
+    "bank:OP00050"
+   ],
+   "amount": "571.36",
+   "why": "two equal invoices and two equal payments, none numbered"
+  },
+  {
+   "id": "w08_respire-0175",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20469"
+   ],
+   "right": [
+    "bank:OP00077"
+   ],
+   "amount": "762.81",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0176",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0027"
+   ],
+   "right": [
+    "bank:OP00160"
+   ],
+   "amount": "205.68",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0177",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0026"
+   ],
+   "right": [
+    "bank:OP00157"
+   ],
+   "amount": "166.74",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0178",
+   "leg": "cash",
+   "type": "duplicate_payment_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00107"
+   ],
+   "amount": "-571.89",
+   "why": "sent back to the same payer, quotes the invoice"
+  },
+  {
+   "id": "w08_respire-0179",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:20513"
+   ],
+   "right": [
+    "bank:OP00129"
+   ],
+   "amount": "2249.42",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w08_respire-0180",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20481"
+   ],
+   "right": [
+    "bank:OP00080"
+   ],
+   "amount": "571.89",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0181",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00009"
+   ],
+   "amount": "-7.80",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w08_respire-0182",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20428"
+   ],
+   "right": [
+    "bank:OP00029"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0183",
+   "leg": "cash",
+   "type": "two_members_one_name",
+   "expect": "ask",
+   "left": [
+    "invoice:20432",
+    "invoice:20433"
+   ],
+   "right": [
+    "bank:OP00027",
+    "bank:OP00025"
+   ],
+   "pivot": [
+    "bank:OP00027",
+    "bank:OP00025"
+   ],
+   "amount": "98.00",
+   "why": "two equal invoices and two equal payments of one name on one day"
+  },
+  {
+   "id": "w08_respire-0184",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:20451"
+   ],
+   "right": [
+    "bank:OP00051"
+   ],
+   "amount": "108.89",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w08_respire-0185",
+   "leg": "cash",
+   "type": "two_equal_invoices_one_payment",
+   "expect": "ask",
+   "left": [
+    "invoice:20518",
+    "invoice:20522"
+   ],
+   "right": [
+    "bank:OP00140"
+   ],
+   "pivot": [
+    "bank:OP00140"
+   ],
+   "amount": "581.92",
+   "why": "two equal open invoices, no number"
+  },
+  {
+   "id": "w08_respire-0186",
+   "leg": "cash",
+   "type": "listed_charge_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:20462"
+   ],
+   "right": [
+    "bank:OP00070"
+   ],
+   "pivot": [
+    "bank:OP00070"
+   ],
+   "amount": "1525.03",
+   "why": "short by a listed charge, but names no invoice"
+  },
+  {
+   "id": "w08_respire-0187",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20526"
+   ],
+   "right": [
+    "bank:OP00152"
+   ],
+   "amount": "1907.86",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0188",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20464"
+   ],
+   "right": [
+    "bank:OP00081"
+   ],
+   "amount": "181.38",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0189",
+   "leg": "cash",
+   "type": "invoice_of_recalled_payment",
+   "expect": "open",
+   "left": [
+    "invoice:20507"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20507"
+   ],
+   "amount": "706.80",
+   "why": "the money went back"
+  },
+  {
+   "id": "w08_respire-0190",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20422"
+   ],
+   "right": [
+    "bank:OP00010"
+   ],
+   "amount": "2414.02",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0191",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00030"
+   ],
+   "pivot": [
+    "bank:OP00030"
+   ],
+   "amount": "-1005.91",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0192",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20427"
+   ],
+   "right": [
+    "bank:OP00018"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0193",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:20512"
+   ],
+   "right": [
+    "bank:OP00121"
+   ],
+   "amount": "367.32",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w08_respire-0194",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0018"
+   ],
+   "right": [
+    "bank:OP00110"
+   ],
+   "amount": "146.33",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0195",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:20540"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20540"
+   ],
+   "amount": "728.95",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w08_respire-0196",
+   "leg": "cash",
+   "type": "unlisted_charge_deducted",
+   "expect": "ask",
+   "left": [
+    "invoice:20529"
+   ],
+   "right": [
+    "bank:OP00154"
+   ],
+   "pivot": [
+    "bank:OP00154"
+   ],
+   "amount": "2660.15",
+   "why": "short by something nobody agreed"
+  },
+  {
+   "id": "w08_respire-0197",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0029"
+   ],
+   "right": [
+    "bank:OP00166"
+   ],
+   "amount": "297.79",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0198",
+   "leg": "cash",
+   "type": "invoice_of_card_order",
+   "expect": "open",
+   "left": [
+    "invoice:20488"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20488"
+   ],
+   "amount": "36.25",
+   "why": "nobody paid it at the bank"
+  },
+  {
+   "id": "w08_respire-0199",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:20421",
+    "invoice:20424"
+   ],
+   "right": [
+    "bank:OP00012"
+   ],
+   "pivot": [
+    "bank:OP00012"
+   ],
+   "amount": "658.72",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w08_respire-0200",
+   "leg": "cash",
+   "type": "number_of_another_customer",
+   "expect": "ask",
+   "left": [
+    "invoice:20502"
+   ],
+   "right": [
+    "bank:OP00120"
+   ],
+   "pivot": [
+    "bank:OP00120"
+   ],
+   "amount": "512.70",
+   "why": "quotes another customer's invoice, amount of his own"
+  },
+  {
+   "id": "w08_respire-0201",
+   "leg": "cash",
+   "type": "two_equal_payouts",
+   "expect": "ask",
+   "left": [
+    "payout:PO-0004",
+    "payout:PO-0003"
+   ],
+   "right": [
+    "bank:OP00014",
+    "bank:OP00013"
+   ],
+   "pivot": [
+    "bank:OP00014",
+    "bank:OP00013"
+   ],
+   "amount": "302.08",
+   "why": "two equal payouts of one day, no number at the bank"
+  },
+  {
+   "id": "w08_respire-0202",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0007"
+   ],
+   "right": [
+    "bank:OP00036"
+   ],
+   "amount": "163.19",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0203",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:affichage|2026-02-11|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:affichage|2026-02-11|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w08_respire-0204",
+   "leg": "cash",
+   "type": "direct_debit_lump_some_of_equal",
+   "expect": "ask",
+   "left": [
+    "invoice:20499",
+    "invoice:20495",
+    "invoice:20494",
+    "invoice:20497",
+    "invoice:20496",
+    "invoice:20493"
+   ],
+   "right": [
+    "bank:OP00108"
+   ],
+   "pivot": [
+    "bank:OP00108"
+   ],
+   "amount": "245.28",
+   "why": "four of six equal invoices, nobody says which"
+  },
+  {
+   "id": "w08_respire-0205",
+   "leg": "cash",
+   "type": "sister_company_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:20511"
+   ],
+   "right": [
+    "bank:OP00128"
+   ],
+   "pivot": [
+    "bank:OP00128"
+   ],
+   "amount": "445.46",
+   "why": "a company with a similar name and the amount"
+  },
+  {
+   "id": "w08_respire-0206",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:20515"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20515"
+   ],
+   "amount": "744.20",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w08_respire-0207",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20483"
+   ],
+   "right": [
+    "bank:OP00092"
+   ],
+   "amount": "288.16",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0208",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20468"
+   ],
+   "right": [
+    "bank:OP00076"
+   ],
+   "amount": "410.23",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0209",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20490"
+   ],
+   "right": [
+    "bank:OP00112"
+   ],
+   "amount": "950.53",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0210",
+   "leg": "cash",
+   "type": "ads_charge_differs",
+   "expect": "ask",
+   "left": [
+    "ad:affichage|2026-01-22|EUR",
+    "ad:affichage|2026-01-23|EUR",
+    "ad:affichage|2026-01-24|EUR",
+    "ad:affichage|2026-01-25|EUR",
+    "ad:affichage|2026-01-26|EUR",
+    "ad:affichage|2026-01-27|EUR",
+    "ad:affichage|2026-01-28|EUR"
+   ],
+   "right": [
+    "bank:OP00022"
+   ],
+   "pivot": [
+    "bank:OP00022"
+   ],
+   "amount": "-220.00",
+   "why": "charged more than the spend of any run of days"
+  },
+  {
+   "id": "w08_respire-0211",
+   "leg": "cash",
+   "type": "retainer_before_any_invoice",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00011"
+   ],
+   "pivot": [
+    "bank:OP00011"
+   ],
+   "amount": "330.00",
+   "why": "no document of this customer yet"
+  },
+  {
+   "id": "w08_respire-0212",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20533"
+   ],
+   "right": [
+    "bank:OP00164"
+   ],
+   "amount": "380.52",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0213",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20514"
+   ],
+   "right": [
+    "bank:OP00137"
+   ],
+   "amount": "2287.93",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0214",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20430"
+   ],
+   "right": [
+    "bank:OP00021"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0215",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20441"
+   ],
+   "right": [
+    "bank:OP00043"
+   ],
+   "amount": "2592.37",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0216",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0022"
+   ],
+   "right": [
+    "bank:OP00134"
+   ],
+   "amount": "178.72",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0217",
+   "leg": "cash",
+   "type": "listed_charge_foreign_payer",
+   "expect": "ask",
+   "left": [
+    "invoice:20516"
+   ],
+   "right": [
+    "bank:OP00136"
+   ],
+   "pivot": [
+    "bank:OP00136"
+   ],
+   "amount": "1730.06",
+   "why": "short by a listed charge, but not from the customer"
+  },
+  {
+   "id": "w08_respire-0218",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0001"
+   ],
+   "right": [
+    "bank:OP00003"
+   ],
+   "amount": "71.14",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0219",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0025"
+   ],
+   "right": [
+    "bank:OP00148"
+   ],
+   "amount": "170.29",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0220",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0023"
+   ],
+   "right": [
+    "bank:OP00139"
+   ],
+   "amount": "259.83",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0221",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:20472",
+    "invoice:20474",
+    "invoice:20482"
+   ],
+   "right": [
+    "bank:OP00094"
+   ],
+   "amount": "2409.21",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w08_respire-0222",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:20479"
+   ],
+   "right": [
+    "bank:OP00078"
+   ],
+   "amount": "367.32",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w08_respire-0223",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20437"
+   ],
+   "right": [
+    "bank:OP00020"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0224",
+   "leg": "cash",
+   "type": "family_member_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:20417"
+   ],
+   "right": [
+    "bank:OP00004"
+   ],
+   "amount": "409.40",
+   "why": "number and amount"
+  },
+  {
+   "id": "w08_respire-0225",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00117"
+   ],
+   "amount": "-4.00",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w08_respire-0226",
+   "leg": "cash",
+   "type": "invoice_of_recalled_payment",
+   "expect": "open",
+   "left": [
+    "invoice:20487"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20487"
+   ],
+   "amount": "565.68",
+   "why": "the money went back"
+  },
+  {
+   "id": "w08_respire-0227",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:20484"
+   ],
+   "right": [
+    "bank:OP00105"
+   ],
+   "amount": "1366.68",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w08_respire-0228",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0019"
+   ],
+   "right": [
+    "bank:OP00118"
+   ],
+   "amount": "175.37",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0229",
+   "leg": "cash",
+   "type": "family_member_names_customer",
+   "expect": "auto",
+   "left": [
+    "invoice:20447"
+   ],
+   "right": [
+    "bank:OP00046"
+   ],
+   "amount": "550.33",
+   "why": "names the customer in full, amount to the cent, his only invoice"
+  },
+  {
+   "id": "w08_respire-0230",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:20534"
+   ],
+   "right": [
+    "bank:OP00162"
+   ],
+   "amount": "938.97",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w08_respire-0231",
+   "leg": "cash",
+   "type": "transfer_own_accounts",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00155",
+    "bank:OP00158"
+   ],
+   "amount": "0.00",
+   "why": "own name on both ends, amount and days fit"
+  },
+  {
+   "id": "w08_respire-0232",
+   "leg": "cash",
+   "type": "invoice_cancelled_by_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:20523",
+    "invoice:20527"
+   ],
+   "right": [],
+   "amount": "0.00",
+   "why": "same customer, order and amount"
+  },
+  {
+   "id": "w08_respire-0233",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:affichage|2026-01-08|EUR",
+    "ad:affichage|2026-01-09|EUR",
+    "ad:affichage|2026-01-10|EUR",
+    "ad:affichage|2026-01-11|EUR",
+    "ad:affichage|2026-01-12|EUR",
+    "ad:affichage|2026-01-13|EUR",
+    "ad:affichage|2026-01-14|EUR"
+   ],
+   "right": [
+    "bank:OP00002"
+   ],
+   "amount": "-197.96",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w08_respire-0234",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:affichage|2026-01-29|EUR",
+    "ad:affichage|2026-01-30|EUR",
+    "ad:affichage|2026-01-31|EUR",
+    "ad:affichage|2026-02-01|EUR",
+    "ad:affichage|2026-02-02|EUR",
+    "ad:affichage|2026-02-03|EUR",
+    "ad:affichage|2026-02-04|EUR"
+   ],
+   "right": [
+    "bank:OP00035"
+   ],
+   "amount": "-148.80",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w08_respire-0235",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00100"
+   ],
+   "amount": "571.89",
+   "why": "the same number, payer and amount a second time"
+  },
+  {
+   "id": "w08_respire-0236",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0013"
+   ],
+   "right": [
+    "bank:OP00075"
+   ],
+   "amount": "191.03",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0237",
+   "leg": "cash",
+   "type": "two_equal_invoices_number_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20423"
+   ],
+   "right": [
+    "bank:OP00019"
+   ],
+   "amount": "255.92",
+   "why": "the number decides between two equal invoices"
+  },
+  {
+   "id": "w08_respire-0238",
+   "leg": "cash",
+   "type": "water",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00168"
+   ],
+   "pivot": [
+    "bank:OP00168"
+   ],
+   "amount": "-64.84",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0239",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20504"
+   ],
+   "right": [
+    "bank:OP00113"
+   ],
+   "amount": "552.59",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0240",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20459"
+   ],
+   "right": [
+    "bank:OP00063"
+   ],
+   "amount": "3126.99",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0241",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00098"
+   ],
+   "pivot": [
+    "bank:OP00098"
+   ],
+   "amount": "-987.99",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0242",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20452"
+   ],
+   "right": [
+    "bank:OP00056"
+   ],
+   "amount": "915.69",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0243",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:20532"
+   ],
+   "right": [
+    "bank:OP00159"
+   ],
+   "amount": "1042.58",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w08_respire-0244",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:affichage|2026-02-10|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:affichage|2026-02-10|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w08_respire-0245",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00144",
+    "bank:OP00146"
+   ],
+   "amount": "0.00",
+   "why": "same name and amount, the bank says that it corrects the day"
+  },
+  {
+   "id": "w08_respire-0246",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20505"
+   ],
+   "right": [
+    "bank:OP00119"
+   ],
+   "amount": "783.98",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0247",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "invoice:20530"
+   ],
+   "right": [
+    "bank:OP00150",
+    "bank:OP00149"
+   ],
+   "pivot": [
+    "bank:OP00150",
+    "bank:OP00149"
+   ],
+   "amount": "1640.86",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w08_respire-0248",
+   "leg": "cash",
+   "type": "old_number_quoted_again",
+   "expect": "ask",
+   "left": [
+    "invoice:20520"
+   ],
+   "right": [
+    "bank:OP00141"
+   ],
+   "pivot": [
+    "bank:OP00141"
+   ],
+   "amount": "684.51",
+   "why": "amount of the new invoice, number of the paid one"
+  },
+  {
+   "id": "w08_respire-0249",
+   "leg": "cash",
+   "type": "overpaid",
+   "expect": "ask",
+   "left": [
+    "invoice:20509"
+   ],
+   "right": [
+    "bank:OP00130"
+   ],
+   "pivot": [
+    "bank:OP00130"
+   ],
+   "amount": "859.44",
+   "why": "more than the invoice, reason unknown"
+  },
+  {
+   "id": "w08_respire-0250",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:affichage|2026-02-09|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:affichage|2026-02-09|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w08_respire-0251",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:20434"
+   ],
+   "right": [
+    "bank:OP00031"
+   ],
+   "amount": "382.85",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w08_respire-0252",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00114",
+    "bank:OP00122"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w08_respire-0253",
+   "leg": "cash",
+   "type": "digits_transposed_in_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:20480"
+   ],
+   "right": [
+    "bank:OP00091"
+   ],
+   "pivot": [
+    "bank:OP00091"
+   ],
+   "amount": "1035.66",
+   "why": "two digits of the amount swapped; short, no reason given"
+  },
+  {
+   "id": "w08_respire-0254",
+   "leg": "cash",
+   "type": "teacher",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00016"
+   ],
+   "pivot": [
+    "bank:OP00016"
+   ],
+   "amount": "-190.82",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0255",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:20450"
+   ],
+   "right": [
+    "bank:OP00053"
+   ],
+   "amount": "367.32",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w08_respire-0256",
+   "leg": "cash",
+   "type": "cash_deposit_amount_only",
+   "expect": "ask",
+   "left": [
+    "invoice:20531"
+   ],
+   "right": [
+    "bank:OP00147"
+   ],
+   "pivot": [
+    "bank:OP00147"
+   ],
+   "amount": "219.12",
+   "why": "an amount alone is never enough"
+  },
+  {
+   "id": "w08_respire-0257",
+   "leg": "cash",
+   "type": "two_payouts_in_one_bank_line",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0012",
+    "payout:PO-0011"
+   ],
+   "right": [
+    "bank:OP00067"
+   ],
+   "amount": "655.61",
+   "why": "both payouts named, the sum ties"
+  },
+  {
+   "id": "w08_respire-0258",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00089",
+    "bank:OP00101"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w08_respire-0259",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:20538"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20538"
+   ],
+   "amount": "290.27",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w08_respire-0260",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:20521"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20521"
+   ],
+   "amount": "1874.87",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w08_respire-0261",
+   "leg": "cash",
+   "type": "family_member_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:20485"
+   ],
+   "right": [
+    "bank:OP00090"
+   ],
+   "pivot": [
+    "bank:OP00090"
+   ],
+   "amount": "222.74",
+   "why": "only a surname and an amount"
+  },
+  {
+   "id": "w08_respire-0262",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:20446"
+   ],
+   "right": [
+    "bank:OP00055"
+   ],
+   "amount": "764.65",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w08_respire-0263",
+   "leg": "cash",
+   "type": "credit_note_not_used",
+   "expect": "open",
+   "left": [
+    "invoice:20460"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20460"
+   ],
+   "amount": "-280.08",
+   "why": "not netted, not paid out"
+  },
+  {
+   "id": "w08_respire-0264",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:20525",
+    "invoice:20528"
+   ],
+   "right": [
+    "bank:OP00151"
+   ],
+   "amount": "1571.77",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w08_respire-0265",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20431"
+   ],
+   "right": [
+    "bank:OP00023"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0266",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:20455"
+   ],
+   "right": [
+    "bank:OP00068"
+   ],
+   "amount": "2370.15",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w08_respire-0267",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20438"
+   ],
+   "right": [
+    "bank:OP00015"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0268",
+   "leg": "cash",
+   "type": "returned_with_charge_inside",
+   "expect": "ask",
+   "left": [
+    "invoice:20477"
+   ],
+   "right": [
+    "bank:OP00083",
+    "bank:OP00085"
+   ],
+   "pivot": [
+    "bank:OP00083",
+    "bank:OP00085"
+   ],
+   "amount": "-5.00",
+   "why": "the return is larger than the payment; who bears the difference?"
+  },
+  {
+   "id": "w08_respire-0269",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:affichage|2026-02-06|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:affichage|2026-02-06|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w08_respire-0270",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0028"
+   ],
+   "right": [
+    "bank:OP00165"
+   ],
+   "amount": "367.18",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0271",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:20535"
+   ],
+   "right": [
+    "bank:OP00161"
+   ],
+   "amount": "2678.45",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w08_respire-0272",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:affichage|2026-01-15|EUR",
+    "ad:affichage|2026-01-16|EUR",
+    "ad:affichage|2026-01-17|EUR",
+    "ad:affichage|2026-01-18|EUR",
+    "ad:affichage|2026-01-19|EUR",
+    "ad:affichage|2026-01-20|EUR",
+    "ad:affichage|2026-01-21|EUR"
+   ],
+   "right": [
+    "bank:OP00007"
+   ],
+   "amount": "-166.20",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w08_respire-0273",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00153"
+   ],
+   "amount": "-7.80",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w08_respire-0274",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:20491"
+   ],
+   "right": [
+    "bank:OP00097"
+   ],
+   "amount": "-152.56",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w08_respire-0275",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20471"
+   ],
+   "right": [
+    "bank:OP00088"
+   ],
+   "amount": "2769.45",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0276",
+   "leg": "cash",
+   "type": "two_payments_do_not_make_it",
+   "expect": "ask",
+   "left": [
+    "invoice:20478"
+   ],
+   "right": [
+    "bank:OP00082",
+    "bank:OP00103"
+   ],
+   "pivot": [
+    "bank:OP00082",
+    "bank:OP00103"
+   ],
+   "amount": "3903.43",
+   "why": "two payments that do not make the invoice and do not say why"
+  },
+  {
+   "id": "w08_respire-0277",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0021"
+   ],
+   "right": [
+    "bank:OP00133"
+   ],
+   "amount": "99.46",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0278",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00001"
+   ],
+   "pivot": [
+    "bank:OP00001"
+   ],
+   "amount": "-1031.05",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0279",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0005"
+   ],
+   "right": [
+    "bank:OP00026"
+   ],
+   "amount": "340.94",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0280",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0006"
+   ],
+   "right": [
+    "bank:OP00033"
+   ],
+   "amount": "291.81",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0281",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:affichage|2026-02-08|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:affichage|2026-02-08|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w08_respire-0282",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00132"
+   ],
+   "amount": "-7.80",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w08_respire-0283",
+   "leg": "cash",
+   "type": "cash_deposit_takings",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00034"
+   ],
+   "pivot": [
+    "bank:OP00034"
+   ],
+   "amount": "2450.00",
+   "why": "no document of this amount"
+  },
+  {
+   "id": "w08_respire-0284",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:20503"
+   ],
+   "right": [
+    "bank:OP00124"
+   ],
+   "amount": "1331.31",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w08_respire-0285",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0008"
+   ],
+   "right": [
+    "bank:OP00039"
+   ],
+   "amount": "124.13",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0286",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20492"
+   ],
+   "right": [
+    "bank:OP00102"
+   ],
+   "amount": "2955.90",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0287",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:20453"
+   ],
+   "right": [
+    "bank:OP00065"
+   ],
+   "amount": "1469.18",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w08_respire-0288",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0024"
+   ],
+   "right": [
+    "bank:OP00145"
+   ],
+   "amount": "95.80",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0289",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:20420"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20420"
+   ],
+   "amount": "255.92",
+   "why": "the equal one was not paid"
+  },
+  {
+   "id": "w08_respire-0290",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20457"
+   ],
+   "right": [
+    "bank:OP00060"
+   ],
+   "amount": "3853.03",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0291",
+   "leg": "cash",
+   "type": "paid_in_two_parts",
+   "expect": "auto",
+   "left": [
+    "invoice:20519"
+   ],
+   "right": [
+    "bank:OP00135",
+    "bank:OP00143"
+   ],
+   "amount": "1654.10",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w08_respire-0292",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:20449"
+   ],
+   "right": [
+    "bank:OP00044"
+   ],
+   "amount": "-180.71",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w08_respire-0293",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20486"
+   ],
+   "right": [
+    "bank:OP00096"
+   ],
+   "amount": "432.24",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0294",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0016"
+   ],
+   "right": [
+    "bank:OP00104"
+   ],
+   "amount": "232.09",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0295",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:20537"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20537"
+   ],
+   "amount": "2017.50",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w08_respire-0296",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20458"
+   ],
+   "right": [
+    "bank:OP00072"
+   ],
+   "amount": "1206.85",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0297",
+   "leg": "cash",
+   "type": "one_payment_all_open_no_number",
+   "expect": "auto",
+   "left": [
+    "invoice:20425",
+    "invoice:20426",
+    "invoice:20439"
+   ],
+   "right": [
+    "bank:OP00037"
+   ],
+   "amount": "1875.28",
+   "why": "payer, and the sum of everything he owes to the cent"
+  },
+  {
+   "id": "w08_respire-0298",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20539"
+   ],
+   "right": [
+    "bank:OP00167"
+   ],
+   "amount": "3166.33",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0299",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:affichage|2026-02-07|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:affichage|2026-02-07|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w08_respire-0300",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20456"
+   ],
+   "right": [
+    "bank:OP00064"
+   ],
+   "amount": "709.40",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0301",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20429"
+   ],
+   "right": [
+    "bank:OP00024"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0302",
+   "leg": "cash",
+   "type": "equal_subscription_payer_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:20435"
+   ],
+   "right": [
+    "bank:OP00028"
+   ],
+   "amount": "49.00",
+   "why": "the payer has one invoice of this amount"
+  },
+  {
+   "id": "w08_respire-0303",
+   "leg": "cash",
+   "type": "water",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00038"
+   ],
+   "pivot": [
+    "bank:OP00038"
+   ],
+   "amount": "-69.46",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0304",
+   "leg": "cash",
+   "type": "payout_short_at_bank",
+   "expect": "ask",
+   "left": [
+    "payout:PO-0017"
+   ],
+   "right": [
+    "bank:OP00106"
+   ],
+   "pivot": [
+    "bank:OP00106"
+   ],
+   "amount": "174.41",
+   "why": "the bank got less than the payout"
+  },
+  {
+   "id": "w08_respire-0305",
+   "leg": "cash",
+   "type": "listed_charge_too_large_a_share",
+   "expect": "ask",
+   "left": [
+    "invoice:20506"
+   ],
+   "right": [
+    "bank:OP00115"
+   ],
+   "pivot": [
+    "bank:OP00115"
+   ],
+   "amount": "92.40",
+   "why": "a listed charge, but more than a twentieth of the invoice"
+  },
+  {
+   "id": "w08_respire-0306",
+   "leg": "cash",
+   "type": "teacher",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00041"
+   ],
+   "pivot": [
+    "bank:OP00041"
+   ],
+   "amount": "-250.40",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0307",
+   "leg": "cash",
+   "type": "water",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00066"
+   ],
+   "pivot": [
+    "bank:OP00066"
+   ],
+   "amount": "-44.16",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0308",
+   "leg": "cash",
+   "type": "subsidy",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00169"
+   ],
+   "pivot": [
+    "bank:OP00169"
+   ],
+   "amount": "1729.53",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0309",
+   "leg": "cash",
+   "type": "family_member_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:20510"
+   ],
+   "right": [
+    "bank:OP00125"
+   ],
+   "amount": "675.67",
+   "why": "number and amount"
+  },
+  {
+   "id": "w08_respire-0310",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:20467"
+   ],
+   "right": [
+    "bank:OP00074"
+   ],
+   "amount": "2661.73",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w08_respire-0311",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:OP00045",
+    "bank:OP00054"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w08_respire-0312",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "invoice:20444"
+   ],
+   "right": [
+    "bank:OP00049",
+    "bank:OP00047"
+   ],
+   "pivot": [
+    "bank:OP00049",
+    "bank:OP00047"
+   ],
+   "amount": "418.60",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w08_respire-0313",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0002"
+   ],
+   "right": [
+    "bank:OP00008"
+   ],
+   "amount": "79.98",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0314",
+   "leg": "cash",
+   "type": "paid_again_after_recall",
+   "expect": "auto",
+   "left": [
+    "invoice:20448"
+   ],
+   "right": [
+    "bank:OP00059"
+   ],
+   "amount": "1808.48",
+   "why": "number, payer and amount; the first payment had gone back"
+  },
+  {
+   "id": "w08_respire-0315",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0010"
+   ],
+   "right": [
+    "bank:OP00062"
+   ],
+   "amount": "70.75",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0316",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:20475"
+   ],
+   "right": [
+    "bank:OP00084"
+   ],
+   "amount": "2526.89",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w08_respire-0317",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0015"
+   ],
+   "right": [
+    "bank:OP00095"
+   ],
+   "amount": "145.16",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0318",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0020"
+   ],
+   "right": [
+    "bank:OP00131"
+   ],
+   "amount": "169.79",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w08_respire-0319",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:20465"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20465"
+   ],
+   "amount": "1134.71",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w08_respire-0320",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:20470"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:20470"
+   ],
+   "amount": "373.25",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w08_respire-0321",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:20476"
+   ],
+   "right": [
+    "bank:OP00087"
+   ],
+   "amount": "108.89",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w08_respire-0322",
+   "leg": "cash",
+   "type": "unknown_payer_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:20508"
+   ],
+   "right": [
+    "bank:OP00126"
+   ],
+   "pivot": [
+    "bank:OP00126"
+   ],
+   "amount": "188.06",
+   "why": "a stranger and an amount"
+  },
+  {
+   "id": "w08_respire-0323",
+   "leg": "cash",
+   "type": "subsidy",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00032"
+   ],
+   "pivot": [
+    "bank:OP00032"
+   ],
+   "amount": "1737.26",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w08_respire-0324",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:affichage|2026-02-05|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:affichage|2026-02-05|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w08_respire-0325",
+   "leg": "cash",
+   "type": "subsidy",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:OP00156"
+   ],
+   "pivot": [
+    "bank:OP00156"
+   ],
+   "amount": "827.13",
+   "why": "no document in the data"
+  }
+ ]
+}

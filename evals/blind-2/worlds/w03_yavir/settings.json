@@ -1,0 +1,34 @@
+{
+ "name": "Yavir Translations",
+ "processors": {
+  "platnyk": [
+   "PLATNYK"
+  ],
+  "linka": [
+   "LINKA PAY"
+  ]
+ },
+ "methods": {
+  "card": "platnyk",
+  "paylink": "linka"
+ },
+ "platforms": {
+  "svitlo": [
+   "SVITLO MEDIA"
+  ]
+ },
+ "bank_fee_words": [
+  "КОМІСІЯ БАНКУ"
+ ],
+ "incoming_charges": [
+  "8.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "platnyk/eu": {
+   "percent": "0.021",
+   "fixed": "0.10"
+  }
+ },
+ "payout_days": 5
+}

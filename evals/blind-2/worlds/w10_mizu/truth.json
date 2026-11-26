@@ -1,0 +1,5652 @@
+{
+ "cases": [
+  {
+   "id": "w10_mizu-0001",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1105"
+   ],
+   "right": [
+    "txn:ch_00115"
+   ],
+   "amount": "71.59",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0002",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1110"
+   ],
+   "right": [
+    "txn:ch_00120"
+   ],
+   "amount": "51.91",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0003",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1090"
+   ],
+   "right": [
+    "txn:ch_00097"
+   ],
+   "amount": "174.23",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0004",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1042"
+   ],
+   "right": [
+    "txn:ch_00046"
+   ],
+   "amount": "139.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0005",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:MO-1076"
+   ],
+   "right": [
+    "invoice:MZ-0715"
+   ],
+   "amount": "489.29",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w10_mizu-0006",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1109"
+   ],
+   "right": [
+    "txn:ch_00119"
+   ],
+   "amount": "57.97",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0007",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1108"
+   ],
+   "right": [
+    "txn:ch_00118"
+   ],
+   "amount": "42.62",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0008",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1081"
+   ],
+   "right": [
+    "txn:ch_00089"
+   ],
+   "amount": "5588.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0009",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1047"
+   ],
+   "right": [
+    "txn:ch_00051"
+   ],
+   "amount": "165.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0010",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1082"
+   ],
+   "right": [
+    "txn:ch_00090"
+   ],
+   "amount": "83.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0011",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1124"
+   ],
+   "right": [
+    "txn:ch_00134"
+   ],
+   "amount": "45.45",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0012",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1097"
+   ],
+   "right": [
+    "txn:ch_00106"
+   ],
+   "amount": "97.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0013",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1126"
+   ],
+   "right": [
+    "txn:ch_00136"
+   ],
+   "amount": "177.97",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0014",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1018"
+   ],
+   "right": [
+    "txn:ch_00021"
+   ],
+   "amount": "77.87",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0015",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1040"
+   ],
+   "right": [
+    "txn:ch_00045"
+   ],
+   "amount": "99.59",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0016",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:MO-1056"
+   ],
+   "right": [
+    "invoice:MZ-0683"
+   ],
+   "amount": "744.74",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w10_mizu-0017",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1073"
+   ],
+   "right": [
+    "txn:ch_00082"
+   ],
+   "amount": "101.45",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0018",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00143"
+   ],
+   "amount": "97.25",
+   "why": "the dispute was won"
+  },
+  {
+   "id": "w10_mizu-0019",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1121"
+   ],
+   "right": [
+    "txn:ch_00131"
+   ],
+   "amount": "65.02",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0020",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:MO-1131"
+   ],
+   "right": [
+    "txn:ch_00142"
+   ],
+   "amount": "23.79",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w10_mizu-0021",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1006"
+   ],
+   "right": [
+    "txn:ch_00006"
+   ],
+   "amount": "140.62",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0022",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1009"
+   ],
+   "right": [
+    "txn:ch_00009"
+   ],
+   "amount": "114.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0023",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1079"
+   ],
+   "right": [
+    "txn:ch_00087"
+   ],
+   "amount": "44.16",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0024",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1080"
+   ],
+   "right": [
+    "txn:ch_00088"
+   ],
+   "amount": "117.07",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0025",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1031"
+   ],
+   "right": [
+    "txn:ch_00035"
+   ],
+   "amount": "142.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0026",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1044"
+   ],
+   "right": [
+    "txn:ch_00048"
+   ],
+   "amount": "116.38",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0027",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0005"
+   ],
+   "right": [
+    "txn:ch_00030"
+   ],
+   "amount": "-65.85",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w10_mizu-0028",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1063"
+   ],
+   "right": [
+    "txn:ch_00072"
+   ],
+   "amount": "9306.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0029",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1039"
+   ],
+   "right": [
+    "txn:ch_00043"
+   ],
+   "amount": "151.36",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0030",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1103"
+   ],
+   "right": [
+    "txn:ch_00113"
+   ],
+   "amount": "102.32",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0031",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1083"
+   ],
+   "right": [
+    "txn:ch_00091"
+   ],
+   "amount": "115.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0032",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1086"
+   ],
+   "right": [
+    "txn:ch_00094"
+   ],
+   "amount": "17.98",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0033",
+   "leg": "sales",
+   "type": "refund_partial",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0004"
+   ],
+   "right": [
+    "txn:ch_00017"
+   ],
+   "amount": "-40.25",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w10_mizu-0034",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:MO-1013"
+   ],
+   "right": [
+    "invoice:MZ-0635"
+   ],
+   "amount": "550.93",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w10_mizu-0035",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1001"
+   ],
+   "right": [
+    "txn:ch_00001"
+   ],
+   "amount": "178.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0036",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1022"
+   ],
+   "right": [
+    "txn:ch_00025"
+   ],
+   "amount": "174.53",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0037",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00044"
+   ],
+   "amount": "151.36",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w10_mizu-0038",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1104"
+   ],
+   "right": [
+    "txn:ch_00114"
+   ],
+   "amount": "156.39",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0039",
+   "leg": "sales",
+   "type": "charge_of_unknown_order",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00018"
+   ],
+   "pivot": [
+    "txn:ch_00018"
+   ],
+   "amount": "111.60",
+   "why": "an order that is not in the shop"
+  },
+  {
+   "id": "w10_mizu-0040",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1085"
+   ],
+   "right": [
+    "txn:ch_00093"
+   ],
+   "amount": "36.85",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0041",
+   "leg": "sales",
+   "type": "shop_refund_not_executed",
+   "expect": "open",
+   "left": [
+    "shop_refund:RF-0010"
+   ],
+   "right": [],
+   "pivot": [
+    "shop_refund:RF-0010"
+   ],
+   "amount": "12.56",
+   "why": "the processor has not refunded"
+  },
+  {
+   "id": "w10_mizu-0042",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1134"
+   ],
+   "right": [
+    "txn:ch_00146"
+   ],
+   "amount": "16867.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0043",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1120"
+   ],
+   "right": [
+    "txn:ch_00130"
+   ],
+   "amount": "78.92",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0044",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1011"
+   ],
+   "right": [
+    "txn:ch_00011"
+   ],
+   "amount": "15.86",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0045",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1030"
+   ],
+   "right": [
+    "txn:ch_00034"
+   ],
+   "amount": "189.93",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0046",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1062"
+   ],
+   "right": [
+    "txn:ch_00071"
+   ],
+   "amount": "160.37",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0047",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1055"
+   ],
+   "right": [
+    "txn:ch_00063"
+   ],
+   "amount": "144.09",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0048",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1002"
+   ],
+   "right": [
+    "txn:ch_00002"
+   ],
+   "amount": "54.88",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0049",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1017"
+   ],
+   "right": [
+    "txn:ch_00020"
+   ],
+   "amount": "2716.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0050",
+   "leg": "sales",
+   "type": "cancelled_without_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1113"
+   ],
+   "right": [],
+   "amount": "62.57",
+   "why": "cancelled and never charged"
+  },
+  {
+   "id": "w10_mizu-0051",
+   "leg": "sales",
+   "type": "invoice_of_card_order",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "invoice:MZ-0751"
+   ],
+   "pivot": [
+    "invoice:MZ-0751"
+   ],
+   "amount": "101.49",
+   "why": "the order was paid by card; receipt or second claim?"
+  },
+  {
+   "id": "w10_mizu-0052",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1130"
+   ],
+   "right": [
+    "txn:ch_00141"
+   ],
+   "amount": "74.41",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0053",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1061"
+   ],
+   "right": [
+    "txn:ch_00070"
+   ],
+   "amount": "11251.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0054",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:MO-1070"
+   ],
+   "right": [
+    "txn:ch_00080"
+   ],
+   "amount": "109.38",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w10_mizu-0055",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1036"
+   ],
+   "right": [
+    "txn:ch_00040"
+   ],
+   "amount": "61.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0056",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1025"
+   ],
+   "right": [
+    "txn:ch_00028"
+   ],
+   "amount": "53.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0057",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1049"
+   ],
+   "right": [
+    "txn:ch_00055"
+   ],
+   "amount": "126.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0058",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1028"
+   ],
+   "right": [
+    "txn:ch_00032"
+   ],
+   "amount": "14675.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0059",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1136"
+   ],
+   "right": [
+    "txn:ch_00148"
+   ],
+   "amount": "171.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0060",
+   "leg": "sales",
+   "type": "order_never_charged",
+   "expect": "open",
+   "left": [
+    "order:MO-1071"
+   ],
+   "right": [],
+   "pivot": [
+    "order:MO-1071"
+   ],
+   "amount": "144.24",
+   "why": "paid in the shop, no charge anywhere"
+  },
+  {
+   "id": "w10_mizu-0061",
+   "leg": "sales",
+   "type": "processor_refund_shop_does_not_know",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00100"
+   ],
+   "pivot": [
+    "txn:ch_00100"
+   ],
+   "amount": "-77.42",
+   "why": "no refund in the shop"
+  },
+  {
+   "id": "w10_mizu-0062",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1035"
+   ],
+   "right": [
+    "txn:ch_00039"
+   ],
+   "amount": "28.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0063",
+   "leg": "sales",
+   "type": "two_equal_orders_two_charges",
+   "expect": "ask",
+   "left": [
+    "order:MO-1050",
+    "order:MO-1051"
+   ],
+   "right": [
+    "txn:ch_00056",
+    "txn:ch_00057"
+   ],
+   "pivot": [
+    "txn:ch_00056",
+    "txn:ch_00057"
+   ],
+   "amount": "223.40",
+   "why": "one customer, two equal orders, charges without number"
+  },
+  {
+   "id": "w10_mizu-0064",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0007"
+   ],
+   "right": [
+    "txn:ch_00061"
+   ],
+   "amount": "-166.61",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w10_mizu-0065",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1027"
+   ],
+   "right": [
+    "txn:ch_00031"
+   ],
+   "amount": "8493.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0066",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1024"
+   ],
+   "right": [
+    "txn:ch_00027"
+   ],
+   "amount": "65.85",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0067",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1114"
+   ],
+   "right": [
+    "txn:ch_00123"
+   ],
+   "amount": "99.65",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0068",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1088"
+   ],
+   "right": [
+    "txn:ch_00096"
+   ],
+   "amount": "154.83",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0069",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1066"
+   ],
+   "right": [
+    "txn:ch_00076"
+   ],
+   "amount": "81.11",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0070",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1111"
+   ],
+   "right": [
+    "txn:ch_00121"
+   ],
+   "amount": "70.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0071",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00054"
+   ],
+   "amount": "115.90",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w10_mizu-0072",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:MO-1026"
+   ],
+   "right": [
+    "txn:ch_00029"
+   ],
+   "amount": "63.64",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w10_mizu-0073",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1067"
+   ],
+   "right": [
+    "txn:ch_00077"
+   ],
+   "amount": "74.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0074",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1094"
+   ],
+   "right": [
+    "txn:ch_00103"
+   ],
+   "amount": "19900.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0075",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1135"
+   ],
+   "right": [
+    "txn:ch_00147"
+   ],
+   "amount": "81.05",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0076",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00108"
+   ],
+   "amount": "-118.39",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w10_mizu-0077",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1033"
+   ],
+   "right": [
+    "txn:ch_00037"
+   ],
+   "amount": "119.96",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0078",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1115"
+   ],
+   "right": [
+    "txn:ch_00124"
+   ],
+   "amount": "101.49",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0079",
+   "leg": "sales",
+   "type": "reserve_held",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00067"
+   ],
+   "amount": "-140.00",
+   "why": "processor adjustment"
+  },
+  {
+   "id": "w10_mizu-0080",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1091"
+   ],
+   "right": [
+    "txn:ch_00098"
+   ],
+   "amount": "17.50",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0081",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1059"
+   ],
+   "right": [
+    "txn:ch_00068"
+   ],
+   "amount": "25.02",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0082",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0006"
+   ],
+   "right": [
+    "txn:ch_00052"
+   ],
+   "amount": "-77.87",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w10_mizu-0083",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1084"
+   ],
+   "right": [
+    "txn:ch_00092"
+   ],
+   "amount": "40.46",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0084",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:MO-1057"
+   ],
+   "right": [
+    "txn:ch_00064",
+    "txn:ch_00065"
+   ],
+   "amount": "175.88",
+   "why": "both charges name the order and make it"
+  },
+  {
+   "id": "w10_mizu-0085",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1054"
+   ],
+   "right": [
+    "txn:ch_00062"
+   ],
+   "amount": "100.41",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0086",
+   "leg": "sales",
+   "type": "two_equal_refunds",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0001",
+    "shop_refund:RF-0002"
+   ],
+   "right": [
+    "txn:ch_00013",
+    "txn:ch_00014"
+   ],
+   "pivot": [
+    "txn:ch_00013",
+    "txn:ch_00014"
+   ],
+   "amount": "-74.58",
+   "why": "two equal refunds of one order on one day"
+  },
+  {
+   "id": "w10_mizu-0087",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1060"
+   ],
+   "right": [
+    "txn:ch_00069"
+   ],
+   "amount": "43.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0088",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1092"
+   ],
+   "right": [
+    "txn:ch_00101"
+   ],
+   "amount": "54.48",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0089",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1003"
+   ],
+   "right": [
+    "txn:ch_00003"
+   ],
+   "amount": "41.12",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0090",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1077"
+   ],
+   "right": [
+    "txn:ch_00085"
+   ],
+   "amount": "125.56",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0091",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1118"
+   ],
+   "right": [
+    "txn:ch_00128"
+   ],
+   "amount": "18.44",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0092",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1127"
+   ],
+   "right": [
+    "txn:ch_00137"
+   ],
+   "amount": "86.91",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0093",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1129"
+   ],
+   "right": [
+    "txn:ch_00139"
+   ],
+   "amount": "20.88",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0094",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1010"
+   ],
+   "right": [
+    "txn:ch_00010"
+   ],
+   "amount": "149.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0095",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1019"
+   ],
+   "right": [
+    "txn:ch_00022"
+   ],
+   "amount": "99.58",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0096",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1029"
+   ],
+   "right": [
+    "txn:ch_00033"
+   ],
+   "amount": "58.29",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0097",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0008"
+   ],
+   "right": [
+    "invoice:MZ-0705"
+   ],
+   "amount": "-148.95",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w10_mizu-0098",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1107"
+   ],
+   "right": [
+    "txn:ch_00117"
+   ],
+   "amount": "154.68",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0099",
+   "leg": "sales",
+   "type": "cancelled_charged_refunded",
+   "expect": "auto",
+   "left": [
+    "order:MO-1053"
+   ],
+   "right": [
+    "txn:ch_00059"
+   ],
+   "amount": "166.61",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0100",
+   "leg": "sales",
+   "type": "cancelled_but_charged",
+   "expect": "ask",
+   "left": [
+    "order:MO-1037"
+   ],
+   "right": [
+    "txn:ch_00041"
+   ],
+   "pivot": [
+    "txn:ch_00041"
+   ],
+   "amount": "48.91",
+   "why": "cancelled in the shop, charged by the processor, not refunded"
+  },
+  {
+   "id": "w10_mizu-0101",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1034"
+   ],
+   "right": [
+    "txn:ch_00038"
+   ],
+   "amount": "79.17",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0102",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1048"
+   ],
+   "right": [
+    "txn:ch_00053"
+   ],
+   "amount": "115.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0103",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1015"
+   ],
+   "right": [
+    "txn:ch_00016"
+   ],
+   "amount": "189.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0104",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1096"
+   ],
+   "right": [
+    "txn:ch_00105"
+   ],
+   "amount": "44.03",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0105",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1007"
+   ],
+   "right": [
+    "txn:ch_00007"
+   ],
+   "amount": "164.17",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0106",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1012"
+   ],
+   "right": [
+    "txn:ch_00012"
+   ],
+   "amount": "61.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0107",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0009"
+   ],
+   "right": [
+    "txn:ch_00074"
+   ],
+   "amount": "-127.19",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w10_mizu-0108",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1069"
+   ],
+   "right": [
+    "txn:ch_00079"
+   ],
+   "amount": "189.33",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0109",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1098"
+   ],
+   "right": [
+    "txn:ch_00107"
+   ],
+   "amount": "47.72",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0110",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1075"
+   ],
+   "right": [
+    "txn:ch_00084"
+   ],
+   "amount": "9107.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0111",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1038"
+   ],
+   "right": [
+    "txn:ch_00042"
+   ],
+   "amount": "188.78",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0112",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1014"
+   ],
+   "right": [
+    "txn:ch_00015"
+   ],
+   "amount": "70.10",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0113",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:MO-1065"
+   ],
+   "right": [
+    "txn:ch_00075"
+   ],
+   "amount": "30.40",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w10_mizu-0114",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1064"
+   ],
+   "right": [
+    "txn:ch_00073"
+   ],
+   "amount": "148.02",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0115",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1123"
+   ],
+   "right": [
+    "txn:ch_00133"
+   ],
+   "amount": "74.72",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0116",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1102"
+   ],
+   "right": [
+    "txn:ch_00112"
+   ],
+   "amount": "31.41",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0117",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1072"
+   ],
+   "right": [
+    "txn:ch_00081"
+   ],
+   "amount": "175.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0118",
+   "leg": "sales",
+   "type": "order_on_two_invoices",
+   "expect": "auto",
+   "left": [
+    "order:MO-1089"
+   ],
+   "right": [
+    "invoice:MZ-0730",
+    "invoice:MZ-0732"
+   ],
+   "amount": "896.31",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w10_mizu-0119",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1052"
+   ],
+   "right": [
+    "txn:ch_00058"
+   ],
+   "amount": "116.56",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0120",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1119"
+   ],
+   "right": [
+    "txn:ch_00129"
+   ],
+   "amount": "180.42",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0121",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1020"
+   ],
+   "right": [
+    "txn:ch_00023"
+   ],
+   "amount": "65.88",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0122",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1117"
+   ],
+   "right": [
+    "txn:ch_00126"
+   ],
+   "amount": "167.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0123",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1008"
+   ],
+   "right": [
+    "txn:ch_00008"
+   ],
+   "amount": "109.06",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0124",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1128"
+   ],
+   "right": [
+    "txn:ch_00138"
+   ],
+   "amount": "143.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0125",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1005"
+   ],
+   "right": [
+    "txn:ch_00005"
+   ],
+   "amount": "143.63",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0126",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1058"
+   ],
+   "right": [
+    "txn:ch_00066"
+   ],
+   "amount": "17873.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0127",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1016"
+   ],
+   "right": [
+    "txn:ch_00019"
+   ],
+   "amount": "156.51",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0128",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1112"
+   ],
+   "right": [
+    "txn:ch_00122"
+   ],
+   "amount": "55.61",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0129",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00127"
+   ],
+   "amount": "-97.25",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w10_mizu-0130",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:MO-1074"
+   ],
+   "right": [
+    "txn:ch_00083"
+   ],
+   "amount": "80.19",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w10_mizu-0131",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:MO-1041"
+   ],
+   "right": [
+    "invoice:MZ-0679"
+   ],
+   "amount": "824.74",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w10_mizu-0132",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:MO-1093"
+   ],
+   "right": [
+    "txn:ch_00102"
+   ],
+   "amount": "27386.00",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w10_mizu-0133",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1106"
+   ],
+   "right": [
+    "txn:ch_00116"
+   ],
+   "amount": "142.78",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0134",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1032"
+   ],
+   "right": [
+    "txn:ch_00036"
+   ],
+   "amount": "127.19",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0135",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1099"
+   ],
+   "right": [
+    "txn:ch_00109"
+   ],
+   "amount": "37.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0136",
+   "leg": "sales",
+   "type": "reserve_released",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00099"
+   ],
+   "amount": "140.00",
+   "why": "processor adjustment"
+  },
+  {
+   "id": "w10_mizu-0137",
+   "leg": "sales",
+   "type": "refund_larger_than_order",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0011"
+   ],
+   "right": [
+    "txn:ch_00140"
+   ],
+   "pivot": [
+    "txn:ch_00140"
+   ],
+   "amount": "-51.95",
+   "why": "the processor returned more than the shop and the order say"
+  },
+  {
+   "id": "w10_mizu-0138",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1101"
+   ],
+   "right": [
+    "txn:ch_00111"
+   ],
+   "amount": "143.32",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0139",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1087"
+   ],
+   "right": [
+    "txn:ch_00095"
+   ],
+   "amount": "118.39",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0140",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1100"
+   ],
+   "right": [
+    "txn:ch_00110"
+   ],
+   "amount": "149.06",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0141",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1132"
+   ],
+   "right": [
+    "txn:ch_00144"
+   ],
+   "amount": "135.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0142",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0003"
+   ],
+   "right": [
+    "invoice:MZ-0646"
+   ],
+   "amount": "-550.93",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w10_mizu-0143",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1043"
+   ],
+   "right": [
+    "txn:ch_00047"
+   ],
+   "amount": "99.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0144",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1068"
+   ],
+   "right": [
+    "txn:ch_00078"
+   ],
+   "amount": "136.60",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0145",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1078"
+   ],
+   "right": [
+    "txn:ch_00086"
+   ],
+   "amount": "159.60",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0146",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1023"
+   ],
+   "right": [
+    "txn:ch_00026"
+   ],
+   "amount": "35.10",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0147",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1122"
+   ],
+   "right": [
+    "txn:ch_00132"
+   ],
+   "amount": "34.61",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0148",
+   "leg": "sales",
+   "type": "charge_differs_from_order",
+   "expect": "ask",
+   "left": [
+    "order:MO-1125"
+   ],
+   "right": [
+    "txn:ch_00135"
+   ],
+   "pivot": [
+    "txn:ch_00135"
+   ],
+   "amount": "94.53",
+   "why": "charged more than ordered"
+  },
+  {
+   "id": "w10_mizu-0149",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1021"
+   ],
+   "right": [
+    "txn:ch_00024"
+   ],
+   "amount": "8865.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0150",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1046"
+   ],
+   "right": [
+    "txn:ch_00050"
+   ],
+   "amount": "32.40",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0151",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1045"
+   ],
+   "right": [
+    "txn:ch_00049"
+   ],
+   "amount": "87.66",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0152",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1116"
+   ],
+   "right": [
+    "txn:ch_00125"
+   ],
+   "amount": "36.83",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0153",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1095"
+   ],
+   "right": [
+    "txn:ch_00104"
+   ],
+   "amount": "164.71",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0154",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1004"
+   ],
+   "right": [
+    "txn:ch_00004"
+   ],
+   "amount": "109.66",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0155",
+   "leg": "sales",
+   "type": "duplicate_charge_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00060"
+   ],
+   "amount": "-115.90",
+   "why": "refund of the second charge, no shop refund"
+  },
+  {
+   "id": "w10_mizu-0156",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:MO-1133"
+   ],
+   "right": [
+    "txn:ch_00145"
+   ],
+   "amount": "23168.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w10_mizu-0157",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00128",
+    "txn:ch_00132",
+    "txn:ch_00137",
+    "txn:ch_00138",
+    "txn:ch_00139"
+   ],
+   "right": [
+    "payout:PO-0036"
+   ],
+   "amount": "294.00",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0158",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00001",
+    "txn:ch_00002",
+    "txn:ch_00003",
+    "txn:ch_00005",
+    "txn:ch_00008",
+    "txn:ch_00009"
+   ],
+   "right": [
+    "payout:PO-0001"
+   ],
+   "amount": "621.68",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0159",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00094",
+    "txn:ch_00097",
+    "txn:ch_00098"
+   ],
+   "right": [
+    "payout:PO-0026"
+   ],
+   "amount": "202.27",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0160",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00077",
+    "txn:ch_00078",
+    "txn:ch_00079",
+    "txn:ch_00080",
+    "txn:ch_00083"
+   ],
+   "right": [
+    "payout:PO-0022"
+   ],
+   "amount": "570.32",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0161",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00131",
+    "txn:ch_00133",
+    "txn:ch_00134",
+    "txn:ch_00135",
+    "txn:ch_00136",
+    "txn:ch_00140"
+   ],
+   "right": [
+    "payout:PO-0035"
+   ],
+   "amount": "395.54",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0162",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00017",
+    "txn:ch_00018",
+    "txn:ch_00020"
+   ],
+   "right": [
+    "payout:PO-0005"
+   ],
+   "amount": "83.04",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0163",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00024",
+    "txn:ch_00027"
+   ],
+   "right": [
+    "payout:PO-0007"
+   ],
+   "amount": "115.92",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0164",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00010",
+    "txn:ch_00012",
+    "txn:ch_00013",
+    "txn:ch_00014"
+   ],
+   "right": [
+    "payout:PO-0002"
+   ],
+   "amount": "128.89",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0165",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00038",
+    "txn:ch_00040",
+    "txn:ch_00045",
+    "txn:ch_00047",
+    "txn:ch_00048",
+    "txn:ch_00049"
+   ],
+   "right": [
+    "payout:PO-0012"
+   ],
+   "amount": "527.18",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0166",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00073"
+   ],
+   "right": [
+    "payout:PO-0019"
+   ],
+   "amount": "145.16",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0167",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00104",
+    "txn:ch_00107",
+    "txn:ch_00111",
+    "txn:ch_00113"
+   ],
+   "right": [
+    "payout:PO-0031"
+   ],
+   "amount": "448.11",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0168",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00076"
+   ],
+   "right": [
+    "payout:PO-0020"
+   ],
+   "amount": "79.45",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0169",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00025",
+    "txn:ch_00026",
+    "txn:ch_00028"
+   ],
+   "right": [
+    "payout:PO-0008"
+   ],
+   "amount": "254.94",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0170",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00075"
+   ],
+   "right": [
+    "payout:PO-0025"
+   ],
+   "amount": "29.59",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0171",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00118",
+    "txn:ch_00120",
+    "txn:ch_00121",
+    "txn:ch_00122"
+   ],
+   "right": [
+    "payout:PO-0032"
+   ],
+   "amount": "219.16",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0172",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00071",
+    "txn:ch_00072",
+    "txn:ch_00074"
+   ],
+   "right": [
+    "payout:PO-0017"
+   ],
+   "amount": "106.06",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0173",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00066",
+    "txn:ch_00067",
+    "txn:ch_00069",
+    "txn:ch_00070"
+   ],
+   "right": [
+    "payout:PO-0016"
+   ],
+   "amount": "78.70",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0174",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00147"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00147"
+   ],
+   "amount": "81.05",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w10_mizu-0175",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00016",
+    "txn:ch_00019",
+    "txn:ch_00021",
+    "txn:ch_00022"
+   ],
+   "right": [
+    "payout:PO-0006"
+   ],
+   "amount": "505.70",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0176",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00105",
+    "txn:ch_00114"
+   ],
+   "right": [
+    "payout:PO-0029"
+   ],
+   "amount": "193.20",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0177",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00004",
+    "txn:ch_00006",
+    "txn:ch_00007",
+    "txn:ch_00011"
+   ],
+   "right": [
+    "payout:PO-0003"
+   ],
+   "amount": "419.26",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0178",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00095",
+    "txn:ch_00096"
+   ],
+   "right": [
+    "payout:PO-0024"
+   ],
+   "amount": "266.00",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0179",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00015"
+   ],
+   "right": [
+    "payout:PO-0004"
+   ],
+   "amount": "62.70",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0180",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00046"
+   ],
+   "right": [
+    "payout:PO-0018"
+   ],
+   "amount": "136.70",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0181",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00062",
+    "txn:ch_00064",
+    "txn:ch_00065"
+   ],
+   "right": [
+    "payout:PO-0014"
+   ],
+   "amount": "270.72",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0182",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00148"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00148"
+   ],
+   "amount": "171.43",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w10_mizu-0183",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00123",
+    "txn:ch_00124",
+    "txn:ch_00127",
+    "txn:ch_00129",
+    "txn:ch_00130"
+   ],
+   "right": [
+    "payout:PO-0034"
+   ],
+   "amount": "359.75",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0184",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00086",
+    "txn:ch_00087",
+    "txn:ch_00088",
+    "txn:ch_00089",
+    "txn:ch_00090",
+    "txn:ch_00091",
+    "txn:ch_00092",
+    "txn:ch_00093"
+   ],
+   "right": [
+    "payout:PO-0023"
+   ],
+   "amount": "629.19",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0185",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00034",
+    "txn:ch_00036",
+    "txn:ch_00037",
+    "txn:ch_00039",
+    "txn:ch_00041",
+    "txn:ch_00042",
+    "txn:ch_00043",
+    "txn:ch_00044"
+   ],
+   "right": [
+    "payout:PO-0010"
+   ],
+   "amount": "975.13",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0186",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00023",
+    "txn:ch_00029",
+    "txn:ch_00035"
+   ],
+   "right": [
+    "payout:PO-0011"
+   ],
+   "amount": "265.73",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0187",
+   "leg": "payouts",
+   "type": "payout_short_of_reserve_no_line",
+   "expect": "ask",
+   "left": [
+    "txn:ch_00050",
+    "txn:ch_00053",
+    "txn:ch_00054",
+    "txn:ch_00055",
+    "txn:ch_00056",
+    "txn:ch_00057",
+    "txn:ch_00058",
+    "txn:ch_00059",
+    "txn:ch_00060",
+    "txn:ch_00061"
+   ],
+   "right": [
+    "payout:PO-0013"
+   ],
+   "pivot": [
+    "payout:PO-0013"
+   ],
+   "amount": "517.91",
+   "why": "a tenth is missing and no line says so"
+  },
+  {
+   "id": "w10_mizu-0188",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00051",
+    "txn:ch_00052",
+    "txn:ch_00063",
+    "txn:ch_00068"
+   ],
+   "right": [
+    "payout:PO-0015"
+   ],
+   "amount": "248.29",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0189",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00109",
+    "txn:ch_00110",
+    "txn:ch_00112",
+    "txn:ch_00115"
+   ],
+   "right": [
+    "payout:PO-0030"
+   ],
+   "amount": "278.67",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0190",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00099",
+    "txn:ch_00100"
+   ],
+   "right": [
+    "payout:PO-0027"
+   ],
+   "amount": "62.58",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0191",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00081",
+    "txn:ch_00082",
+    "txn:ch_00084",
+    "txn:ch_00085"
+   ],
+   "right": [
+    "payout:PO-0021"
+   ],
+   "amount": "459.97",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0192",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00126"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00126"
+   ],
+   "amount": "167.73",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w10_mizu-0193",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00030",
+    "txn:ch_00031",
+    "txn:ch_00032",
+    "txn:ch_00033"
+   ],
+   "right": [
+    "payout:PO-0009"
+   ],
+   "amount": "134.58",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0194",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00141",
+    "txn:ch_00142",
+    "txn:ch_00143",
+    "txn:ch_00144",
+    "txn:ch_00145"
+   ],
+   "right": [
+    "payout:PO-0037"
+   ],
+   "amount": "446.84",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0195",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00101",
+    "txn:ch_00102",
+    "txn:ch_00103",
+    "txn:ch_00106",
+    "txn:ch_00108"
+   ],
+   "right": [
+    "payout:PO-0028"
+   ],
+   "amount": "297.18",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0196",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00146"
+   ],
+   "right": [
+    "payout:PO-0038"
+   ],
+   "amount": "99.12",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0197",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00116",
+    "txn:ch_00117",
+    "txn:ch_00119",
+    "txn:ch_00125"
+   ],
+   "right": [
+    "payout:PO-0033"
+   ],
+   "amount": "382.13",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w10_mizu-0198",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0659"
+   ],
+   "right": [
+    "bank:BK00054"
+   ],
+   "amount": "749.64",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w10_mizu-0199",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0037"
+   ],
+   "right": [
+    "bank:BK00180"
+   ],
+   "amount": "446.84",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0200",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0677"
+   ],
+   "right": [
+    "bank:BK00074"
+   ],
+   "amount": "1538.02",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w10_mizu-0201",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0003"
+   ],
+   "right": [
+    "bank:BK00007"
+   ],
+   "amount": "419.26",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0202",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0738"
+   ],
+   "right": [
+    "bank:BK00145"
+   ],
+   "amount": "3895.01",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0203",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0005"
+   ],
+   "right": [
+    "bank:BK00025"
+   ],
+   "amount": "83.04",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0204",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00171"
+   ],
+   "amount": "-8.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w10_mizu-0205",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:hanabi|2025-11-15|USD"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:hanabi|2025-11-15|USD"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w10_mizu-0206",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0706"
+   ],
+   "right": [
+    "bank:BK00118"
+   ],
+   "amount": "1219.92",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0207",
+   "leg": "cash",
+   "type": "customs",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00160"
+   ],
+   "pivot": [
+    "bank:BK00160"
+   ],
+   "amount": "-122.11",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0208",
+   "leg": "cash",
+   "type": "family_member_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0633"
+   ],
+   "right": [
+    "bank:BK00011"
+   ],
+   "pivot": [
+    "bank:BK00011"
+   ],
+   "amount": "537.18",
+   "why": "only a surname and an amount"
+  },
+  {
+   "id": "w10_mizu-0209",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0714"
+   ],
+   "right": [
+    "bank:BK00113"
+   ],
+   "amount": "-77.80",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w10_mizu-0210",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0705"
+   ],
+   "right": [
+    "bank:BK00097"
+   ],
+   "amount": "-148.95",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w10_mizu-0211",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0734"
+   ],
+   "right": [
+    "bank:BK00146"
+   ],
+   "amount": "474.56",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0212",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0029"
+   ],
+   "right": [
+    "bank:BK00155"
+   ],
+   "amount": "193.20",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0213",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0684"
+   ],
+   "right": [
+    "bank:BK00073"
+   ],
+   "amount": "1046.36",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0214",
+   "leg": "cash",
+   "type": "cash_deposit_takings",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00002"
+   ],
+   "pivot": [
+    "bank:BK00002"
+   ],
+   "amount": "2400.00",
+   "why": "no document of this amount"
+  },
+  {
+   "id": "w10_mizu-0215",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0685"
+   ],
+   "right": [
+    "bank:BK00093"
+   ],
+   "amount": "3052.03",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0216",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0720"
+   ],
+   "right": [
+    "bank:BK00125"
+   ],
+   "amount": "1329.38",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0217",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0030"
+   ],
+   "right": [
+    "bank:BK00161"
+   ],
+   "amount": "278.67",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0218",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0670"
+   ],
+   "right": [
+    "bank:BK00068"
+   ],
+   "amount": "1889.56",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w10_mizu-0219",
+   "leg": "cash",
+   "type": "same_amount_again_no_number",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "bank:BK00162"
+   ],
+   "pivot": [
+    "bank:BK00162"
+   ],
+   "amount": "474.56",
+   "why": "double payment or prepayment of the next order?"
+  },
+  {
+   "id": "w10_mizu-0220",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0703"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0703"
+   ],
+   "amount": "2450.84",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w10_mizu-0221",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0657"
+   ],
+   "right": [
+    "bank:BK00044"
+   ],
+   "amount": "1453.36",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w10_mizu-0222",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0688"
+   ],
+   "right": [
+    "bank:BK00091"
+   ],
+   "amount": "1912.10",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0223",
+   "leg": "cash",
+   "type": "supplier_rebate",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00156"
+   ],
+   "pivot": [
+    "bank:BK00156"
+   ],
+   "amount": "237.11",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0224",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0669"
+   ],
+   "right": [
+    "bank:BK00064"
+   ],
+   "amount": "3527.40",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0225",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0673"
+   ],
+   "right": [
+    "bank:BK00077"
+   ],
+   "amount": "2709.51",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w10_mizu-0226",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0708"
+   ],
+   "right": [
+    "bank:BK00120"
+   ],
+   "amount": "2417.02",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0227",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0025"
+   ],
+   "right": [
+    "bank:BK00131"
+   ],
+   "amount": "29.59",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0228",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00089"
+   ],
+   "amount": "-8.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w10_mizu-0229",
+   "leg": "cash",
+   "type": "digits_transposed_in_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0733"
+   ],
+   "right": [
+    "bank:BK00149"
+   ],
+   "pivot": [
+    "bank:BK00149"
+   ],
+   "amount": "1676.35",
+   "why": "two digits of the amount swapped; short, no reason given"
+  },
+  {
+   "id": "w10_mizu-0230",
+   "leg": "cash",
+   "type": "payout_in_two_bank_lines",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0004"
+   ],
+   "right": [
+    "bank:BK00014",
+    "bank:BK00016"
+   ],
+   "amount": "62.70",
+   "why": "both name the payout and make it"
+  },
+  {
+   "id": "w10_mizu-0231",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00052"
+   ],
+   "amount": "-8.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w10_mizu-0232",
+   "leg": "cash",
+   "type": "text_in_greek",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0747"
+   ],
+   "right": [
+    "bank:BK00164"
+   ],
+   "amount": "429.40",
+   "why": "number, payer in Latin letters and amount"
+  },
+  {
+   "id": "w10_mizu-0233",
+   "leg": "cash",
+   "type": "freight",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00121"
+   ],
+   "pivot": [
+    "bank:BK00121"
+   ],
+   "amount": "-1830.05",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0234",
+   "leg": "cash",
+   "type": "credit_note_netted_named",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0741",
+    "invoice:MZ-0743"
+   ],
+   "right": [
+    "bank:BK00165"
+   ],
+   "amount": "1038.07",
+   "why": "both numbers, payer, the difference ties"
+  },
+  {
+   "id": "w10_mizu-0235",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00119"
+   ],
+   "pivot": [
+    "bank:BK00119"
+   ],
+   "amount": "-928.34",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0236",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0015"
+   ],
+   "right": [
+    "bank:BK00076"
+   ],
+   "amount": "248.29",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0237",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0634"
+   ],
+   "right": [
+    "bank:BK00012"
+   ],
+   "amount": "3630.13",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0238",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:hanabi|2025-11-14|USD"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:hanabi|2025-11-14|USD"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w10_mizu-0239",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0736"
+   ],
+   "right": [
+    "bank:BK00154"
+   ],
+   "amount": "376.06",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w10_mizu-0240",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:hanabi|2025-11-17|USD"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:hanabi|2025-11-17|USD"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w10_mizu-0241",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00013"
+   ],
+   "amount": "-8.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w10_mizu-0242",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0749"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0749"
+   ],
+   "amount": "640.65",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w10_mizu-0243",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0011"
+   ],
+   "right": [
+    "bank:BK00057"
+   ],
+   "amount": "265.73",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0244",
+   "leg": "cash",
+   "type": "retainer_then_balance",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0666"
+   ],
+   "right": [
+    "bank:BK00018",
+    "bank:BK00055"
+   ],
+   "amount": "2722.25",
+   "why": "the balance quotes the invoice, the retainer and its day; together they tie"
+  },
+  {
+   "id": "w10_mizu-0245",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0636"
+   ],
+   "right": [
+    "bank:BK00022"
+   ],
+   "amount": "3007.52",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w10_mizu-0246",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0676"
+   ],
+   "right": [
+    "bank:BK00088"
+   ],
+   "amount": "3827.59",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0247",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0035"
+   ],
+   "right": [
+    "bank:BK00176"
+   ],
+   "amount": "395.54",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0248",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0710"
+   ],
+   "right": [
+    "bank:BK00128"
+   ],
+   "amount": "3100.56",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0249",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0672"
+   ],
+   "right": [
+    "bank:BK00070"
+   ],
+   "amount": "895.11",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w10_mizu-0250",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0637"
+   ],
+   "right": [
+    "bank:BK00019"
+   ],
+   "amount": "743.74",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0251",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0012"
+   ],
+   "right": [
+    "bank:BK00061"
+   ],
+   "amount": "527.18",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0252",
+   "leg": "cash",
+   "type": "credit_note_not_used",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0695"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0695"
+   ],
+   "amount": "-165.70",
+   "why": "not netted, not paid out"
+  },
+  {
+   "id": "w10_mizu-0253",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0753"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0753"
+   ],
+   "amount": "1995.52",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w10_mizu-0254",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0680"
+   ],
+   "right": [
+    "bank:BK00087"
+   ],
+   "amount": "1135.95",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w10_mizu-0255",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0707"
+   ],
+   "right": [
+    "bank:BK00110"
+   ],
+   "amount": "2087.45",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0256",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0700"
+   ],
+   "right": [
+    "bank:BK00108"
+   ],
+   "amount": "2551.61",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0257",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00082",
+    "bank:BK00085"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w10_mizu-0258",
+   "leg": "cash",
+   "type": "old_number_quoted_again",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0725"
+   ],
+   "right": [
+    "bank:BK00140"
+   ],
+   "pivot": [
+    "bank:BK00140"
+   ],
+   "amount": "644.29",
+   "why": "amount of the new invoice, number of the paid one"
+  },
+  {
+   "id": "w10_mizu-0259",
+   "leg": "cash",
+   "type": "two_payments_do_not_make_it",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0674"
+   ],
+   "right": [
+    "bank:BK00067",
+    "bank:BK00078"
+   ],
+   "pivot": [
+    "bank:BK00067",
+    "bank:BK00078"
+   ],
+   "amount": "3449.63",
+   "why": "two payments that do not make the invoice and do not say why"
+  },
+  {
+   "id": "w10_mizu-0260",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00084"
+   ],
+   "amount": "1046.36",
+   "why": "the same number, payer and amount a second time"
+  },
+  {
+   "id": "w10_mizu-0261",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0631"
+   ],
+   "right": [
+    "bank:BK00009"
+   ],
+   "pivot": [
+    "bank:BK00009"
+   ],
+   "amount": "3423.31",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w10_mizu-0262",
+   "leg": "cash",
+   "type": "overpaid",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0678"
+   ],
+   "right": [
+    "bank:BK00075"
+   ],
+   "pivot": [
+    "bank:BK00075"
+   ],
+   "amount": "667.37",
+   "why": "more than the invoice, reason unknown"
+  },
+  {
+   "id": "w10_mizu-0263",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:hanabi|2025-10-30|USD",
+    "ad:hanabi|2025-10-31|USD",
+    "ad:hanabi|2025-11-01|USD",
+    "ad:hanabi|2025-11-02|USD",
+    "ad:hanabi|2025-11-03|USD",
+    "ad:hanabi|2025-11-04|USD",
+    "ad:hanabi|2025-11-05|USD"
+   ],
+   "right": [
+    "bank:BK00030"
+   ],
+   "amount": "-523.78",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w10_mizu-0264",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0654"
+   ],
+   "right": [
+    "bank:BK00034"
+   ],
+   "amount": "2676.26",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w10_mizu-0265",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00159"
+   ],
+   "amount": "-6.50",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w10_mizu-0266",
+   "leg": "cash",
+   "type": "unknown_payer_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0653"
+   ],
+   "right": [
+    "bank:BK00037"
+   ],
+   "pivot": [
+    "bank:BK00037"
+   ],
+   "amount": "763.66",
+   "why": "a stranger and an amount"
+  },
+  {
+   "id": "w10_mizu-0267",
+   "leg": "cash",
+   "type": "family_member_names_customer",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0704"
+   ],
+   "right": [
+    "bank:BK00105"
+   ],
+   "amount": "793.69",
+   "why": "names the customer in full, amount to the cent, his only invoice"
+  },
+  {
+   "id": "w10_mizu-0268",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0632"
+   ],
+   "right": [
+    "bank:BK00005"
+   ],
+   "amount": "3095.44",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0269",
+   "leg": "cash",
+   "type": "paid_again_after_recall",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0647"
+   ],
+   "right": [
+    "bank:BK00036"
+   ],
+   "amount": "1720.14",
+   "why": "number, payer and amount; the first payment had gone back"
+  },
+  {
+   "id": "w10_mizu-0270",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0730"
+   ],
+   "right": [
+    "bank:BK00142"
+   ],
+   "amount": "358.52",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0271",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0644"
+   ],
+   "right": [
+    "bank:BK00024"
+   ],
+   "amount": "1402.16",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0272",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0023"
+   ],
+   "right": [
+    "bank:BK00123"
+   ],
+   "amount": "629.19",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0273",
+   "leg": "cash",
+   "type": "invoice_of_recalled_payment",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0687"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0687"
+   ],
+   "amount": "1360.37",
+   "why": "the money went back"
+  },
+  {
+   "id": "w10_mizu-0274",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0022"
+   ],
+   "right": [
+    "bank:BK00116"
+   ],
+   "amount": "570.32",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0275",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0692",
+    "invoice:MZ-0696"
+   ],
+   "right": [
+    "bank:BK00090"
+   ],
+   "pivot": [
+    "bank:BK00090"
+   ],
+   "amount": "846.74",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w10_mizu-0276",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0001"
+   ],
+   "right": [
+    "bank:BK00003"
+   ],
+   "amount": "621.68",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0277",
+   "leg": "cash",
+   "type": "split_over_weekend",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0661"
+   ],
+   "right": [
+    "bank:BK00046",
+    "bank:BK00049"
+   ],
+   "amount": "1515.70",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w10_mizu-0278",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0667"
+   ],
+   "right": [
+    "bank:BK00060"
+   ],
+   "amount": "1892.45",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0279",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0742"
+   ],
+   "right": [
+    "bank:BK00166"
+   ],
+   "amount": "1211.97",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0280",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0031"
+   ],
+   "right": [
+    "bank:BK00169"
+   ],
+   "amount": "448.11",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0281",
+   "leg": "cash",
+   "type": "unlisted_charge_deducted",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0745"
+   ],
+   "right": [
+    "bank:BK00163"
+   ],
+   "pivot": [
+    "bank:BK00163"
+   ],
+   "amount": "916.19",
+   "why": "short by something nobody agreed"
+  },
+  {
+   "id": "w10_mizu-0282",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0658"
+   ],
+   "right": [
+    "bank:BK00053"
+   ],
+   "amount": "121.59",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0283",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0732"
+   ],
+   "right": [
+    "bank:BK00150"
+   ],
+   "amount": "537.79",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0284",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0701"
+   ],
+   "right": [
+    "bank:BK00106"
+   ],
+   "amount": "762.50",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0285",
+   "leg": "cash",
+   "type": "freight",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00015"
+   ],
+   "pivot": [
+    "bank:BK00015"
+   ],
+   "amount": "-747.53",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0286",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0006"
+   ],
+   "right": [
+    "bank:BK00032"
+   ],
+   "amount": "505.70",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0287",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0740"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0740"
+   ],
+   "amount": "468.64",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w10_mizu-0288",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:hanabi|2025-11-16|USD"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:hanabi|2025-11-16|USD"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w10_mizu-0289",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00023",
+    "bank:BK00027"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w10_mizu-0290",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0027"
+   ],
+   "right": [
+    "bank:BK00141"
+   ],
+   "amount": "62.58",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0291",
+   "leg": "cash",
+   "type": "booked_again_by_bank",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0735"
+   ],
+   "right": [
+    "bank:BK00152"
+   ],
+   "amount": "2687.03",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0292",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0702"
+   ],
+   "right": [
+    "bank:BK00102"
+   ],
+   "amount": "3580.45",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0293",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:hanabi|2025-11-06|USD",
+    "ad:hanabi|2025-11-07|USD",
+    "ad:hanabi|2025-11-08|USD",
+    "ad:hanabi|2025-11-09|USD",
+    "ad:hanabi|2025-11-10|USD",
+    "ad:hanabi|2025-11-11|USD",
+    "ad:hanabi|2025-11-12|USD"
+   ],
+   "right": [
+    "bank:BK00039"
+   ],
+   "amount": "-452.66",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w10_mizu-0294",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0019"
+   ],
+   "right": [
+    "bank:BK00104"
+   ],
+   "amount": "145.16",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0295",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0727"
+   ],
+   "right": [
+    "bank:BK00144"
+   ],
+   "amount": "696.92",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w10_mizu-0296",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0716"
+   ],
+   "right": [
+    "bank:BK00117"
+   ],
+   "amount": "746.59",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0297",
+   "leg": "cash",
+   "type": "freight",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00179"
+   ],
+   "pivot": [
+    "bank:BK00179"
+   ],
+   "amount": "-1445.21",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0298",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0719"
+   ],
+   "right": [
+    "bank:BK00133"
+   ],
+   "amount": "1201.78",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0299",
+   "leg": "cash",
+   "type": "prepayment_quotes_order",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0679"
+   ],
+   "right": [
+    "bank:BK00059"
+   ],
+   "amount": "824.74",
+   "why": "order number, payer and amount; invoiced after the money came"
+  },
+  {
+   "id": "w10_mizu-0300",
+   "leg": "cash",
+   "type": "two_equal_invoices_one_payment",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0641",
+    "invoice:MZ-0649"
+   ],
+   "right": [
+    "bank:BK00031"
+   ],
+   "pivot": [
+    "bank:BK00031"
+   ],
+   "amount": "656.77",
+   "why": "two equal open invoices, no number"
+  },
+  {
+   "id": "w10_mizu-0301",
+   "leg": "cash",
+   "type": "invoice_cancelled_by_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0635",
+    "invoice:MZ-0646"
+   ],
+   "right": [],
+   "amount": "0.00",
+   "why": "same customer, order and amount"
+  },
+  {
+   "id": "w10_mizu-0302",
+   "leg": "cash",
+   "type": "listed_charge_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0718"
+   ],
+   "right": [
+    "bank:BK00126"
+   ],
+   "pivot": [
+    "bank:BK00126"
+   ],
+   "amount": "2408.36",
+   "why": "short by a listed charge, but names no invoice"
+  },
+  {
+   "id": "w10_mizu-0303",
+   "leg": "cash",
+   "type": "customs",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00041"
+   ],
+   "pivot": [
+    "bank:BK00041"
+   ],
+   "amount": "-162.98",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0304",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0002"
+   ],
+   "right": [
+    "bank:BK00006"
+   ],
+   "amount": "128.89",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0305",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:hanabi|2025-10-09|USD",
+    "ad:hanabi|2025-10-10|USD",
+    "ad:hanabi|2025-10-11|USD",
+    "ad:hanabi|2025-10-12|USD",
+    "ad:hanabi|2025-10-13|USD",
+    "ad:hanabi|2025-10-14|USD",
+    "ad:hanabi|2025-10-15|USD"
+   ],
+   "right": [
+    "bank:BK00004"
+   ],
+   "amount": "-440.64",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w10_mizu-0306",
+   "leg": "cash",
+   "type": "payer_in_katakana_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0698"
+   ],
+   "right": [
+    "bank:BK00100"
+   ],
+   "amount": "834.37",
+   "why": "number and amount; the name is in a script the books do not use"
+  },
+  {
+   "id": "w10_mizu-0307",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0686"
+   ],
+   "right": [
+    "bank:BK00099"
+   ],
+   "amount": "142.30",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0308",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:hanabi|2025-11-13|USD"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:hanabi|2025-11-13|USD"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w10_mizu-0309",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0665"
+   ],
+   "right": [
+    "bank:BK00050"
+   ],
+   "amount": "529.44",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w10_mizu-0310",
+   "leg": "cash",
+   "type": "family_member_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0712"
+   ],
+   "right": [
+    "bank:BK00114"
+   ],
+   "amount": "431.43",
+   "why": "number and amount"
+  },
+  {
+   "id": "w10_mizu-0311",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00001"
+   ],
+   "pivot": [
+    "bank:BK00001"
+   ],
+   "amount": "-914.73",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0312",
+   "leg": "cash",
+   "type": "invoice_of_card_order",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0751"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0751"
+   ],
+   "amount": "101.49",
+   "why": "nobody paid it at the bank"
+  },
+  {
+   "id": "w10_mizu-0313",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0709"
+   ],
+   "right": [
+    "bank:BK00112"
+   ],
+   "amount": "498.30",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0314",
+   "leg": "cash",
+   "type": "listed_charge_too_large_a_share",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0655"
+   ],
+   "right": [
+    "bank:BK00048"
+   ],
+   "pivot": [
+    "bank:BK00048"
+   ],
+   "amount": "276.40",
+   "why": "a listed charge, but more than a twentieth of the invoice"
+  },
+  {
+   "id": "w10_mizu-0315",
+   "leg": "cash",
+   "type": "payer_in_katakana_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0660"
+   ],
+   "right": [
+    "bank:BK00047"
+   ],
+   "amount": "892.24",
+   "why": "number and amount; the name is in a script the books do not use"
+  },
+  {
+   "id": "w10_mizu-0316",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:hanabi|2025-11-18|USD"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:hanabi|2025-11-18|USD"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w10_mizu-0317",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0013"
+   ],
+   "right": [
+    "bank:BK00066"
+   ],
+   "amount": "517.91",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0318",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0009"
+   ],
+   "right": [
+    "bank:BK00051"
+   ],
+   "amount": "134.58",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0319",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0651"
+   ],
+   "right": [
+    "bank:BK00029"
+   ],
+   "amount": "600.63",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0320",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0671"
+   ],
+   "right": [
+    "bank:BK00062"
+   ],
+   "pivot": [
+    "bank:BK00062"
+   ],
+   "amount": "1601.52",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w10_mizu-0321",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:hanabi|2025-10-16|USD",
+    "ad:hanabi|2025-10-17|USD",
+    "ad:hanabi|2025-10-18|USD",
+    "ad:hanabi|2025-10-19|USD",
+    "ad:hanabi|2025-10-20|USD",
+    "ad:hanabi|2025-10-21|USD",
+    "ad:hanabi|2025-10-22|USD"
+   ],
+   "right": [
+    "bank:BK00010"
+   ],
+   "amount": "-411.07",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w10_mizu-0322",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0737",
+    "invoice:MZ-0739"
+   ],
+   "right": [
+    "bank:BK00158"
+   ],
+   "amount": "1570.30",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w10_mizu-0323",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0711",
+    "invoice:MZ-0713"
+   ],
+   "right": [
+    "bank:BK00115"
+   ],
+   "pivot": [
+    "bank:BK00115"
+   ],
+   "amount": "726.14",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w10_mizu-0324",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0689"
+   ],
+   "right": [
+    "bank:BK00080"
+   ],
+   "amount": "216.02",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0325",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00135",
+    "bank:BK00139"
+   ],
+   "amount": "0.00",
+   "why": "same name and amount, the bank says that it corrects the day"
+  },
+  {
+   "id": "w10_mizu-0326",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0691",
+    "invoice:MZ-0693",
+    "invoice:MZ-0697"
+   ],
+   "right": [
+    "bank:BK00096"
+   ],
+   "amount": "3057.25",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w10_mizu-0327",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0017"
+   ],
+   "right": [
+    "bank:BK00095"
+   ],
+   "amount": "106.06",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0328",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00147",
+    "bank:BK00148"
+   ],
+   "amount": "0.00",
+   "why": "ten times the amount, taken back by the bank"
+  },
+  {
+   "id": "w10_mizu-0329",
+   "leg": "cash",
+   "type": "customs",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00040"
+   ],
+   "pivot": [
+    "bank:BK00040"
+   ],
+   "amount": "-788.27",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0330",
+   "leg": "cash",
+   "type": "payout_not_in_bank_export",
+   "expect": "open",
+   "left": [
+    "payout:PO-0021"
+   ],
+   "right": [],
+   "pivot": [
+    "payout:PO-0021"
+   ],
+   "amount": "459.97",
+   "why": "the day is missing in the bank export"
+  },
+  {
+   "id": "w10_mizu-0331",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0008"
+   ],
+   "right": [
+    "bank:BK00045"
+   ],
+   "amount": "254.94",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0332",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0746"
+   ],
+   "right": [
+    "bank:BK00170",
+    "bank:BK00167"
+   ],
+   "pivot": [
+    "bank:BK00170",
+    "bank:BK00167"
+   ],
+   "amount": "783.02",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w10_mizu-0333",
+   "leg": "cash",
+   "type": "number_of_another_customer",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0648"
+   ],
+   "right": [
+    "bank:BK00033"
+   ],
+   "pivot": [
+    "bank:BK00033"
+   ],
+   "amount": "860.67",
+   "why": "quotes another customer's invoice, amount of his own"
+  },
+  {
+   "id": "w10_mizu-0334",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0032"
+   ],
+   "right": [
+    "bank:BK00168"
+   ],
+   "amount": "219.16",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0335",
+   "leg": "cash",
+   "type": "one_payment_all_open_no_number",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0662",
+    "invoice:MZ-0663",
+    "invoice:MZ-0668"
+   ],
+   "right": [
+    "bank:BK00056"
+   ],
+   "amount": "2920.47",
+   "why": "payer, and the sum of everything he owes to the cent"
+  },
+  {
+   "id": "w10_mizu-0336",
+   "leg": "cash",
+   "type": "one_payment_two_combinations",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0640",
+    "invoice:MZ-0642",
+    "invoice:MZ-0643",
+    "invoice:MZ-0645"
+   ],
+   "right": [
+    "bank:BK00026"
+   ],
+   "pivot": [
+    "bank:BK00026"
+   ],
+   "amount": "1199.87",
+   "why": "two pairs of invoices make the same sum"
+  },
+  {
+   "id": "w10_mizu-0337",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0026"
+   ],
+   "right": [
+    "bank:BK00134"
+   ],
+   "amount": "202.27",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0338",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0010"
+   ],
+   "right": [
+    "bank:BK00058"
+   ],
+   "amount": "975.13",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0339",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0028"
+   ],
+   "right": [
+    "bank:BK00153"
+   ],
+   "amount": "297.18",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0340",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0721"
+   ],
+   "right": [
+    "bank:BK00124"
+   ],
+   "amount": "449.75",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w10_mizu-0341",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0018"
+   ],
+   "right": [
+    "bank:BK00094"
+   ],
+   "amount": "136.70",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0342",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0729"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0729"
+   ],
+   "amount": "2733.94",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w10_mizu-0343",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0036"
+   ],
+   "right": [
+    "bank:BK00178"
+   ],
+   "amount": "294.00",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0344",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0024"
+   ],
+   "right": [
+    "bank:BK00132"
+   ],
+   "amount": "266.00",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0345",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0683"
+   ],
+   "right": [
+    "bank:BK00079"
+   ],
+   "amount": "744.74",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0346",
+   "leg": "cash",
+   "type": "text_in_greek",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0699"
+   ],
+   "right": [
+    "bank:BK00092"
+   ],
+   "amount": "525.08",
+   "why": "number, payer in Latin letters and amount"
+  },
+  {
+   "id": "w10_mizu-0347",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0652"
+   ],
+   "right": [
+    "bank:BK00042"
+   ],
+   "amount": "2621.37",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w10_mizu-0348",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0034"
+   ],
+   "right": [
+    "bank:BK00174"
+   ],
+   "amount": "359.75",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0349",
+   "leg": "cash",
+   "type": "bank_correction_of_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0656"
+   ],
+   "right": [
+    "bank:BK00035",
+    "bank:BK00038"
+   ],
+   "amount": "1892.01",
+   "why": "the bank corrects its own booking, both quote the invoice, together they tie"
+  },
+  {
+   "id": "w10_mizu-0350",
+   "leg": "cash",
+   "type": "paid_in_two_parts",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0690"
+   ],
+   "right": [
+    "bank:BK00081",
+    "bank:BK00103"
+   ],
+   "amount": "3522.38",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w10_mizu-0351",
+   "leg": "cash",
+   "type": "supplier_rebate",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00111"
+   ],
+   "pivot": [
+    "bank:BK00111"
+   ],
+   "amount": "212.50",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0352",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00086"
+   ],
+   "pivot": [
+    "bank:BK00086"
+   ],
+   "amount": "-918.76",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0353",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0664"
+   ],
+   "right": [
+    "bank:BK00063"
+   ],
+   "amount": "1086.36",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0354",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0750"
+   ],
+   "right": [
+    "bank:BK00177"
+   ],
+   "amount": "3404.96",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0355",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00157"
+   ],
+   "amount": "-6.50",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w10_mizu-0356",
+   "leg": "cash",
+   "type": "payer_in_katakana_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0675"
+   ],
+   "right": [
+    "bank:BK00071"
+   ],
+   "pivot": [
+    "bank:BK00071"
+   ],
+   "amount": "442.31",
+   "why": "a name in another script and an amount"
+  },
+  {
+   "id": "w10_mizu-0357",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0722"
+   ],
+   "right": [
+    "bank:BK00127"
+   ],
+   "amount": "211.96",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w10_mizu-0358",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0639"
+   ],
+   "right": [
+    "bank:BK00020"
+   ],
+   "amount": "2239.76",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0359",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0744"
+   ],
+   "right": [
+    "bank:BK00173"
+   ],
+   "amount": "3623.01",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0360",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0038"
+   ],
+   "right": [
+    "bank:BK00181"
+   ],
+   "amount": "99.12",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0361",
+   "leg": "cash",
+   "type": "number_not_in_the_files",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00098"
+   ],
+   "pivot": [
+    "bank:BK00098"
+   ],
+   "amount": "666.58",
+   "why": "names a document that is not in the data; the payer has none here"
+  },
+  {
+   "id": "w10_mizu-0362",
+   "leg": "cash",
+   "type": "supplier_rebate",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:BK00065"
+   ],
+   "pivot": [
+    "bank:BK00065"
+   ],
+   "amount": "134.95",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w10_mizu-0363",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0007"
+   ],
+   "right": [
+    "bank:BK00043"
+   ],
+   "amount": "115.92",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0364",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0715"
+   ],
+   "right": [
+    "bank:BK00122"
+   ],
+   "amount": "489.29",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0365",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0748"
+   ],
+   "right": [
+    "bank:BK00175"
+   ],
+   "amount": "1227.93",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0366",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0723"
+   ],
+   "right": [
+    "bank:BK00137"
+   ],
+   "amount": "2919.80",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w10_mizu-0367",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0752"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0752"
+   ],
+   "amount": "321.19",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w10_mizu-0368",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0682"
+   ],
+   "right": [
+    "bank:BK00069"
+   ],
+   "amount": "2029.33",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w10_mizu-0369",
+   "leg": "cash",
+   "type": "ads_week_fx",
+   "expect": "auto",
+   "left": [
+    "ad:hanabi|2025-10-23|USD",
+    "ad:hanabi|2025-10-24|USD",
+    "ad:hanabi|2025-10-25|USD",
+    "ad:hanabi|2025-10-26|USD",
+    "ad:hanabi|2025-10-27|USD",
+    "ad:hanabi|2025-10-28|USD",
+    "ad:hanabi|2025-10-29|USD"
+   ],
+   "right": [
+    "bank:BK00017"
+   ],
+   "amount": "-493.01",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w10_mizu-0370",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00130"
+   ],
+   "amount": "-8.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w10_mizu-0371",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0014"
+   ],
+   "right": [
+    "bank:BK00072"
+   ],
+   "amount": "270.72",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0372",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0726"
+   ],
+   "right": [
+    "bank:BK00151"
+   ],
+   "amount": "3324.46",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w10_mizu-0373",
+   "leg": "cash",
+   "type": "cash_deposit_amount_only",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0728"
+   ],
+   "right": [
+    "bank:BK00136"
+   ],
+   "pivot": [
+    "bank:BK00136"
+   ],
+   "amount": "361.31",
+   "why": "an amount alone is never enough"
+  },
+  {
+   "id": "w10_mizu-0374",
+   "leg": "cash",
+   "type": "cash_deposit_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0650"
+   ],
+   "right": [
+    "bank:BK00021"
+   ],
+   "amount": "296.81",
+   "why": "number and amount on the slip"
+  },
+  {
+   "id": "w10_mizu-0375",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0033"
+   ],
+   "right": [
+    "bank:BK00172"
+   ],
+   "amount": "382.13",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0376",
+   "leg": "cash",
+   "type": "listed_charge_foreign_payer",
+   "expect": "ask",
+   "left": [
+    "invoice:MZ-0717"
+   ],
+   "right": [
+    "bank:BK00129"
+   ],
+   "pivot": [
+    "bank:BK00129"
+   ],
+   "amount": "1095.06",
+   "why": "short by a listed charge, but not from the customer"
+  },
+  {
+   "id": "w10_mizu-0377",
+   "leg": "cash",
+   "type": "duplicate_payment_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:BK00101"
+   ],
+   "amount": "-1046.36",
+   "why": "sent back to the same payer, quotes the invoice"
+  },
+  {
+   "id": "w10_mizu-0378",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0694"
+   ],
+   "right": [
+    "bank:BK00107"
+   ],
+   "amount": "1885.40",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w10_mizu-0379",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0020"
+   ],
+   "right": [
+    "bank:BK00109"
+   ],
+   "amount": "79.45",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0380",
+   "leg": "cash",
+   "type": "payer_and_amount_own_reference",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0731"
+   ],
+   "right": [
+    "bank:BK00143"
+   ],
+   "amount": "382.70",
+   "why": "payer and amount to the cent, his only open invoice; the number is the payer's own and no document has it"
+  },
+  {
+   "id": "w10_mizu-0381",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0016"
+   ],
+   "right": [
+    "bank:BK00083"
+   ],
+   "amount": "78.70",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w10_mizu-0382",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:hanabi|2025-11-19|USD"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:hanabi|2025-11-19|USD"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w10_mizu-0383",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0724"
+   ],
+   "right": [
+    "bank:BK00138"
+   ],
+   "amount": "383.02",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w10_mizu-0384",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:MZ-0681"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:MZ-0681"
+   ],
+   "amount": "2934.34",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w10_mizu-0385",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0638"
+   ],
+   "right": [
+    "bank:BK00028"
+   ],
+   "amount": "1499.55",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w10_mizu-0386",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:MZ-0630"
+   ],
+   "right": [
+    "bank:BK00008"
+   ],
+   "amount": "266.07",
+   "why": "number, payer and amount"
+  }
+ ]
+}

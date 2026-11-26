@@ -1,0 +1,4067 @@
+{
+ "cases": [
+  {
+   "id": "w03_yavir-0001",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1006"
+   ],
+   "right": [
+    "txn:ch_00008"
+   ],
+   "amount": "57.87",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0002",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1036"
+   ],
+   "right": [
+    "txn:ch_00044"
+   ],
+   "amount": "92.26",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0003",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1067"
+   ],
+   "right": [
+    "txn:ch_00075"
+   ],
+   "amount": "137.37",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0004",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1031"
+   ],
+   "right": [
+    "txn:ch_00038"
+   ],
+   "amount": "173.45",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0005",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1077"
+   ],
+   "right": [
+    "txn:ch_00086"
+   ],
+   "amount": "22.88",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0006",
+   "leg": "sales",
+   "type": "charge_differs_from_order",
+   "expect": "ask",
+   "left": [
+    "order:ZAM-1039"
+   ],
+   "right": [
+    "txn:ch_00047"
+   ],
+   "pivot": [
+    "txn:ch_00047"
+   ],
+   "amount": "51.13",
+   "why": "charged more than ordered"
+  },
+  {
+   "id": "w03_yavir-0007",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00003"
+   ],
+   "amount": "169.28",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w03_yavir-0008",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1012"
+   ],
+   "right": [
+    "txn:ch_00014"
+   ],
+   "amount": "70.15",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0009",
+   "leg": "sales",
+   "type": "cancelled_without_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1048"
+   ],
+   "right": [],
+   "amount": "114.89",
+   "why": "cancelled and never charged"
+  },
+  {
+   "id": "w03_yavir-0010",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1074"
+   ],
+   "right": [
+    "txn:ch_00083"
+   ],
+   "amount": "146.24",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0011",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1001"
+   ],
+   "right": [
+    "txn:ch_00001"
+   ],
+   "amount": "66.51",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0012",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0009"
+   ],
+   "right": [
+    "txn:ch_00064"
+   ],
+   "amount": "-152.70",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w03_yavir-0013",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1009"
+   ],
+   "right": [
+    "txn:ch_00011"
+   ],
+   "amount": "51.44",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0014",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1060"
+   ],
+   "right": [
+    "invoice:R-0318"
+   ],
+   "amount": "1521.63",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w03_yavir-0015",
+   "leg": "sales",
+   "type": "duplicate_charge_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00007"
+   ],
+   "amount": "-169.28",
+   "why": "refund of the second charge, no shop refund"
+  },
+  {
+   "id": "w03_yavir-0016",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1064"
+   ],
+   "right": [
+    "txn:ch_00072"
+   ],
+   "amount": "168.92",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0017",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1059"
+   ],
+   "right": [
+    "txn:ch_00067"
+   ],
+   "amount": "137.88",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0018",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1018"
+   ],
+   "right": [
+    "txn:ch_00020"
+   ],
+   "amount": "153.96",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0019",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1041"
+   ],
+   "right": [
+    "txn:ch_00051"
+   ],
+   "amount": "179.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0020",
+   "leg": "sales",
+   "type": "charge_of_unknown_order",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00076"
+   ],
+   "pivot": [
+    "txn:ch_00076"
+   ],
+   "amount": "66.19",
+   "why": "an order that is not in the shop"
+  },
+  {
+   "id": "w03_yavir-0021",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1013"
+   ],
+   "right": [
+    "txn:ch_00015"
+   ],
+   "amount": "29.36",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0022",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1007"
+   ],
+   "right": [
+    "txn:ch_00009"
+   ],
+   "amount": "151.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0023",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1043"
+   ],
+   "right": [
+    "txn:ch_00053"
+   ],
+   "amount": "32.66",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0024",
+   "leg": "sales",
+   "type": "cancelled_but_charged",
+   "expect": "ask",
+   "left": [
+    "order:ZAM-1033"
+   ],
+   "right": [
+    "txn:ch_00041"
+   ],
+   "pivot": [
+    "txn:ch_00041"
+   ],
+   "amount": "155.04",
+   "why": "cancelled in the shop, charged by the processor, not refunded"
+  },
+  {
+   "id": "w03_yavir-0025",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1058"
+   ],
+   "right": [
+    "txn:ch_00066"
+   ],
+   "amount": "120.45",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0026",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1027"
+   ],
+   "right": [
+    "txn:ch_00032"
+   ],
+   "amount": "161.04",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0027",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1056"
+   ],
+   "right": [
+    "txn:ch_00063"
+   ],
+   "amount": "138.06",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0028",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1038"
+   ],
+   "right": [
+    "txn:ch_00046"
+   ],
+   "amount": "120.20",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0029",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1026"
+   ],
+   "right": [
+    "txn:ch_00030"
+   ],
+   "amount": "132.84",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0030",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1046"
+   ],
+   "right": [
+    "txn:ch_00055"
+   ],
+   "amount": "140.85",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0031",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1042"
+   ],
+   "right": [
+    "txn:ch_00052"
+   ],
+   "amount": "131.68",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0032",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1076"
+   ],
+   "right": [
+    "txn:ch_00085"
+   ],
+   "amount": "176.32",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0033",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1047"
+   ],
+   "right": [
+    "txn:ch_00056"
+   ],
+   "amount": "137.17",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0034",
+   "leg": "sales",
+   "type": "processor_refund_shop_does_not_know",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00036"
+   ],
+   "pivot": [
+    "txn:ch_00036"
+   ],
+   "amount": "-66.42",
+   "why": "no refund in the shop"
+  },
+  {
+   "id": "w03_yavir-0035",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1078"
+   ],
+   "right": [
+    "txn:ch_00087"
+   ],
+   "amount": "22.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0036",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1023"
+   ],
+   "right": [
+    "txn:ch_00026"
+   ],
+   "amount": "101.59",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w03_yavir-0037",
+   "leg": "sales",
+   "type": "two_equal_refunds",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0005",
+    "shop_refund:RF-0006"
+   ],
+   "right": [
+    "txn:ch_00049",
+    "txn:ch_00050"
+   ],
+   "pivot": [
+    "txn:ch_00049",
+    "txn:ch_00050"
+   ],
+   "amount": "-71.06",
+   "why": "two equal refunds of one order on one day"
+  },
+  {
+   "id": "w03_yavir-0038",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1044"
+   ],
+   "right": [
+    "txn:ch_00054"
+   ],
+   "amount": "155.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0039",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1014"
+   ],
+   "right": [
+    "invoice:R-0225"
+   ],
+   "amount": "635.81",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w03_yavir-0040",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1070"
+   ],
+   "right": [
+    "txn:ch_00079"
+   ],
+   "amount": "95.84",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0041",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1062"
+   ],
+   "right": [
+    "txn:ch_00070"
+   ],
+   "amount": "24.16",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0042",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1008"
+   ],
+   "right": [
+    "txn:ch_00010"
+   ],
+   "amount": "109.82",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0043",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1054"
+   ],
+   "right": [
+    "invoice:R-0295"
+   ],
+   "amount": "309.65",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w03_yavir-0044",
+   "leg": "sales",
+   "type": "refund_partial_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0001"
+   ],
+   "right": [
+    "txn:ch_00021"
+   ],
+   "amount": "-28.29",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w03_yavir-0045",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1021"
+   ],
+   "right": [
+    "txn:ch_00024"
+   ],
+   "amount": "109.76",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0046",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1049"
+   ],
+   "right": [
+    "txn:ch_00057"
+   ],
+   "amount": "35.06",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0047",
+   "leg": "sales",
+   "type": "refund_larger_than_order",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0003"
+   ],
+   "right": [
+    "txn:ch_00031"
+   ],
+   "pivot": [
+    "txn:ch_00031"
+   ],
+   "amount": "-153.81",
+   "why": "the processor returned more than the shop and the order say"
+  },
+  {
+   "id": "w03_yavir-0048",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00033"
+   ],
+   "amount": "161.04",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w03_yavir-0049",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1053"
+   ],
+   "right": [
+    "txn:ch_00060"
+   ],
+   "amount": "81.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0050",
+   "leg": "sales",
+   "type": "invoice_of_card_order",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "invoice:R-0281"
+   ],
+   "pivot": [
+    "invoice:R-0281"
+   ],
+   "amount": "137.17",
+   "why": "the order was paid by card; receipt or second claim?"
+  },
+  {
+   "id": "w03_yavir-0051",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1035"
+   ],
+   "right": [
+    "txn:ch_00043"
+   ],
+   "amount": "29.87",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0052",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1051"
+   ],
+   "right": [
+    "txn:ch_00058"
+   ],
+   "amount": "152.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0053",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1024"
+   ],
+   "right": [
+    "txn:ch_00027"
+   ],
+   "amount": "164.26",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w03_yavir-0054",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1011"
+   ],
+   "right": [
+    "txn:ch_00013"
+   ],
+   "amount": "36.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0055",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1057"
+   ],
+   "right": [
+    "txn:ch_00065"
+   ],
+   "amount": "169.92",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0056",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1071"
+   ],
+   "right": [
+    "txn:ch_00080"
+   ],
+   "amount": "37.15",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w03_yavir-0057",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1002"
+   ],
+   "right": [
+    "txn:ch_00002"
+   ],
+   "amount": "169.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0058",
+   "leg": "sales",
+   "type": "order_on_two_invoices",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1050"
+   ],
+   "right": [
+    "invoice:R-0290",
+    "invoice:R-0296"
+   ],
+   "amount": "1309.33",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w03_yavir-0059",
+   "leg": "sales",
+   "type": "order_never_charged",
+   "expect": "open",
+   "left": [
+    "order:ZAM-1034"
+   ],
+   "right": [],
+   "pivot": [
+    "order:ZAM-1034"
+   ],
+   "amount": "108.12",
+   "why": "paid in the shop, no charge anywhere"
+  },
+  {
+   "id": "w03_yavir-0060",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1072"
+   ],
+   "right": [
+    "txn:ch_00081"
+   ],
+   "amount": "142.38",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0061",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1003"
+   ],
+   "right": [
+    "txn:ch_00004"
+   ],
+   "amount": "82.59",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0062",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1028"
+   ],
+   "right": [
+    "txn:ch_00034"
+   ],
+   "amount": "168.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0063",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1025"
+   ],
+   "right": [
+    "txn:ch_00028"
+   ],
+   "amount": "13.24",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0064",
+   "leg": "sales",
+   "type": "two_equal_orders_two_charges",
+   "expect": "ask",
+   "left": [
+    "order:ZAM-1015",
+    "order:ZAM-1016"
+   ],
+   "right": [
+    "txn:ch_00016",
+    "txn:ch_00017"
+   ],
+   "pivot": [
+    "txn:ch_00016",
+    "txn:ch_00017"
+   ],
+   "amount": "47.16",
+   "why": "one customer, two equal orders, charges without number"
+  },
+  {
+   "id": "w03_yavir-0065",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1037"
+   ],
+   "right": [
+    "txn:ch_00045"
+   ],
+   "amount": "142.12",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0066",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1032"
+   ],
+   "right": [
+    "txn:ch_00039"
+   ],
+   "amount": "169.86",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0067",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00029"
+   ],
+   "amount": "-137.14",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w03_yavir-0068",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1004"
+   ],
+   "right": [
+    "txn:ch_00005"
+   ],
+   "amount": "80.82",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0069",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1019"
+   ],
+   "right": [
+    "txn:ch_00022"
+   ],
+   "amount": "147.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0070",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1055"
+   ],
+   "right": [
+    "txn:ch_00062"
+   ],
+   "amount": "87.95",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0071",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1017"
+   ],
+   "right": [
+    "txn:ch_00018",
+    "txn:ch_00019"
+   ],
+   "amount": "93.31",
+   "why": "both charges name the order and make it"
+  },
+  {
+   "id": "w03_yavir-0072",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1022"
+   ],
+   "right": [
+    "txn:ch_00025"
+   ],
+   "amount": "109.92",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0073",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1030"
+   ],
+   "right": [
+    "txn:ch_00037"
+   ],
+   "amount": "141.65",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0074",
+   "leg": "sales",
+   "type": "cancelled_charged_refunded",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1052"
+   ],
+   "right": [
+    "txn:ch_00059"
+   ],
+   "amount": "26.01",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0075",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0004"
+   ],
+   "right": [
+    "txn:ch_00042"
+   ],
+   "amount": "-36.08",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w03_yavir-0076",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1061"
+   ],
+   "right": [
+    "txn:ch_00068"
+   ],
+   "amount": "104.63",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0077",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1073"
+   ],
+   "right": [
+    "txn:ch_00082"
+   ],
+   "amount": "131.82",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0078",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0002"
+   ],
+   "right": [
+    "invoice:R-0235"
+   ],
+   "amount": "-635.81",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w03_yavir-0079",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1040"
+   ],
+   "right": [
+    "txn:ch_00048"
+   ],
+   "amount": "29.16",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0080",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1069"
+   ],
+   "right": [
+    "txn:ch_00078"
+   ],
+   "amount": "112.45",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0081",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1075"
+   ],
+   "right": [
+    "txn:ch_00084"
+   ],
+   "amount": "108.03",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0082",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1045"
+   ],
+   "right": [
+    "invoice:R-0276"
+   ],
+   "amount": "528.89",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w03_yavir-0083",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1010"
+   ],
+   "right": [
+    "txn:ch_00012"
+   ],
+   "amount": "137.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0084",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0010"
+   ],
+   "right": [
+    "invoice:R-0317"
+   ],
+   "amount": "-61.93",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w03_yavir-0085",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1066"
+   ],
+   "right": [
+    "txn:ch_00074"
+   ],
+   "amount": "177.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0086",
+   "leg": "sales",
+   "type": "shop_refund_not_executed",
+   "expect": "open",
+   "left": [
+    "shop_refund:RF-0007"
+   ],
+   "right": [],
+   "pivot": [
+    "shop_refund:RF-0007"
+   ],
+   "amount": "71.89",
+   "why": "the processor has not refunded"
+  },
+  {
+   "id": "w03_yavir-0087",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00040"
+   ],
+   "amount": "137.14",
+   "why": "the dispute was won"
+  },
+  {
+   "id": "w03_yavir-0088",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1020"
+   ],
+   "right": [
+    "txn:ch_00023"
+   ],
+   "amount": "132.01",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0089",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1063"
+   ],
+   "right": [
+    "txn:ch_00071"
+   ],
+   "amount": "100.38",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0090",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0008"
+   ],
+   "right": [
+    "txn:ch_00061"
+   ],
+   "amount": "-26.01",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w03_yavir-0091",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00069"
+   ],
+   "amount": "-87.95",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w03_yavir-0092",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1029"
+   ],
+   "right": [
+    "txn:ch_00035"
+   ],
+   "amount": "160.45",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0093",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1005"
+   ],
+   "right": [
+    "txn:ch_00006"
+   ],
+   "amount": "109.36",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0094",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1065"
+   ],
+   "right": [
+    "txn:ch_00073"
+   ],
+   "amount": "173.88",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0095",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ZAM-1068"
+   ],
+   "right": [
+    "txn:ch_00077"
+   ],
+   "amount": "46.66",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w03_yavir-0096",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00044",
+    "txn:ch_00045"
+   ],
+   "right": [
+    "payout:PO-0009"
+   ],
+   "amount": "229.26",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0097",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00001",
+    "txn:ch_00002",
+    "txn:ch_00003",
+    "txn:ch_00004",
+    "txn:ch_00005",
+    "txn:ch_00006",
+    "txn:ch_00007",
+    "txn:ch_00008",
+    "txn:ch_00009"
+   ],
+   "right": [
+    "payout:PO-0001"
+   ],
+   "amount": "698.43",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0098",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00051",
+    "txn:ch_00054",
+    "txn:ch_00056",
+    "txn:ch_00057"
+   ],
+   "right": [
+    "payout:PO-0011"
+   ],
+   "amount": "496.05",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0099",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00074",
+    "txn:ch_00075",
+    "txn:ch_00076",
+    "txn:ch_00077"
+   ],
+   "right": [
+    "payout:PO-0018"
+   ],
+   "amount": "418.53",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0100",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00014",
+    "txn:ch_00015",
+    "txn:ch_00016",
+    "txn:ch_00017",
+    "txn:ch_00018",
+    "txn:ch_00019"
+   ],
+   "right": [
+    "payout:PO-0003"
+   ],
+   "amount": "234.33",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0101",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00020",
+    "txn:ch_00021",
+    "txn:ch_00022",
+    "txn:ch_00023",
+    "txn:ch_00024",
+    "txn:ch_00025",
+    "txn:ch_00026",
+    "txn:ch_00027",
+    "txn:ch_00028"
+   ],
+   "right": [
+    "payout:PO-0004"
+   ],
+   "amount": "883.40",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0102",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00058",
+    "txn:ch_00059"
+   ],
+   "right": [
+    "payout:PO-0013"
+   ],
+   "amount": "174.75",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0103",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00086"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00086"
+   ],
+   "amount": "22.88",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w03_yavir-0104",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00029",
+    "txn:ch_00030",
+    "txn:ch_00031",
+    "txn:ch_00032",
+    "txn:ch_00033",
+    "txn:ch_00035"
+   ],
+   "right": [
+    "payout:PO-0005"
+   ],
+   "amount": "311.10",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0105",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00087"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00087"
+   ],
+   "amount": "22.14",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w03_yavir-0106",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00041",
+    "txn:ch_00042"
+   ],
+   "right": [
+    "payout:PO-0007"
+   ],
+   "amount": "115.60",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0107",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00078",
+    "txn:ch_00079",
+    "txn:ch_00080",
+    "txn:ch_00081",
+    "txn:ch_00082"
+   ],
+   "right": [
+    "payout:PO-0019"
+   ],
+   "amount": "508.23",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0108",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00069",
+    "txn:ch_00070",
+    "txn:ch_00071",
+    "txn:ch_00072",
+    "txn:ch_00073"
+   ],
+   "right": [
+    "payout:PO-0017"
+   ],
+   "amount": "369.17",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0109",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00083"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00083"
+   ],
+   "amount": "146.24",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w03_yavir-0110",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00034",
+    "txn:ch_00037"
+   ],
+   "right": [
+    "payout:PO-0008"
+   ],
+   "amount": "303.36",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0111",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00010",
+    "txn:ch_00011",
+    "txn:ch_00012",
+    "txn:ch_00013"
+   ],
+   "right": [
+    "payout:PO-0002"
+   ],
+   "amount": "327.05",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0112",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00068"
+   ],
+   "right": [
+    "payout:PO-0016"
+   ],
+   "amount": "102.33",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0113",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00043",
+    "txn:ch_00052",
+    "txn:ch_00053",
+    "txn:ch_00055"
+   ],
+   "right": [
+    "payout:PO-0012"
+   ],
+   "amount": "327.56",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0114",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00085"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00085"
+   ],
+   "amount": "176.32",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w03_yavir-0115",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00084"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00084"
+   ],
+   "amount": "108.03",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w03_yavir-0116",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00066",
+    "txn:ch_00067"
+   ],
+   "right": [
+    "payout:PO-0015"
+   ],
+   "amount": "252.70",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0117",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00036",
+    "txn:ch_00038",
+    "txn:ch_00039",
+    "txn:ch_00040"
+   ],
+   "right": [
+    "payout:PO-0006"
+   ],
+   "amount": "406.62",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0118",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00046",
+    "txn:ch_00047",
+    "txn:ch_00048",
+    "txn:ch_00049",
+    "txn:ch_00050"
+   ],
+   "right": [
+    "payout:PO-0010"
+   ],
+   "amount": "125.03",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0119",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00060",
+    "txn:ch_00061",
+    "txn:ch_00062",
+    "txn:ch_00063",
+    "txn:ch_00064",
+    "txn:ch_00065"
+   ],
+   "right": [
+    "payout:PO-0014"
+   ],
+   "amount": "288.06",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w03_yavir-0120",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0219"
+   ],
+   "right": [
+    "bank:T000014"
+   ],
+   "amount": "962.92",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0121",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0319"
+   ],
+   "right": [
+    "bank:T000138"
+   ],
+   "amount": "1999.54",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0122",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:svitlo|2026-02-08|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:svitlo|2026-02-08|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w03_yavir-0123",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0241"
+   ],
+   "right": [
+    "bank:T000068"
+   ],
+   "amount": "1431.65",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0124",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0278"
+   ],
+   "right": [
+    "bank:T000084"
+   ],
+   "amount": "3756.28",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0125",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0288"
+   ],
+   "right": [
+    "bank:T000106"
+   ],
+   "amount": "2830.47",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0126",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000052"
+   ],
+   "amount": "-2.40",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w03_yavir-0127",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0320"
+   ],
+   "right": [
+    "bank:T000143"
+   ],
+   "amount": "2296.54",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0128",
+   "leg": "cash",
+   "type": "family_member_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0247"
+   ],
+   "right": [
+    "bank:T000058"
+   ],
+   "pivot": [
+    "bank:T000058"
+   ],
+   "amount": "412.53",
+   "why": "only a surname and an amount"
+  },
+  {
+   "id": "w03_yavir-0129",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0238"
+   ],
+   "right": [
+    "bank:T000049",
+    "bank:T000047"
+   ],
+   "pivot": [
+    "bank:T000049",
+    "bank:T000047"
+   ],
+   "amount": "279.32",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w03_yavir-0130",
+   "leg": "cash",
+   "type": "credit_note_netted_named",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0264",
+    "invoice:R-0269"
+   ],
+   "right": [
+    "bank:T000080"
+   ],
+   "amount": "643.85",
+   "why": "both numbers, payer, the difference ties"
+  },
+  {
+   "id": "w03_yavir-0131",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0012"
+   ],
+   "right": [
+    "bank:T000089"
+   ],
+   "amount": "327.56",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0132",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000125"
+   ],
+   "amount": "968.16",
+   "why": "the same number, payer and amount a second time"
+  },
+  {
+   "id": "w03_yavir-0133",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0284"
+   ],
+   "right": [
+    "bank:T000109"
+   ],
+   "amount": "5475.21",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0134",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:R-0260"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0260"
+   ],
+   "amount": "2332.33",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w03_yavir-0135",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:svitlo|2026-01-29|EUR",
+    "ad:svitlo|2026-01-30|EUR",
+    "ad:svitlo|2026-01-31|EUR",
+    "ad:svitlo|2026-02-01|EUR",
+    "ad:svitlo|2026-02-02|EUR",
+    "ad:svitlo|2026-02-03|EUR",
+    "ad:svitlo|2026-02-04|EUR"
+   ],
+   "right": [
+    "bank:T000022"
+   ],
+   "amount": "-135.72",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w03_yavir-0136",
+   "leg": "cash",
+   "type": "number_not_in_the_files",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000071"
+   ],
+   "pivot": [
+    "bank:T000071"
+   ],
+   "amount": "100.88",
+   "why": "names a document that is not in the data; the payer has none here"
+  },
+  {
+   "id": "w03_yavir-0137",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:svitlo|2026-01-15|EUR",
+    "ad:svitlo|2026-01-16|EUR",
+    "ad:svitlo|2026-01-17|EUR",
+    "ad:svitlo|2026-01-18|EUR",
+    "ad:svitlo|2026-01-19|EUR",
+    "ad:svitlo|2026-01-20|EUR",
+    "ad:svitlo|2026-01-21|EUR"
+   ],
+   "right": [
+    "bank:T000004"
+   ],
+   "amount": "-166.91",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w03_yavir-0138",
+   "leg": "cash",
+   "type": "invoice_cancelled_by_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0225",
+    "invoice:R-0235"
+   ],
+   "right": [],
+   "amount": "0.00",
+   "why": "same customer, order and amount"
+  },
+  {
+   "id": "w03_yavir-0139",
+   "leg": "cash",
+   "type": "freelancer",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000073"
+   ],
+   "pivot": [
+    "bank:T000073"
+   ],
+   "amount": "-155.50",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0140",
+   "leg": "cash",
+   "type": "same_amount_again_no_number",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "bank:T000025"
+   ],
+   "pivot": [
+    "bank:T000025"
+   ],
+   "amount": "962.92",
+   "why": "double payment or prepayment of the next order?"
+  },
+  {
+   "id": "w03_yavir-0141",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0306"
+   ],
+   "right": [
+    "bank:T000123"
+   ],
+   "amount": "2018.91",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w03_yavir-0142",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0294"
+   ],
+   "right": [
+    "bank:T000104"
+   ],
+   "amount": "107.86",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0143",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0322"
+   ],
+   "right": [
+    "bank:T000146"
+   ],
+   "amount": "689.10",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w03_yavir-0144",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0310"
+   ],
+   "right": [
+    "bank:T000127"
+   ],
+   "amount": "744.58",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w03_yavir-0145",
+   "leg": "cash",
+   "type": "invoice_of_recalled_payment",
+   "expect": "open",
+   "left": [
+    "invoice:R-0218"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0218"
+   ],
+   "amount": "885.13",
+   "why": "the money went back"
+  },
+  {
+   "id": "w03_yavir-0146",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0286"
+   ],
+   "right": [
+    "bank:T000102"
+   ],
+   "amount": "2041.39",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0147",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0013"
+   ],
+   "right": [
+    "bank:T000092"
+   ],
+   "amount": "174.75",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0148",
+   "leg": "cash",
+   "type": "payout_not_in_bank_export",
+   "expect": "open",
+   "left": [
+    "payout:PO-0006"
+   ],
+   "right": [],
+   "pivot": [
+    "payout:PO-0006"
+   ],
+   "amount": "406.62",
+   "why": "the day is missing in the bank export"
+  },
+  {
+   "id": "w03_yavir-0149",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0290"
+   ],
+   "right": [
+    "bank:T000105"
+   ],
+   "amount": "523.73",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0150",
+   "leg": "cash",
+   "type": "invoice_of_card_order",
+   "expect": "open",
+   "left": [
+    "invoice:R-0281"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0281"
+   ],
+   "amount": "137.17",
+   "why": "nobody paid it at the bank"
+  },
+  {
+   "id": "w03_yavir-0151",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "payout:PO-0003"
+   ],
+   "right": [
+    "bank:T000019",
+    "bank:T000020"
+   ],
+   "pivot": [
+    "bank:T000019",
+    "bank:T000020"
+   ],
+   "amount": "468.66",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w03_yavir-0152",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0011"
+   ],
+   "right": [
+    "bank:T000085"
+   ],
+   "amount": "496.05",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0153",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0239"
+   ],
+   "right": [
+    "bank:T000053"
+   ],
+   "amount": "476.98",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w03_yavir-0154",
+   "leg": "cash",
+   "type": "number_of_another_customer",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0291"
+   ],
+   "right": [
+    "bank:T000108"
+   ],
+   "pivot": [
+    "bank:T000108"
+   ],
+   "amount": "489.89",
+   "why": "quotes another customer's invoice, amount of his own"
+  },
+  {
+   "id": "w03_yavir-0155",
+   "leg": "cash",
+   "type": "freelancer",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000057"
+   ],
+   "pivot": [
+    "bank:T000057"
+   ],
+   "amount": "-88.17",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0156",
+   "leg": "cash",
+   "type": "payer_in_another_script",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0297"
+   ],
+   "right": [
+    "bank:T000110"
+   ],
+   "amount": "131.96",
+   "why": "the same name in Latin letters and the amount, his only invoice"
+  },
+  {
+   "id": "w03_yavir-0157",
+   "leg": "cash",
+   "type": "retainer_before_any_invoice",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000062"
+   ],
+   "pivot": [
+    "bank:T000062"
+   ],
+   "amount": "560.00",
+   "why": "no document of this customer yet"
+  },
+  {
+   "id": "w03_yavir-0158",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0227"
+   ],
+   "right": [
+    "bank:T000026"
+   ],
+   "amount": "594.21",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w03_yavir-0159",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0228"
+   ],
+   "right": [
+    "bank:T000050"
+   ],
+   "amount": "403.37",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0160",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000087"
+   ],
+   "amount": "-1.10",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w03_yavir-0161",
+   "leg": "cash",
+   "type": "paid_in_two_parts",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0315"
+   ],
+   "right": [
+    "bank:T000128",
+    "bank:T000141"
+   ],
+   "amount": "1210.06",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w03_yavir-0162",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0007"
+   ],
+   "right": [
+    "bank:T000061"
+   ],
+   "amount": "115.60",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0163",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0276"
+   ],
+   "right": [
+    "bank:T000091"
+   ],
+   "amount": "528.89",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0164",
+   "leg": "cash",
+   "type": "payer_and_amount_own_reference",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0257"
+   ],
+   "right": [
+    "bank:T000065"
+   ],
+   "amount": "858.84",
+   "why": "payer and amount to the cent, his only open invoice; the number is the payer's own and no document has it"
+  },
+  {
+   "id": "w03_yavir-0165",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000024"
+   ],
+   "amount": "-3.20",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w03_yavir-0166",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0234"
+   ],
+   "right": [
+    "bank:T000037"
+   ],
+   "amount": "3847.43",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0167",
+   "leg": "cash",
+   "type": "family_member_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0211"
+   ],
+   "right": [
+    "bank:T000008"
+   ],
+   "amount": "65.18",
+   "why": "number and amount"
+  },
+  {
+   "id": "w03_yavir-0168",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000135"
+   ],
+   "amount": "-1.10",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w03_yavir-0169",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0210"
+   ],
+   "right": [
+    "bank:T000002"
+   ],
+   "amount": "1686.07",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0170",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0009"
+   ],
+   "right": [
+    "bank:T000069"
+   ],
+   "amount": "229.26",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0171",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0242",
+    "invoice:R-0244",
+    "invoice:R-0251"
+   ],
+   "right": [
+    "bank:T000064"
+   ],
+   "amount": "2575.72",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w03_yavir-0172",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0313"
+   ],
+   "right": [
+    "bank:T000136"
+   ],
+   "amount": "4594.90",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0173",
+   "leg": "cash",
+   "type": "family_member_names_customer",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0293"
+   ],
+   "right": [
+    "bank:T000103"
+   ],
+   "amount": "185.49",
+   "why": "names the customer in full, amount to the cent, his only invoice"
+  },
+  {
+   "id": "w03_yavir-0174",
+   "leg": "cash",
+   "type": "customer_renamed_old_name_shown",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0302"
+   ],
+   "right": [
+    "bank:T000120"
+   ],
+   "amount": "382.05",
+   "why": "the payer gives the old name too, amount to the cent"
+  },
+  {
+   "id": "w03_yavir-0175",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0321"
+   ],
+   "right": [
+    "bank:T000144"
+   ],
+   "amount": "1613.40",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0176",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0279"
+   ],
+   "right": [
+    "bank:T000099"
+   ],
+   "amount": "528.60",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w03_yavir-0177",
+   "leg": "cash",
+   "type": "payer_in_another_script",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0250"
+   ],
+   "right": [
+    "bank:T000059"
+   ],
+   "amount": "136.64",
+   "why": "the same name in Latin letters and the amount, his only invoice"
+  },
+  {
+   "id": "w03_yavir-0178",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0254"
+   ],
+   "right": [
+    "bank:T000070"
+   ],
+   "amount": "2502.29",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0179",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0300"
+   ],
+   "right": [
+    "bank:T000111"
+   ],
+   "amount": "730.20",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0180",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:R-0292"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0292"
+   ],
+   "amount": "938.30",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w03_yavir-0181",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0268"
+   ],
+   "right": [
+    "bank:T000074"
+   ],
+   "amount": "1972.37",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w03_yavir-0182",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000023"
+   ],
+   "amount": "-3.20",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w03_yavir-0183",
+   "leg": "cash",
+   "type": "freelancer",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000042"
+   ],
+   "pivot": [
+    "bank:T000042"
+   ],
+   "amount": "-673.03",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0184",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0215"
+   ],
+   "right": [
+    "bank:T000009"
+   ],
+   "amount": "729.86",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0185",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0317"
+   ],
+   "right": [
+    "bank:T000129"
+   ],
+   "amount": "-61.93",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w03_yavir-0186",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0001"
+   ],
+   "right": [
+    "bank:T000003"
+   ],
+   "amount": "698.43",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0187",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000132"
+   ],
+   "amount": "-2.40",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w03_yavir-0188",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0014"
+   ],
+   "right": [
+    "bank:T000100"
+   ],
+   "amount": "288.06",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0189",
+   "leg": "cash",
+   "type": "two_payments_do_not_make_it",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0275"
+   ],
+   "right": [
+    "bank:T000086",
+    "bank:T000093"
+   ],
+   "pivot": [
+    "bank:T000086",
+    "bank:T000093"
+   ],
+   "amount": "3516.89",
+   "why": "two payments that do not make the invoice and do not say why"
+  },
+  {
+   "id": "w03_yavir-0190",
+   "leg": "cash",
+   "type": "bank_correction_of_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0248"
+   ],
+   "right": [
+    "bank:T000056",
+    "bank:T000055"
+   ],
+   "amount": "2770.04",
+   "why": "the bank corrects its own booking, both quote the invoice, together they tie"
+  },
+  {
+   "id": "w03_yavir-0191",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0019"
+   ],
+   "right": [
+    "bank:T000145"
+   ],
+   "amount": "508.23",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0192",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0252",
+    "invoice:R-0253"
+   ],
+   "right": [
+    "bank:T000060"
+   ],
+   "pivot": [
+    "bank:T000060"
+   ],
+   "amount": "377.76",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w03_yavir-0193",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0287"
+   ],
+   "right": [
+    "bank:T000107"
+   ],
+   "amount": "3128.83",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0194",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0213"
+   ],
+   "right": [
+    "bank:T000017"
+   ],
+   "amount": "1922.11",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0195",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000006"
+   ],
+   "amount": "-1.10",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w03_yavir-0196",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0298"
+   ],
+   "right": [
+    "bank:T000101"
+   ],
+   "amount": "4673.85",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0197",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0216"
+   ],
+   "right": [
+    "bank:T000005"
+   ],
+   "amount": "3241.04",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0198",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0224"
+   ],
+   "right": [
+    "bank:T000034"
+   ],
+   "amount": "1113.71",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0199",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:svitlo|2026-01-22|EUR",
+    "ad:svitlo|2026-01-23|EUR",
+    "ad:svitlo|2026-01-24|EUR",
+    "ad:svitlo|2026-01-25|EUR",
+    "ad:svitlo|2026-01-26|EUR",
+    "ad:svitlo|2026-01-27|EUR",
+    "ad:svitlo|2026-01-28|EUR"
+   ],
+   "right": [
+    "bank:T000015"
+   ],
+   "amount": "-181.34",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w03_yavir-0200",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0018"
+   ],
+   "right": [
+    "bank:T000142"
+   ],
+   "amount": "418.53",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0201",
+   "leg": "cash",
+   "type": "two_equal_invoices_one_payment",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0307",
+    "invoice:R-0316"
+   ],
+   "right": [
+    "bank:T000134"
+   ],
+   "pivot": [
+    "bank:T000134"
+   ],
+   "amount": "205.90",
+   "why": "two equal open invoices, no number"
+  },
+  {
+   "id": "w03_yavir-0202",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0272"
+   ],
+   "right": [
+    "bank:T000090"
+   ],
+   "amount": "2241.23",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w03_yavir-0203",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0221"
+   ],
+   "right": [
+    "bank:T000028"
+   ],
+   "amount": "235.50",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0204",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0209"
+   ],
+   "right": [
+    "bank:T000012"
+   ],
+   "amount": "479.93",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w03_yavir-0205",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:svitlo|2026-02-11|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:svitlo|2026-02-11|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w03_yavir-0206",
+   "leg": "cash",
+   "type": "one_payment_all_open_no_number",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0240",
+    "invoice:R-0243",
+    "invoice:R-0255"
+   ],
+   "right": [
+    "bank:T000067"
+   ],
+   "amount": "1374.80",
+   "why": "payer, and the sum of everything he owes to the cent"
+  },
+  {
+   "id": "w03_yavir-0207",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0301",
+    "invoice:R-0303"
+   ],
+   "right": [
+    "bank:T000119"
+   ],
+   "pivot": [
+    "bank:T000119"
+   ],
+   "amount": "164.35",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w03_yavir-0208",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0299"
+   ],
+   "right": [
+    "bank:T000116"
+   ],
+   "amount": "1421.92",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w03_yavir-0209",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0017"
+   ],
+   "right": [
+    "bank:T000140"
+   ],
+   "amount": "369.17",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0210",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0308",
+    "invoice:R-0309"
+   ],
+   "right": [
+    "bank:T000124"
+   ],
+   "pivot": [
+    "bank:T000124"
+   ],
+   "amount": "667.93",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w03_yavir-0211",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0010"
+   ],
+   "right": [
+    "bank:T000078"
+   ],
+   "amount": "125.03",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0212",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0285"
+   ],
+   "right": [
+    "bank:T000097"
+   ],
+   "amount": "862.79",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0213",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0226"
+   ],
+   "right": [
+    "bank:T000027"
+   ],
+   "amount": "-294.11",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w03_yavir-0214",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0229"
+   ],
+   "right": [
+    "bank:T000036"
+   ],
+   "amount": "573.23",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w03_yavir-0215",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0311"
+   ],
+   "right": [
+    "bank:T000133"
+   ],
+   "amount": "3350.60",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0216",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000147"
+   ],
+   "pivot": [
+    "bank:T000147"
+   ],
+   "amount": "-368.05",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0217",
+   "leg": "cash",
+   "type": "one_invoice_or_two_others",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0263",
+    "invoice:R-0265",
+    "invoice:R-0266"
+   ],
+   "right": [
+    "bank:T000079"
+   ],
+   "pivot": [
+    "bank:T000079"
+   ],
+   "amount": "564.02",
+   "why": "one invoice or the sum of two others"
+  },
+  {
+   "id": "w03_yavir-0218",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0259"
+   ],
+   "right": [
+    "bank:T000082"
+   ],
+   "amount": "162.99",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0219",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:svitlo|2026-02-06|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:svitlo|2026-02-06|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w03_yavir-0220",
+   "leg": "cash",
+   "type": "unknown_payer_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0237"
+   ],
+   "right": [
+    "bank:T000048"
+   ],
+   "pivot": [
+    "bank:T000048"
+   ],
+   "amount": "620.24",
+   "why": "a stranger and an amount"
+  },
+  {
+   "id": "w03_yavir-0221",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0231"
+   ],
+   "right": [
+    "bank:T000045"
+   ],
+   "amount": "1000.89",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w03_yavir-0222",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0267"
+   ],
+   "right": [
+    "bank:T000083"
+   ],
+   "pivot": [
+    "bank:T000083"
+   ],
+   "amount": "547.38",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w03_yavir-0223",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:R-0274"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0274"
+   ],
+   "amount": "405.53",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w03_yavir-0224",
+   "leg": "cash",
+   "type": "retainer_then_balance",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0262"
+   ],
+   "right": [
+    "bank:T000032",
+    "bank:T000077"
+   ],
+   "amount": "1480.33",
+   "why": "the balance quotes the invoice, the retainer and its day; together they tie"
+  },
+  {
+   "id": "w03_yavir-0225",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0230"
+   ],
+   "right": [
+    "bank:T000035"
+   ],
+   "amount": "771.33",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0226",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:svitlo|2026-02-05|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:svitlo|2026-02-05|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w03_yavir-0227",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:R-0323"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0323"
+   ],
+   "amount": "731.38",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w03_yavir-0228",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000038"
+   ],
+   "pivot": [
+    "bank:T000038"
+   ],
+   "amount": "-437.35",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0229",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:R-0217"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0217"
+   ],
+   "amount": "2078.31",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w03_yavir-0230",
+   "leg": "cash",
+   "type": "duplicate_payment_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000137"
+   ],
+   "amount": "-968.16",
+   "why": "sent back to the same payer, quotes the invoice"
+  },
+  {
+   "id": "w03_yavir-0231",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0004"
+   ],
+   "right": [
+    "bank:T000031"
+   ],
+   "amount": "883.40",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0232",
+   "leg": "cash",
+   "type": "owner_money_in",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000041"
+   ],
+   "pivot": [
+    "bank:T000041"
+   ],
+   "amount": "820.57",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0233",
+   "leg": "cash",
+   "type": "sister_company_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0305"
+   ],
+   "right": [
+    "bank:T000122"
+   ],
+   "pivot": [
+    "bank:T000122"
+   ],
+   "amount": "659.24",
+   "why": "a company with a similar name and the amount"
+  },
+  {
+   "id": "w03_yavir-0234",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000007"
+   ],
+   "amount": "-2.40",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w03_yavir-0235",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0258",
+    "invoice:R-0261"
+   ],
+   "right": [
+    "bank:T000076"
+   ],
+   "amount": "2188.18",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w03_yavir-0236",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0207"
+   ],
+   "right": [
+    "bank:T000010"
+   ],
+   "amount": "968.77",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w03_yavir-0237",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0015"
+   ],
+   "right": [
+    "bank:T000117"
+   ],
+   "amount": "252.70",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0238",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0233"
+   ],
+   "right": [
+    "bank:T000044"
+   ],
+   "amount": "2613.39",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0239",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0304"
+   ],
+   "right": [
+    "bank:T000114"
+   ],
+   "amount": "968.16",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0240",
+   "leg": "cash",
+   "type": "owner_money_in",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000096"
+   ],
+   "pivot": [
+    "bank:T000096"
+   ],
+   "amount": "782.27",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0241",
+   "leg": "cash",
+   "type": "two_equal_invoices_two_payments",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0232",
+    "invoice:R-0236"
+   ],
+   "right": [
+    "bank:T000043",
+    "bank:T000046"
+   ],
+   "pivot": [
+    "bank:T000043",
+    "bank:T000046"
+   ],
+   "amount": "1580.64",
+   "why": "two equal invoices and two equal payments, none numbered"
+  },
+  {
+   "id": "w03_yavir-0242",
+   "leg": "cash",
+   "type": "owner_money_in",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000001"
+   ],
+   "pivot": [
+    "bank:T000001"
+   ],
+   "amount": "767.60",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0243",
+   "leg": "cash",
+   "type": "listed_charge_too_large_a_share",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0222"
+   ],
+   "right": [
+    "bank:T000033"
+   ],
+   "pivot": [
+    "bank:T000033"
+   ],
+   "amount": "139.40",
+   "why": "a listed charge, but more than a twentieth of the invoice"
+  },
+  {
+   "id": "w03_yavir-0244",
+   "leg": "cash",
+   "type": "cash_deposit_amount_only",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0246"
+   ],
+   "right": [
+    "bank:T000054"
+   ],
+   "pivot": [
+    "bank:T000054"
+   ],
+   "amount": "668.85",
+   "why": "an amount alone is never enough"
+  },
+  {
+   "id": "w03_yavir-0245",
+   "leg": "cash",
+   "type": "old_number_quoted_again",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0312"
+   ],
+   "right": [
+    "bank:T000130"
+   ],
+   "pivot": [
+    "bank:T000130"
+   ],
+   "amount": "584.12",
+   "why": "amount of the new invoice, number of the paid one"
+  },
+  {
+   "id": "w03_yavir-0246",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0295"
+   ],
+   "right": [
+    "bank:T000113"
+   ],
+   "amount": "309.65",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0247",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0208"
+   ],
+   "right": [
+    "bank:T000018"
+   ],
+   "amount": "1587.19",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0248",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0314"
+   ],
+   "right": [
+    "bank:T000139"
+   ],
+   "amount": "3433.79",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0249",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000011",
+    "bank:T000016"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w03_yavir-0250",
+   "leg": "cash",
+   "type": "listed_charge_foreign_payer",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0256"
+   ],
+   "right": [
+    "bank:T000075"
+   ],
+   "pivot": [
+    "bank:T000075"
+   ],
+   "amount": "2873.53",
+   "why": "short by a listed charge, but not from the customer"
+  },
+  {
+   "id": "w03_yavir-0251",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000040"
+   ],
+   "pivot": [
+    "bank:T000040"
+   ],
+   "amount": "-435.85",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w03_yavir-0252",
+   "leg": "cash",
+   "type": "payer_in_another_script",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0271"
+   ],
+   "right": [
+    "bank:T000072"
+   ],
+   "amount": "433.41",
+   "why": "the same name in Latin letters and the amount, his only invoice"
+  },
+  {
+   "id": "w03_yavir-0253",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:svitlo|2026-02-07|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:svitlo|2026-02-07|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w03_yavir-0254",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0289"
+   ],
+   "right": [
+    "bank:T000094"
+   ],
+   "pivot": [
+    "bank:T000094"
+   ],
+   "amount": "1733.38",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w03_yavir-0255",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0223"
+   ],
+   "right": [
+    "bank:T000030"
+   ],
+   "amount": "3760.13",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0256",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0002"
+   ],
+   "right": [
+    "bank:T000013"
+   ],
+   "amount": "327.05",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0257",
+   "leg": "cash",
+   "type": "unlisted_charge_deducted",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0214"
+   ],
+   "right": [
+    "bank:T000021"
+   ],
+   "pivot": [
+    "bank:T000021"
+   ],
+   "amount": "2349.59",
+   "why": "short by something nobody agreed"
+  },
+  {
+   "id": "w03_yavir-0258",
+   "leg": "cash",
+   "type": "credit_note_not_used",
+   "expect": "open",
+   "left": [
+    "invoice:R-0273"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0273"
+   ],
+   "amount": "-152.92",
+   "why": "not netted, not paid out"
+  },
+  {
+   "id": "w03_yavir-0259",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:R-0220"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0220"
+   ],
+   "amount": "1030.92",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w03_yavir-0260",
+   "leg": "cash",
+   "type": "cash_deposit_takings",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:T000131"
+   ],
+   "pivot": [
+    "bank:T000131"
+   ],
+   "amount": "1750.00",
+   "why": "no document of this amount"
+  },
+  {
+   "id": "w03_yavir-0261",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0016"
+   ],
+   "right": [
+    "bank:T000126"
+   ],
+   "amount": "102.33",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0262",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0296"
+   ],
+   "right": [
+    "bank:T000112"
+   ],
+   "amount": "785.60",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0263",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0005"
+   ],
+   "right": [
+    "bank:T000039"
+   ],
+   "amount": "311.10",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0264",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:svitlo|2026-02-09|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:svitlo|2026-02-09|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w03_yavir-0265",
+   "leg": "cash",
+   "type": "three_numbers_sum_of_two",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0277",
+    "invoice:R-0280",
+    "invoice:R-0282"
+   ],
+   "right": [
+    "bank:T000095"
+   ],
+   "pivot": [
+    "bank:T000095"
+   ],
+   "amount": "820.89",
+   "why": "names three invoices and pays two of them"
+  },
+  {
+   "id": "w03_yavir-0266",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000051"
+   ],
+   "amount": "-1.10",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w03_yavir-0267",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:R-0249"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:R-0249"
+   ],
+   "amount": "894.28",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w03_yavir-0268",
+   "leg": "cash",
+   "type": "listed_charge_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0283"
+   ],
+   "right": [
+    "bank:T000098"
+   ],
+   "pivot": [
+    "bank:T000098"
+   ],
+   "amount": "804.10",
+   "why": "short by a listed charge, but names no invoice"
+  },
+  {
+   "id": "w03_yavir-0269",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000115",
+    "bank:T000121"
+   ],
+   "amount": "0.00",
+   "why": "same name and amount, the bank says that it corrects the day"
+  },
+  {
+   "id": "w03_yavir-0270",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:T000088"
+   ],
+   "amount": "-2.40",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w03_yavir-0271",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0245"
+   ],
+   "right": [
+    "bank:T000063"
+   ],
+   "amount": "3682.32",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w03_yavir-0272",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0008"
+   ],
+   "right": [
+    "bank:T000066"
+   ],
+   "amount": "303.36",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w03_yavir-0273",
+   "leg": "cash",
+   "type": "overpaid",
+   "expect": "ask",
+   "left": [
+    "invoice:R-0270"
+   ],
+   "right": [
+    "bank:T000081"
+   ],
+   "pivot": [
+    "bank:T000081"
+   ],
+   "amount": "886.27",
+   "why": "more than the invoice, reason unknown"
+  },
+  {
+   "id": "w03_yavir-0274",
+   "leg": "cash",
+   "type": "prepayment_quotes_order",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0318"
+   ],
+   "right": [
+    "bank:T000118"
+   ],
+   "amount": "1521.63",
+   "why": "order number, payer and amount; invoiced after the money came"
+  },
+  {
+   "id": "w03_yavir-0275",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:svitlo|2026-02-10|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:svitlo|2026-02-10|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w03_yavir-0276",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:R-0212"
+   ],
+   "right": [
+    "bank:T000029"
+   ],
+   "amount": "2375.36",
+   "why": "number, payer and amount"
+  }
+ ]
+}

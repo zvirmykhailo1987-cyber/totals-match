@@ -1,0 +1,42 @@
+{
+ "name": "Zielona Kwatera Sp. z o.o.",
+ "processors": {
+  "szybkarta": [
+   "SZYBKARTA"
+  ],
+  "przelewka": [
+   "PRZELEWKA"
+  ]
+ },
+ "methods": {
+  "card": "szybkarta",
+  "paylink": "przelewka"
+ },
+ "platforms": {
+  "reklamka": [
+   "REKLAMKA"
+  ]
+ },
+ "bank_fee_words": [
+  "PROWIZJA",
+  "OPŁATA ZA RACHUNEK"
+ ],
+ "incoming_charges": [
+  "4.00",
+  "7.00"
+ ],
+ "book_listed_charges": false,
+ "fx_tolerance": "0.02",
+ "discount_percent": "0.03",
+ "discount_days": 7,
+ "discount_words": [
+  "SKONTO"
+ ],
+ "fees": {
+  "szybkarta/eu": {
+   "percent": "0.011",
+   "fixed": "0.12"
+  }
+ },
+ "payout_days": 5
+}

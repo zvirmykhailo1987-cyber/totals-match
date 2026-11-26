@@ -1,0 +1,4661 @@
+{
+ "cases": [
+  {
+   "id": "w01_bottega_lanza-0001",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01092"
+   ],
+   "right": [
+    "txn:ch_00101"
+   ],
+   "amount": "177.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0002",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01037"
+   ],
+   "right": [
+    "txn:ch_00043"
+   ],
+   "amount": "58.71",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0003",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01028"
+   ],
+   "right": [
+    "txn:ch_00032"
+   ],
+   "amount": "46.03",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0004",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01052"
+   ],
+   "right": [
+    "txn:ch_00058"
+   ],
+   "amount": "66.64",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0005",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01060"
+   ],
+   "right": [
+    "txn:ch_00067"
+   ],
+   "amount": "125.41",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0006",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01004"
+   ],
+   "right": [
+    "txn:ch_00004"
+   ],
+   "amount": "95.12",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0007",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01024"
+   ],
+   "right": [
+    "txn:ch_00028"
+   ],
+   "amount": "147.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0008",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01034"
+   ],
+   "right": [
+    "txn:ch_00039"
+   ],
+   "amount": "146.23",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0009",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01017"
+   ],
+   "right": [
+    "txn:ch_00020"
+   ],
+   "amount": "101.48",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0010",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01020"
+   ],
+   "right": [
+    "txn:ch_00024"
+   ],
+   "amount": "189.53",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0011",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01086"
+   ],
+   "right": [
+    "txn:ch_00095"
+   ],
+   "amount": "146.30",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0012",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00063"
+   ],
+   "amount": "154.20",
+   "why": "the dispute was won"
+  },
+  {
+   "id": "w01_bottega_lanza-0013",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01089"
+   ],
+   "right": [
+    "txn:ch_00098"
+   ],
+   "amount": "22.80",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0014",
+   "leg": "sales",
+   "type": "invoice_of_card_order",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "invoice:FT-2026-121"
+   ],
+   "pivot": [
+    "invoice:FT-2026-121"
+   ],
+   "amount": "142.91",
+   "why": "the order was paid by card; receipt or second claim?"
+  },
+  {
+   "id": "w01_bottega_lanza-0015",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01110"
+   ],
+   "right": [
+    "txn:ch_00119"
+   ],
+   "amount": "188.38",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0016",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01009"
+   ],
+   "right": [
+    "txn:ch_00009"
+   ],
+   "amount": "152.92",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0017",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01026"
+   ],
+   "right": [
+    "txn:ch_00030"
+   ],
+   "amount": "75.94",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0018",
+   "leg": "sales",
+   "type": "cancelled_without_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01043"
+   ],
+   "right": [],
+   "amount": "106.08",
+   "why": "cancelled and never charged"
+  },
+  {
+   "id": "w01_bottega_lanza-0019",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01018"
+   ],
+   "right": [
+    "txn:ch_00022"
+   ],
+   "amount": "57.80",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0020",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01013"
+   ],
+   "right": [
+    "txn:ch_00014"
+   ],
+   "amount": "104.49",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0021",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01071"
+   ],
+   "right": [
+    "txn:ch_00080"
+   ],
+   "amount": "23.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0022",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01062"
+   ],
+   "right": [
+    "txn:ch_00068"
+   ],
+   "amount": "133.33",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0023",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01072"
+   ],
+   "right": [
+    "txn:ch_00081"
+   ],
+   "amount": "51.20",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0024",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01082"
+   ],
+   "right": [
+    "txn:ch_00091"
+   ],
+   "amount": "43.29",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0025",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01064"
+   ],
+   "right": [
+    "txn:ch_00070"
+   ],
+   "amount": "103.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0026",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01015"
+   ],
+   "right": [
+    "txn:ch_00018"
+   ],
+   "amount": "102.37",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0027",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01076"
+   ],
+   "right": [
+    "txn:ch_00085",
+    "txn:ch_00086"
+   ],
+   "amount": "129.45",
+   "why": "both charges name the order and make it"
+  },
+  {
+   "id": "w01_bottega_lanza-0028",
+   "leg": "sales",
+   "type": "order_never_charged",
+   "expect": "open",
+   "left": [
+    "order:ORD-01105"
+   ],
+   "right": [],
+   "pivot": [
+    "order:ORD-01105"
+   ],
+   "amount": "82.03",
+   "why": "paid in the shop, no charge anywhere"
+  },
+  {
+   "id": "w01_bottega_lanza-0029",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01007"
+   ],
+   "right": [
+    "txn:ch_00007"
+   ],
+   "amount": "76.11",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0030",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0007"
+   ],
+   "right": [
+    "invoice:FT-2026-100"
+   ],
+   "amount": "-83.36",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0031",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01032"
+   ],
+   "right": [
+    "txn:ch_00037"
+   ],
+   "amount": "154.20",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0032",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01046"
+   ],
+   "right": [
+    "txn:ch_00051"
+   ],
+   "amount": "24.85",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0033",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01101"
+   ],
+   "right": [
+    "txn:ch_00111"
+   ],
+   "amount": "83.94",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0034",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01063"
+   ],
+   "right": [
+    "txn:ch_00069"
+   ],
+   "amount": "24.58",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0035",
+   "leg": "sales",
+   "type": "cancelled_but_charged",
+   "expect": "ask",
+   "left": [
+    "order:ORD-01031"
+   ],
+   "right": [
+    "txn:ch_00036"
+   ],
+   "pivot": [
+    "txn:ch_00036"
+   ],
+   "amount": "35.94",
+   "why": "cancelled in the shop, charged by the processor, not refunded"
+  },
+  {
+   "id": "w01_bottega_lanza-0036",
+   "leg": "sales",
+   "type": "charge_differs_from_order",
+   "expect": "ask",
+   "left": [
+    "order:ORD-01039"
+   ],
+   "right": [
+    "txn:ch_00044"
+   ],
+   "pivot": [
+    "txn:ch_00044"
+   ],
+   "amount": "121.08",
+   "why": "charged more than ordered"
+  },
+  {
+   "id": "w01_bottega_lanza-0037",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00049"
+   ],
+   "amount": "-154.20",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w01_bottega_lanza-0038",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01057"
+   ],
+   "right": [
+    "txn:ch_00064"
+   ],
+   "amount": "130.47",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0039",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01027"
+   ],
+   "right": [
+    "txn:ch_00031"
+   ],
+   "amount": "81.16",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0040",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01035"
+   ],
+   "right": [
+    "txn:ch_00040"
+   ],
+   "amount": "186.78",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0041",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01053"
+   ],
+   "right": [
+    "txn:ch_00059"
+   ],
+   "amount": "66.64",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0042",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01095"
+   ],
+   "right": [
+    "txn:ch_00104"
+   ],
+   "amount": "64.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0043",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01040"
+   ],
+   "right": [
+    "txn:ch_00045"
+   ],
+   "amount": "142.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0044",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01029"
+   ],
+   "right": [
+    "txn:ch_00033"
+   ],
+   "amount": "102.50",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0045",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01003"
+   ],
+   "right": [
+    "txn:ch_00003"
+   ],
+   "amount": "76.77",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0046",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01022"
+   ],
+   "right": [
+    "txn:ch_00026"
+   ],
+   "amount": "117.01",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0047",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0010"
+   ],
+   "right": [
+    "txn:ch_00110"
+   ],
+   "amount": "-135.66",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0048",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01102"
+   ],
+   "right": [
+    "txn:ch_00112"
+   ],
+   "amount": "97.95",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0049",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01085"
+   ],
+   "right": [
+    "txn:ch_00094"
+   ],
+   "amount": "152.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0050",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00073"
+   ],
+   "amount": "22.00",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0051",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01049"
+   ],
+   "right": [
+    "txn:ch_00054"
+   ],
+   "amount": "26.77",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0052",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01091"
+   ],
+   "right": [
+    "txn:ch_00100"
+   ],
+   "amount": "126.34",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0053",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01050"
+   ],
+   "right": [
+    "txn:ch_00055"
+   ],
+   "amount": "86.40",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0054",
+   "leg": "sales",
+   "type": "refund_partial",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0005"
+   ],
+   "right": [
+    "txn:ch_00041"
+   ],
+   "amount": "-20.23",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0055",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01069"
+   ],
+   "right": [
+    "txn:ch_00077"
+   ],
+   "amount": "142.91",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0056",
+   "leg": "sales",
+   "type": "order_on_two_invoices",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01061"
+   ],
+   "right": [
+    "invoice:FT-2026-110",
+    "invoice:FT-2026-113"
+   ],
+   "amount": "1250.25",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w01_bottega_lanza-0057",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01059"
+   ],
+   "right": [
+    "txn:ch_00066"
+   ],
+   "amount": "98.87",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0058",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01055"
+   ],
+   "right": [
+    "txn:ch_00061"
+   ],
+   "amount": "157.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0059",
+   "leg": "sales",
+   "type": "duplicate_charge_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00079"
+   ],
+   "amount": "-93.36",
+   "why": "refund of the second charge, no shop refund"
+  },
+  {
+   "id": "w01_bottega_lanza-0060",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01016"
+   ],
+   "right": [
+    "txn:ch_00019"
+   ],
+   "amount": "14.33",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0061",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01014"
+   ],
+   "right": [
+    "txn:ch_00015"
+   ],
+   "amount": "40.91",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0062",
+   "leg": "sales",
+   "type": "cancelled_charged_refunded",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01011"
+   ],
+   "right": [
+    "txn:ch_00011"
+   ],
+   "amount": "95.62",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0063",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01038"
+   ],
+   "right": [
+    "invoice:FT-2026-078"
+   ],
+   "amount": "416.79",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w01_bottega_lanza-0064",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01081"
+   ],
+   "right": [
+    "txn:ch_00090"
+   ],
+   "amount": "156.24",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0065",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01106"
+   ],
+   "right": [
+    "txn:ch_00115"
+   ],
+   "amount": "51.57",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0066",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0001"
+   ],
+   "right": [
+    "txn:ch_00013"
+   ],
+   "amount": "-95.62",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0067",
+   "leg": "sales",
+   "type": "charge_of_unknown_order",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00056"
+   ],
+   "pivot": [
+    "txn:ch_00056"
+   ],
+   "amount": "137.39",
+   "why": "an order that is not in the shop"
+  },
+  {
+   "id": "w01_bottega_lanza-0068",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01096"
+   ],
+   "right": [
+    "txn:ch_00105"
+   ],
+   "amount": "49.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0069",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01021"
+   ],
+   "right": [
+    "txn:ch_00025"
+   ],
+   "amount": "14.51",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0070",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01107"
+   ],
+   "right": [
+    "txn:ch_00116"
+   ],
+   "amount": "180.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0071",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01054"
+   ],
+   "right": [
+    "txn:ch_00060"
+   ],
+   "amount": "105.64",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0072",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01088"
+   ],
+   "right": [
+    "txn:ch_00097"
+   ],
+   "amount": "108.75",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0073",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01070"
+   ],
+   "right": [
+    "txn:ch_00078"
+   ],
+   "amount": "45.53",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0074",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01104"
+   ],
+   "right": [
+    "txn:ch_00114"
+   ],
+   "amount": "160.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0075",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01108"
+   ],
+   "right": [
+    "txn:ch_00117"
+   ],
+   "amount": "127.52",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0076",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01058"
+   ],
+   "right": [
+    "txn:ch_00065"
+   ],
+   "amount": "75.02",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0077",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00027"
+   ],
+   "amount": "-119.18",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w01_bottega_lanza-0078",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01023"
+   ],
+   "right": [
+    "invoice:FT-2026-071"
+   ],
+   "amount": "685.46",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w01_bottega_lanza-0079",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01098"
+   ],
+   "right": [
+    "txn:ch_00107"
+   ],
+   "amount": "17.06",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0080",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01065"
+   ],
+   "right": [
+    "txn:ch_00071"
+   ],
+   "amount": "121.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0081",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01074"
+   ],
+   "right": [
+    "txn:ch_00083"
+   ],
+   "amount": "189.61",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0082",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01019"
+   ],
+   "right": [
+    "txn:ch_00023"
+   ],
+   "amount": "178.34",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0083",
+   "leg": "sales",
+   "type": "processor_refund_shop_does_not_know",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00021"
+   ],
+   "pivot": [
+    "txn:ch_00021"
+   ],
+   "amount": "-51.19",
+   "why": "no refund in the shop"
+  },
+  {
+   "id": "w01_bottega_lanza-0084",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01006"
+   ],
+   "right": [
+    "txn:ch_00006"
+   ],
+   "amount": "126.59",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0085",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01010"
+   ],
+   "right": [
+    "txn:ch_00010"
+   ],
+   "amount": "45.80",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0086",
+   "leg": "sales",
+   "type": "shop_refund_not_executed",
+   "expect": "open",
+   "left": [
+    "shop_refund:RF-0009"
+   ],
+   "right": [],
+   "pivot": [
+    "shop_refund:RF-0009"
+   ],
+   "amount": "60.18",
+   "why": "the processor has not refunded"
+  },
+  {
+   "id": "w01_bottega_lanza-0087",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01048"
+   ],
+   "right": [
+    "txn:ch_00053"
+   ],
+   "amount": "15.12",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0088",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01002"
+   ],
+   "right": [
+    "txn:ch_00002"
+   ],
+   "amount": "63.59",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0089",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01097"
+   ],
+   "right": [
+    "txn:ch_00106"
+   ],
+   "amount": "144.94",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0090",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01073"
+   ],
+   "right": [
+    "txn:ch_00082"
+   ],
+   "amount": "41.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0091",
+   "leg": "sales",
+   "type": "refund_larger_than_order",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0004"
+   ],
+   "right": [
+    "txn:ch_00034"
+   ],
+   "pivot": [
+    "txn:ch_00034"
+   ],
+   "amount": "-154.19",
+   "why": "the processor returned more than the shop and the order say"
+  },
+  {
+   "id": "w01_bottega_lanza-0092",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01036"
+   ],
+   "right": [
+    "txn:ch_00042"
+   ],
+   "amount": "34.23",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0093",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01047"
+   ],
+   "right": [
+    "txn:ch_00052"
+   ],
+   "amount": "87.81",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0094",
+   "leg": "sales",
+   "type": "two_equal_refunds",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0002",
+    "shop_refund:RF-0003"
+   ],
+   "right": [
+    "txn:ch_00016",
+    "txn:ch_00017"
+   ],
+   "pivot": [
+    "txn:ch_00016",
+    "txn:ch_00017"
+   ],
+   "amount": "-52.24",
+   "why": "two equal refunds of one order on one day"
+  },
+  {
+   "id": "w01_bottega_lanza-0095",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01066"
+   ],
+   "right": [
+    "txn:ch_00072"
+   ],
+   "amount": "22.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0096",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01078"
+   ],
+   "right": [
+    "txn:ch_00087"
+   ],
+   "amount": "36.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0097",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01111"
+   ],
+   "right": [
+    "txn:ch_00120"
+   ],
+   "amount": "151.86",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0098",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01005"
+   ],
+   "right": [
+    "txn:ch_00005"
+   ],
+   "amount": "163.94",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0099",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01030"
+   ],
+   "right": [
+    "txn:ch_00035"
+   ],
+   "amount": "32.87",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0100",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01008"
+   ],
+   "right": [
+    "txn:ch_00008"
+   ],
+   "amount": "141.32",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0101",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0008"
+   ],
+   "right": [
+    "invoice:FT-2026-101"
+   ],
+   "amount": "-366.01",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0102",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01090"
+   ],
+   "right": [
+    "txn:ch_00099"
+   ],
+   "amount": "120.38",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0103",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01079"
+   ],
+   "right": [
+    "txn:ch_00088"
+   ],
+   "amount": "166.84",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0104",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01113"
+   ],
+   "right": [
+    "txn:ch_00122"
+   ],
+   "amount": "107.34",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0105",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0006"
+   ],
+   "right": [
+    "txn:ch_00047"
+   ],
+   "amount": "-14.33",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0106",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01051"
+   ],
+   "right": [
+    "txn:ch_00057"
+   ],
+   "amount": "64.48",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0107",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01056"
+   ],
+   "right": [
+    "txn:ch_00062"
+   ],
+   "amount": "113.54",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0108",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01112"
+   ],
+   "right": [
+    "txn:ch_00121"
+   ],
+   "amount": "42.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0109",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01109"
+   ],
+   "right": [
+    "txn:ch_00118"
+   ],
+   "amount": "38.60",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0110",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01068"
+   ],
+   "right": [
+    "txn:ch_00076"
+   ],
+   "amount": "98.90",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0111",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01025"
+   ],
+   "right": [
+    "txn:ch_00029"
+   ],
+   "amount": "123.33",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0112",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01093"
+   ],
+   "right": [
+    "txn:ch_00102"
+   ],
+   "amount": "135.66",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0113",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01080"
+   ],
+   "right": [
+    "txn:ch_00089"
+   ],
+   "amount": "126.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0114",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01033"
+   ],
+   "right": [
+    "txn:ch_00038"
+   ],
+   "amount": "145.33",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0115",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00075"
+   ],
+   "amount": "93.36",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0116",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01077"
+   ],
+   "right": [
+    "invoice:FT-2026-126"
+   ],
+   "amount": "190.56",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w01_bottega_lanza-0117",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01042"
+   ],
+   "right": [
+    "txn:ch_00048"
+   ],
+   "amount": "183.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0118",
+   "leg": "sales",
+   "type": "two_equal_orders_two_charges",
+   "expect": "ask",
+   "left": [
+    "order:ORD-01099",
+    "order:ORD-01100"
+   ],
+   "right": [
+    "txn:ch_00108",
+    "txn:ch_00109"
+   ],
+   "pivot": [
+    "txn:ch_00108",
+    "txn:ch_00109"
+   ],
+   "amount": "262.16",
+   "why": "one customer, two equal orders, charges without number"
+  },
+  {
+   "id": "w01_bottega_lanza-0119",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01041"
+   ],
+   "right": [
+    "txn:ch_00046"
+   ],
+   "amount": "28.25",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0120",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01094"
+   ],
+   "right": [
+    "txn:ch_00103"
+   ],
+   "amount": "112.98",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0121",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01067"
+   ],
+   "right": [
+    "txn:ch_00074"
+   ],
+   "amount": "93.36",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0122",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01001"
+   ],
+   "right": [
+    "txn:ch_00001"
+   ],
+   "amount": "141.64",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0123",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01012"
+   ],
+   "right": [
+    "txn:ch_00012"
+   ],
+   "amount": "119.18",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0124",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01075"
+   ],
+   "right": [
+    "txn:ch_00084"
+   ],
+   "amount": "20.11",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w01_bottega_lanza-0125",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01103"
+   ],
+   "right": [
+    "txn:ch_00113"
+   ],
+   "amount": "92.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0126",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01044"
+   ],
+   "right": [
+    "txn:ch_00050"
+   ],
+   "amount": "71.17",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0127",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01084"
+   ],
+   "right": [
+    "txn:ch_00093"
+   ],
+   "amount": "76.63",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0128",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01045"
+   ],
+   "right": [
+    "invoice:FT-2026-094"
+   ],
+   "amount": "366.01",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w01_bottega_lanza-0129",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01083"
+   ],
+   "right": [
+    "txn:ch_00092"
+   ],
+   "amount": "64.58",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0130",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:ORD-01087"
+   ],
+   "right": [
+    "txn:ch_00096"
+   ],
+   "amount": "150.44",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0131",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00119"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00119"
+   ],
+   "amount": "188.38",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w01_bottega_lanza-0132",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00059"
+   ],
+   "right": [
+    "payout:PO-0014"
+   ],
+   "amount": "65.02",
+   "why": "payout id and the net"
+  },
+  {
+   "id": "w01_bottega_lanza-0133",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00064",
+    "txn:ch_00065",
+    "txn:ch_00066",
+    "txn:ch_00067"
+   ],
+   "right": [
+    "payout:PO-0018"
+   ],
+   "amount": "419.38",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0134",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00095",
+    "txn:ch_00096",
+    "txn:ch_00097",
+    "txn:ch_00098"
+   ],
+   "right": [
+    "payout:PO-0023"
+   ],
+   "amount": "419.10",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0135",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00089",
+    "txn:ch_00092"
+   ],
+   "right": [
+    "payout:PO-0022"
+   ],
+   "amount": "187.13",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0136",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00042",
+    "txn:ch_00043",
+    "txn:ch_00044",
+    "txn:ch_00045",
+    "txn:ch_00046",
+    "txn:ch_00047"
+   ],
+   "right": [
+    "payout:PO-0010"
+   ],
+   "amount": "360.45",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0137",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00117"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00117"
+   ],
+   "amount": "127.52",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w01_bottega_lanza-0138",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00048"
+   ],
+   "right": [
+    "payout:PO-0012"
+   ],
+   "amount": "180.33",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0139",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00116"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00116"
+   ],
+   "amount": "180.70",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w01_bottega_lanza-0140",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00122"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00122"
+   ],
+   "amount": "107.34",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w01_bottega_lanza-0141",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00102",
+    "txn:ch_00103",
+    "txn:ch_00106",
+    "txn:ch_00107",
+    "txn:ch_00108",
+    "txn:ch_00109",
+    "txn:ch_00110"
+   ],
+   "right": [
+    "payout:PO-0026"
+   ],
+   "amount": "523.79",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0142",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00016",
+    "txn:ch_00017",
+    "txn:ch_00018",
+    "txn:ch_00019"
+   ],
+   "right": [
+    "payout:PO-0005"
+   ],
+   "amount": "62.11",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0143",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00035",
+    "txn:ch_00036",
+    "txn:ch_00037",
+    "txn:ch_00038",
+    "txn:ch_00039",
+    "txn:ch_00040",
+    "txn:ch_00041"
+   ],
+   "right": [
+    "payout:PO-0011"
+   ],
+   "amount": "659.83",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0144",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00118"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00118"
+   ],
+   "amount": "38.60",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w01_bottega_lanza-0145",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00001",
+    "txn:ch_00002",
+    "txn:ch_00003",
+    "txn:ch_00004",
+    "txn:ch_00005",
+    "txn:ch_00006"
+   ],
+   "right": [
+    "payout:PO-0001"
+   ],
+   "amount": "653.52",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0146",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00120"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00120"
+   ],
+   "amount": "151.86",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w01_bottega_lanza-0147",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00058"
+   ],
+   "right": [
+    "payout:PO-0015"
+   ],
+   "amount": "65.02",
+   "why": "payout id and the net"
+  },
+  {
+   "id": "w01_bottega_lanza-0148",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00056",
+    "txn:ch_00057",
+    "txn:ch_00061",
+    "txn:ch_00062",
+    "txn:ch_00063"
+   ],
+   "right": [
+    "payout:PO-0016"
+   ],
+   "amount": "617.82",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0149",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00015",
+    "txn:ch_00020",
+    "txn:ch_00024"
+   ],
+   "right": [
+    "payout:PO-0006"
+   ],
+   "amount": "324.56",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0150",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00026",
+    "txn:ch_00027",
+    "txn:ch_00028",
+    "txn:ch_00030",
+    "txn:ch_00031",
+    "txn:ch_00032",
+    "txn:ch_00033",
+    "txn:ch_00034"
+   ],
+   "right": [
+    "payout:PO-0008"
+   ],
+   "amount": "266.98",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0151",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00088",
+    "txn:ch_00090",
+    "txn:ch_00091",
+    "txn:ch_00093",
+    "txn:ch_00094"
+   ],
+   "right": [
+    "payout:PO-0024"
+   ],
+   "amount": "582.36",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0152",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00104",
+    "txn:ch_00105"
+   ],
+   "right": [
+    "payout:PO-0027"
+   ],
+   "amount": "111.27",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0153",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00099",
+    "txn:ch_00100",
+    "txn:ch_00101"
+   ],
+   "right": [
+    "payout:PO-0025"
+   ],
+   "amount": "413.61",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0154",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00072",
+    "txn:ch_00073",
+    "txn:ch_00074",
+    "txn:ch_00075",
+    "txn:ch_00076",
+    "txn:ch_00077",
+    "txn:ch_00078",
+    "txn:ch_00079",
+    "txn:ch_00080",
+    "txn:ch_00081"
+   ],
+   "right": [
+    "payout:PO-0020"
+   ],
+   "amount": "485.72",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0155",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00082",
+    "txn:ch_00083",
+    "txn:ch_00084",
+    "txn:ch_00085",
+    "txn:ch_00086",
+    "txn:ch_00087"
+   ],
+   "right": [
+    "payout:PO-0021"
+   ],
+   "amount": "409.01",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0156",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00007",
+    "txn:ch_00009",
+    "txn:ch_00010"
+   ],
+   "right": [
+    "payout:PO-0002"
+   ],
+   "amount": "270.23",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0157",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00008"
+   ],
+   "right": [
+    "payout:PO-0004"
+   ],
+   "amount": "138.28",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0158",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00011",
+    "txn:ch_00012",
+    "txn:ch_00013",
+    "txn:ch_00014"
+   ],
+   "right": [
+    "payout:PO-0003"
+   ],
+   "amount": "216.66",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0159",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00121"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00121"
+   ],
+   "amount": "42.70",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w01_bottega_lanza-0160",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00021",
+    "txn:ch_00022",
+    "txn:ch_00023",
+    "txn:ch_00025"
+   ],
+   "right": [
+    "payout:PO-0007"
+   ],
+   "amount": "191.66",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0161",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00068",
+    "txn:ch_00069",
+    "txn:ch_00070",
+    "txn:ch_00071"
+   ],
+   "right": [
+    "payout:PO-0019"
+   ],
+   "amount": "371.09",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0162",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00029"
+   ],
+   "right": [
+    "payout:PO-0009"
+   ],
+   "amount": "120.64",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0163",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00050",
+    "txn:ch_00060"
+   ],
+   "right": [
+    "payout:PO-0017"
+   ],
+   "amount": "172.75",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0164",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00111",
+    "txn:ch_00112",
+    "txn:ch_00113",
+    "txn:ch_00114",
+    "txn:ch_00115"
+   ],
+   "right": [
+    "payout:PO-0028"
+   ],
+   "amount": "473.82",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w01_bottega_lanza-0165",
+   "leg": "payouts",
+   "type": "one_line_without_payout_id",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00049",
+    "txn:ch_00051",
+    "txn:ch_00052",
+    "txn:ch_00053",
+    "txn:ch_00054",
+    "txn:ch_00055"
+   ],
+   "right": [
+    "payout:PO-0013"
+   ],
+   "amount": "63.91",
+   "why": "the only unassigned line makes the payout to the cent"
+  },
+  {
+   "id": "w01_bottega_lanza-0166",
+   "leg": "cash",
+   "type": "prepayment_quotes_order",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-071"
+   ],
+   "right": [
+    "bank:M00035"
+   ],
+   "amount": "685.46",
+   "why": "order number, payer and amount; invoiced after the money came"
+  },
+  {
+   "id": "w01_bottega_lanza-0167",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-102"
+   ],
+   "right": [
+    "bank:M00085"
+   ],
+   "amount": "244.03",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0168",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-097"
+   ],
+   "right": [
+    "bank:M00074"
+   ],
+   "amount": "247.54",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0169",
+   "leg": "cash",
+   "type": "number_of_another_customer",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-095"
+   ],
+   "right": [
+    "bank:M00078"
+   ],
+   "pivot": [
+    "bank:M00078"
+   ],
+   "amount": "344.21",
+   "why": "quotes another customer's invoice, amount of his own"
+  },
+  {
+   "id": "w01_bottega_lanza-0170",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-070"
+   ],
+   "right": [
+    "bank:M00044"
+   ],
+   "amount": "2517.12",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w01_bottega_lanza-0171",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-078"
+   ],
+   "right": [
+    "bank:M00057"
+   ],
+   "amount": "416.79",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0172",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00102"
+   ],
+   "pivot": [
+    "bank:M00102"
+   ],
+   "amount": "-351.41",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0173",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0022"
+   ],
+   "right": [
+    "bank:M00124"
+   ],
+   "amount": "187.13",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0174",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-067"
+   ],
+   "right": [
+    "bank:M00039"
+   ],
+   "amount": "185.24",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w01_bottega_lanza-0175",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0023"
+   ],
+   "right": [
+    "bank:M00130"
+   ],
+   "amount": "419.10",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0176",
+   "leg": "cash",
+   "type": "family_member_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-120"
+   ],
+   "right": [
+    "bank:M00107"
+   ],
+   "pivot": [
+    "bank:M00107"
+   ],
+   "amount": "592.98",
+   "why": "only a surname and an amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0177",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-087"
+   ],
+   "right": [
+    "bank:M00073"
+   ],
+   "amount": "3428.45",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0178",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:vetrina|2026-03-04|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:vetrina|2026-03-04|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w01_bottega_lanza-0179",
+   "leg": "cash",
+   "type": "invoice_of_recalled_payment",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-061"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-061"
+   ],
+   "amount": "1209.74",
+   "why": "the money went back"
+  },
+  {
+   "id": "w01_bottega_lanza-0180",
+   "leg": "cash",
+   "type": "listed_charge_too_large_a_share",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-044"
+   ],
+   "right": [
+    "bank:M00015"
+   ],
+   "pivot": [
+    "bank:M00015"
+   ],
+   "amount": "183.40",
+   "why": "a listed charge, but more than a twentieth of the invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0181",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-127"
+   ],
+   "right": [
+    "bank:M00120"
+   ],
+   "amount": "1573.85",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0182",
+   "leg": "cash",
+   "type": "withholding_tax_kept",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-045"
+   ],
+   "right": [
+    "bank:M00011"
+   ],
+   "pivot": [
+    "bank:M00011"
+   ],
+   "amount": "1880.00",
+   "why": "withheld on his own account; the certificate is not in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0183",
+   "leg": "cash",
+   "type": "supplier",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00049"
+   ],
+   "pivot": [
+    "bank:M00049"
+   ],
+   "amount": "-378.18",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0184",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00069",
+    "bank:M00071"
+   ],
+   "amount": "0.00",
+   "why": "same name and amount, the bank says that it corrects the day"
+  },
+  {
+   "id": "w01_bottega_lanza-0185",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0026"
+   ],
+   "right": [
+    "bank:M00138"
+   ],
+   "amount": "523.79",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0186",
+   "leg": "cash",
+   "type": "listed_charge_foreign_payer",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-060"
+   ],
+   "right": [
+    "bank:M00029"
+   ],
+   "pivot": [
+    "bank:M00029"
+   ],
+   "amount": "1260.49",
+   "why": "short by a listed charge, but not from the customer"
+  },
+  {
+   "id": "w01_bottega_lanza-0187",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00047"
+   ],
+   "amount": "-6.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w01_bottega_lanza-0188",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-043"
+   ],
+   "right": [
+    "bank:M00017"
+   ],
+   "amount": "504.94",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0189",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-074"
+   ],
+   "right": [
+    "bank:M00048"
+   ],
+   "amount": "2435.16",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w01_bottega_lanza-0190",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-107"
+   ],
+   "right": [
+    "bank:M00087"
+   ],
+   "amount": "1095.09",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w01_bottega_lanza-0191",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:vetrina|2026-03-03|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:vetrina|2026-03-03|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w01_bottega_lanza-0192",
+   "leg": "cash",
+   "type": "sister_company_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-108"
+   ],
+   "right": [
+    "bank:M00092"
+   ],
+   "pivot": [
+    "bank:M00092"
+   ],
+   "amount": "505.65",
+   "why": "a company with a similar name and the amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0193",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-138"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-138"
+   ],
+   "amount": "894.93",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w01_bottega_lanza-0194",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-065"
+   ],
+   "right": [
+    "bank:M00037"
+   ],
+   "amount": "567.51",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0195",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00136"
+   ],
+   "pivot": [
+    "bank:M00136"
+   ],
+   "amount": "-888.43",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0196",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:vetrina|2026-02-27|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:vetrina|2026-02-27|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w01_bottega_lanza-0197",
+   "leg": "cash",
+   "type": "interest",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00059"
+   ],
+   "pivot": [
+    "bank:M00059"
+   ],
+   "amount": "5.88",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0198",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-076"
+   ],
+   "right": [
+    "bank:M00062"
+   ],
+   "amount": "1429.68",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0199",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-113"
+   ],
+   "right": [
+    "bank:M00108"
+   ],
+   "amount": "750.15",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0200",
+   "leg": "cash",
+   "type": "old_number_quoted_again",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-092"
+   ],
+   "right": [
+    "bank:M00070"
+   ],
+   "pivot": [
+    "bank:M00070"
+   ],
+   "amount": "881.33",
+   "why": "amount of the new invoice, number of the paid one"
+  },
+  {
+   "id": "w01_bottega_lanza-0201",
+   "leg": "cash",
+   "type": "payout_in_two_bank_lines",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0007"
+   ],
+   "right": [
+    "bank:M00032",
+    "bank:M00033"
+   ],
+   "amount": "191.66",
+   "why": "both name the payout and make it"
+  },
+  {
+   "id": "w01_bottega_lanza-0202",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-125"
+   ],
+   "right": [
+    "bank:M00115"
+   ],
+   "amount": "185.24",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w01_bottega_lanza-0203",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0013"
+   ],
+   "right": [
+    "bank:M00064"
+   ],
+   "amount": "63.91",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0204",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00122"
+   ],
+   "amount": "-6.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w01_bottega_lanza-0205",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-106"
+   ],
+   "right": [
+    "bank:M00090"
+   ],
+   "amount": "2642.94",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0206",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0016"
+   ],
+   "right": [
+    "bank:M00081"
+   ],
+   "amount": "617.82",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0207",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-075"
+   ],
+   "right": [
+    "bank:M00054"
+   ],
+   "amount": "2103.66",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0208",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-042"
+   ],
+   "right": [
+    "bank:M00005"
+   ],
+   "amount": "546.47",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w01_bottega_lanza-0209",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-114"
+   ],
+   "right": [
+    "bank:M00113"
+   ],
+   "amount": "2423.98",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0210",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-118",
+    "invoice:FT-2026-122"
+   ],
+   "right": [
+    "bank:M00114"
+   ],
+   "amount": "797.05",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w01_bottega_lanza-0211",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-140"
+   ],
+   "right": [
+    "bank:M00135"
+   ],
+   "amount": "3795.19",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0212",
+   "leg": "cash",
+   "type": "family_member_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-104"
+   ],
+   "right": [
+    "bank:M00089"
+   ],
+   "amount": "152.50",
+   "why": "number and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0213",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-090"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-090"
+   ],
+   "amount": "745.22",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w01_bottega_lanza-0214",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0024"
+   ],
+   "right": [
+    "bank:M00131"
+   ],
+   "amount": "582.36",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0215",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-129"
+   ],
+   "right": [
+    "bank:M00129"
+   ],
+   "amount": "302.61",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0216",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-123"
+   ],
+   "right": [
+    "bank:M00112"
+   ],
+   "amount": "772.15",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0217",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-131"
+   ],
+   "right": [
+    "bank:M00127"
+   ],
+   "amount": "416.41",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0218",
+   "leg": "cash",
+   "type": "paid_in_two_parts",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-109"
+   ],
+   "right": [
+    "bank:M00095",
+    "bank:M00110"
+   ],
+   "amount": "2998.44",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0219",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0027"
+   ],
+   "right": [
+    "bank:M00137"
+   ],
+   "amount": "111.27",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0220",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-048"
+   ],
+   "right": [
+    "bank:M00007"
+   ],
+   "amount": "185.24",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w01_bottega_lanza-0221",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0009"
+   ],
+   "right": [
+    "bank:M00045"
+   ],
+   "amount": "120.64",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0222",
+   "leg": "cash",
+   "type": "supplier",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00126"
+   ],
+   "pivot": [
+    "bank:M00126"
+   ],
+   "amount": "-97.93",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0223",
+   "leg": "cash",
+   "type": "cash_deposit_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-058"
+   ],
+   "right": [
+    "bank:M00020"
+   ],
+   "amount": "127.95",
+   "why": "number and amount on the slip"
+  },
+  {
+   "id": "w01_bottega_lanza-0224",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-139"
+   ],
+   "right": [
+    "bank:M00139"
+   ],
+   "amount": "153.87",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0225",
+   "leg": "cash",
+   "type": "credit_note_netted_named",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-069",
+    "invoice:FT-2026-073"
+   ],
+   "right": [
+    "bank:M00050"
+   ],
+   "amount": "1917.64",
+   "why": "both numbers, payer, the difference ties"
+  },
+  {
+   "id": "w01_bottega_lanza-0226",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-116"
+   ],
+   "right": [
+    "bank:M00105"
+   ],
+   "amount": "1796.87",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0227",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-128"
+   ],
+   "right": [
+    "bank:M00121"
+   ],
+   "amount": "-248.54",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w01_bottega_lanza-0228",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0001"
+   ],
+   "right": [
+    "bank:M00003"
+   ],
+   "amount": "653.52",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0229",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-103"
+   ],
+   "right": [
+    "bank:M00098"
+   ],
+   "amount": "587.29",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0230",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00051"
+   ],
+   "pivot": [
+    "bank:M00051"
+   ],
+   "amount": "-965.67",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0231",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:vetrina|2026-02-28|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:vetrina|2026-02-28|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w01_bottega_lanza-0232",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:vetrina|2026-03-02|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:vetrina|2026-03-02|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w01_bottega_lanza-0233",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-111"
+   ],
+   "right": [
+    "bank:M00097",
+    "bank:M00099"
+   ],
+   "pivot": [
+    "bank:M00097",
+    "bank:M00099"
+   ],
+   "amount": "618.80",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w01_bottega_lanza-0234",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-047"
+   ],
+   "right": [
+    "bank:M00021"
+   ],
+   "amount": "2014.85",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0235",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-119"
+   ],
+   "right": [
+    "bank:M00106"
+   ],
+   "amount": "2588.71",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0236",
+   "leg": "cash",
+   "type": "supplier",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00038"
+   ],
+   "pivot": [
+    "bank:M00038"
+   ],
+   "amount": "-92.26",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0237",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0019"
+   ],
+   "right": [
+    "bank:M00096"
+   ],
+   "amount": "371.09",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0238",
+   "leg": "cash",
+   "type": "invoice_cancelled_by_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-094",
+    "invoice:FT-2026-101"
+   ],
+   "right": [],
+   "amount": "0.00",
+   "why": "same customer, order and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0239",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00027"
+   ],
+   "pivot": [
+    "bank:M00027"
+   ],
+   "amount": "-982.67",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0240",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-056"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-056"
+   ],
+   "amount": "1152.32",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w01_bottega_lanza-0241",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0025"
+   ],
+   "right": [
+    "bank:M00133"
+   ],
+   "amount": "413.61",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0242",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-063"
+   ],
+   "right": [
+    "bank:M00034"
+   ],
+   "amount": "1869.62",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0243",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00063",
+    "bank:M00066"
+   ],
+   "amount": "0.00",
+   "why": "ten times the amount, taken back by the bank"
+  },
+  {
+   "id": "w01_bottega_lanza-0244",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-066"
+   ],
+   "right": [
+    "bank:M00042"
+   ],
+   "amount": "400.93",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0245",
+   "leg": "cash",
+   "type": "family_member_names_customer",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-130"
+   ],
+   "right": [
+    "bank:M00123"
+   ],
+   "amount": "337.98",
+   "why": "names the customer in full, amount to the cent, his only invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0246",
+   "leg": "cash",
+   "type": "unlisted_charge_deducted",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-052"
+   ],
+   "right": [
+    "bank:M00018"
+   ],
+   "pivot": [
+    "bank:M00018"
+   ],
+   "amount": "1404.46",
+   "why": "short by something nobody agreed"
+  },
+  {
+   "id": "w01_bottega_lanza-0247",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0017"
+   ],
+   "right": [
+    "bank:M00082"
+   ],
+   "amount": "172.75",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0248",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0008"
+   ],
+   "right": [
+    "bank:M00040"
+   ],
+   "amount": "266.98",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0249",
+   "leg": "cash",
+   "type": "invoice_of_card_order",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-121"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-121"
+   ],
+   "amount": "142.91",
+   "why": "nobody paid it at the bank"
+  },
+  {
+   "id": "w01_bottega_lanza-0250",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-136"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-136"
+   ],
+   "amount": "2534.87",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w01_bottega_lanza-0251",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-135"
+   ],
+   "right": [
+    "bank:M00125"
+   ],
+   "amount": "1149.08",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0252",
+   "leg": "cash",
+   "type": "ads_charge_differs",
+   "expect": "ask",
+   "left": [
+    "ad:vetrina|2026-02-19|EUR",
+    "ad:vetrina|2026-02-20|EUR",
+    "ad:vetrina|2026-02-21|EUR",
+    "ad:vetrina|2026-02-22|EUR",
+    "ad:vetrina|2026-02-23|EUR",
+    "ad:vetrina|2026-02-24|EUR",
+    "ad:vetrina|2026-02-25|EUR"
+   ],
+   "right": [
+    "bank:M00019"
+   ],
+   "pivot": [
+    "bank:M00019"
+   ],
+   "amount": "-544.04",
+   "why": "charged more than the spend of any run of days"
+  },
+  {
+   "id": "w01_bottega_lanza-0253",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0028"
+   ],
+   "right": [
+    "bank:M00140"
+   ],
+   "amount": "473.82",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0254",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-110"
+   ],
+   "right": [
+    "bank:M00100"
+   ],
+   "amount": "500.10",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0255",
+   "leg": "cash",
+   "type": "duplicate_payment_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00094"
+   ],
+   "amount": "-631.99",
+   "why": "sent back to the same payer, quotes the invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0256",
+   "leg": "cash",
+   "type": "cash_deposit_takings",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00093"
+   ],
+   "pivot": [
+    "bank:M00093"
+   ],
+   "amount": "2400.00",
+   "why": "no document of this amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0257",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-053"
+   ],
+   "right": [
+    "bank:M00009"
+   ],
+   "pivot": [
+    "bank:M00009"
+   ],
+   "amount": "1744.64",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w01_bottega_lanza-0258",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-084"
+   ],
+   "right": [
+    "bank:M00068"
+   ],
+   "amount": "1597.71",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w01_bottega_lanza-0259",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0012"
+   ],
+   "right": [
+    "bank:M00060"
+   ],
+   "amount": "180.33",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0260",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00128"
+   ],
+   "pivot": [
+    "bank:M00128"
+   ],
+   "amount": "-752.77",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0261",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-068"
+   ],
+   "right": [
+    "bank:M00046"
+   ],
+   "amount": "468.62",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0262",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-126"
+   ],
+   "right": [
+    "bank:M00119"
+   ],
+   "amount": "190.56",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0263",
+   "leg": "cash",
+   "type": "cash_deposit_amount_only",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-083"
+   ],
+   "right": [
+    "bank:M00056"
+   ],
+   "pivot": [
+    "bank:M00056"
+   ],
+   "amount": "344.54",
+   "why": "an amount alone is never enough"
+  },
+  {
+   "id": "w01_bottega_lanza-0264",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0020"
+   ],
+   "right": [
+    "bank:M00109"
+   ],
+   "amount": "485.72",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0265",
+   "leg": "cash",
+   "type": "two_payouts_in_one_bank_line",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0011",
+    "payout:PO-0010"
+   ],
+   "right": [
+    "bank:M00052"
+   ],
+   "amount": "1020.28",
+   "why": "both payouts named, the sum ties"
+  },
+  {
+   "id": "w01_bottega_lanza-0266",
+   "leg": "cash",
+   "type": "two_payments_do_not_make_it",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-057"
+   ],
+   "right": [
+    "bank:M00022",
+    "bank:M00030"
+   ],
+   "pivot": [
+    "bank:M00022",
+    "bank:M00030"
+   ],
+   "amount": "2699.99",
+   "why": "two payments that do not make the invoice and do not say why"
+  },
+  {
+   "id": "w01_bottega_lanza-0267",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00141"
+   ],
+   "amount": "-6.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w01_bottega_lanza-0268",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-080"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-080"
+   ],
+   "amount": "289.68",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w01_bottega_lanza-0269",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00026",
+    "bank:M00031"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w01_bottega_lanza-0270",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-088"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-088"
+   ],
+   "amount": "1448.88",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w01_bottega_lanza-0271",
+   "leg": "cash",
+   "type": "customer_renamed_old_name_shown",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-046"
+   ],
+   "right": [
+    "bank:M00010"
+   ],
+   "amount": "522.48",
+   "why": "the payer gives the old name too, amount to the cent"
+  },
+  {
+   "id": "w01_bottega_lanza-0272",
+   "leg": "cash",
+   "type": "interest",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00001"
+   ],
+   "pivot": [
+    "bank:M00001"
+   ],
+   "amount": "5.32",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0273",
+   "leg": "cash",
+   "type": "interest",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00012"
+   ],
+   "pivot": [
+    "bank:M00012"
+   ],
+   "amount": "4.94",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0274",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0005"
+   ],
+   "right": [
+    "bank:M00024"
+   ],
+   "amount": "62.11",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0275",
+   "leg": "cash",
+   "type": "instant_transfer_on_sunday",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-086"
+   ],
+   "right": [
+    "bank:M00055"
+   ],
+   "amount": "254.07",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0276",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-115"
+   ],
+   "right": [
+    "bank:M00103"
+   ],
+   "amount": "2335.80",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0277",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-041"
+   ],
+   "right": [
+    "bank:M00006"
+   ],
+   "amount": "943.85",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0278",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00016"
+   ],
+   "amount": "-6.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w01_bottega_lanza-0279",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-117"
+   ],
+   "right": [
+    "bank:M00104"
+   ],
+   "amount": "2140.37",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0280",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-124"
+   ],
+   "right": [
+    "bank:M00116"
+   ],
+   "amount": "2216.65",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0281",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0021"
+   ],
+   "right": [
+    "bank:M00118"
+   ],
+   "amount": "409.01",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0282",
+   "leg": "cash",
+   "type": "cash_deposit_sum_of_two_customers",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-059",
+    "invoice:FT-2026-062"
+   ],
+   "right": [
+    "bank:M00025"
+   ],
+   "pivot": [
+    "bank:M00025"
+   ],
+   "amount": "503.82",
+   "why": "the sum of two invoices of two people, nothing said"
+  },
+  {
+   "id": "w01_bottega_lanza-0283",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-134"
+   ],
+   "right": [
+    "bank:M00134"
+   ],
+   "amount": "1653.17",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0284",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0018"
+   ],
+   "right": [
+    "bank:M00091"
+   ],
+   "amount": "419.38",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0285",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0004"
+   ],
+   "right": [
+    "bank:M00014"
+   ],
+   "amount": "138.28",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0286",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:vetrina|2026-02-05|EUR",
+    "ad:vetrina|2026-02-06|EUR",
+    "ad:vetrina|2026-02-07|EUR",
+    "ad:vetrina|2026-02-08|EUR",
+    "ad:vetrina|2026-02-09|EUR",
+    "ad:vetrina|2026-02-10|EUR",
+    "ad:vetrina|2026-02-11|EUR"
+   ],
+   "right": [
+    "bank:M00004"
+   ],
+   "amount": "-372.20",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w01_bottega_lanza-0287",
+   "leg": "cash",
+   "type": "two_equal_invoices_one_payment",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-079",
+    "invoice:FT-2026-082"
+   ],
+   "right": [
+    "bank:M00061"
+   ],
+   "pivot": [
+    "bank:M00061"
+   ],
+   "amount": "779.15",
+   "why": "two equal open invoices, no number"
+  },
+  {
+   "id": "w01_bottega_lanza-0288",
+   "leg": "cash",
+   "type": "unknown_payer_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-077"
+   ],
+   "right": [
+    "bank:M00053"
+   ],
+   "pivot": [
+    "bank:M00053"
+   ],
+   "amount": "583.61",
+   "why": "a stranger and an amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0289",
+   "leg": "cash",
+   "type": "equal_monthly_one_open_at_a_time",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-099"
+   ],
+   "right": [
+    "bank:M00080"
+   ],
+   "amount": "185.24",
+   "why": "payer and amount; only one such invoice was open on the day"
+  },
+  {
+   "id": "w01_bottega_lanza-0290",
+   "leg": "cash",
+   "type": "credit_note_not_used",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-054"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-054"
+   ],
+   "amount": "-316.03",
+   "why": "not netted, not paid out"
+  },
+  {
+   "id": "w01_bottega_lanza-0291",
+   "leg": "cash",
+   "type": "one_payment_all_open_no_number",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-049",
+    "invoice:FT-2026-051",
+    "invoice:FT-2026-055"
+   ],
+   "right": [
+    "bank:M00023"
+   ],
+   "amount": "1282.17",
+   "why": "payer, and the sum of everything he owes to the cent"
+  },
+  {
+   "id": "w01_bottega_lanza-0292",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-112"
+   ],
+   "right": [
+    "bank:M00111"
+   ],
+   "amount": "3145.27",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0293",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-098"
+   ],
+   "right": [
+    "bank:M00079"
+   ],
+   "amount": "631.99",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0294",
+   "leg": "cash",
+   "type": "overpaid",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-091"
+   ],
+   "right": [
+    "bank:M00067"
+   ],
+   "pivot": [
+    "bank:M00067"
+   ],
+   "amount": "625.22",
+   "why": "more than the invoice, reason unknown"
+  },
+  {
+   "id": "w01_bottega_lanza-0295",
+   "leg": "cash",
+   "type": "payout_not_in_bank_export",
+   "expect": "open",
+   "left": [
+    "payout:PO-0002"
+   ],
+   "right": [],
+   "pivot": [
+    "payout:PO-0002"
+   ],
+   "amount": "270.23",
+   "why": "the day is missing in the bank export"
+  },
+  {
+   "id": "w01_bottega_lanza-0296",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:vetrina|2026-02-26|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:vetrina|2026-02-26|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w01_bottega_lanza-0297",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-072"
+   ],
+   "right": [
+    "bank:M00043"
+   ],
+   "amount": "2398.88",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0298",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-132",
+    "invoice:FT-2026-133",
+    "invoice:FT-2026-137"
+   ],
+   "right": [
+    "bank:M00132"
+   ],
+   "amount": "1783.14",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w01_bottega_lanza-0299",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00088"
+   ],
+   "amount": "-6.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w01_bottega_lanza-0300",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:vetrina|2026-02-12|EUR",
+    "ad:vetrina|2026-02-13|EUR",
+    "ad:vetrina|2026-02-14|EUR",
+    "ad:vetrina|2026-02-15|EUR",
+    "ad:vetrina|2026-02-16|EUR",
+    "ad:vetrina|2026-02-17|EUR",
+    "ad:vetrina|2026-02-18|EUR"
+   ],
+   "right": [
+    "bank:M00008"
+   ],
+   "amount": "-482.66",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w01_bottega_lanza-0301",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0006"
+   ],
+   "right": [
+    "bank:M00028"
+   ],
+   "amount": "324.56",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0302",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:M00086"
+   ],
+   "amount": "631.99",
+   "why": "the same number, payer and amount a second time"
+  },
+  {
+   "id": "w01_bottega_lanza-0303",
+   "leg": "cash",
+   "type": "number_not_in_the_files",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00036"
+   ],
+   "pivot": [
+    "bank:M00036"
+   ],
+   "amount": "247.26",
+   "why": "names a document that is not in the data; the payer has none here"
+  },
+  {
+   "id": "w01_bottega_lanza-0304",
+   "leg": "cash",
+   "type": "ad_platform_credit",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00117"
+   ],
+   "pivot": [
+    "bank:M00117"
+   ],
+   "amount": "22.96",
+   "why": "no document for the credit"
+  },
+  {
+   "id": "w01_bottega_lanza-0305",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:vetrina|2026-03-01|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:vetrina|2026-03-01|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w01_bottega_lanza-0306",
+   "leg": "cash",
+   "type": "tax",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:M00002"
+   ],
+   "pivot": [
+    "bank:M00002"
+   ],
+   "amount": "-778.26",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0307",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-105"
+   ],
+   "right": [
+    "bank:M00101"
+   ],
+   "amount": "2885.16",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0308",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:FT-2026-050"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:FT-2026-050"
+   ],
+   "amount": "361.09",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w01_bottega_lanza-0309",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-093"
+   ],
+   "right": [
+    "bank:M00084"
+   ],
+   "amount": "1995.25",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0310",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0003"
+   ],
+   "right": [
+    "bank:M00013"
+   ],
+   "amount": "216.66",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w01_bottega_lanza-0311",
+   "leg": "cash",
+   "type": "booked_again_by_bank",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-096"
+   ],
+   "right": [
+    "bank:M00072"
+   ],
+   "amount": "2265.16",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0312",
+   "leg": "cash",
+   "type": "withholding_tax_kept",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-064"
+   ],
+   "right": [
+    "bank:M00041"
+   ],
+   "pivot": [
+    "bank:M00041"
+   ],
+   "amount": "1768.00",
+   "why": "withheld on his own account; the certificate is not in the data"
+  },
+  {
+   "id": "w01_bottega_lanza-0313",
+   "leg": "cash",
+   "type": "two_equal_payouts",
+   "expect": "ask",
+   "left": [
+    "payout:PO-0014",
+    "payout:PO-0015"
+   ],
+   "right": [
+    "bank:M00077",
+    "bank:M00076"
+   ],
+   "pivot": [
+    "bank:M00077",
+    "bank:M00076"
+   ],
+   "amount": "130.04",
+   "why": "two equal payouts of one day, no number at the bank"
+  },
+  {
+   "id": "w01_bottega_lanza-0314",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-085"
+   ],
+   "right": [
+    "bank:M00065"
+   ],
+   "amount": "3225.79",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w01_bottega_lanza-0315",
+   "leg": "cash",
+   "type": "customer_named_like_processor",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-081"
+   ],
+   "right": [
+    "bank:M00058"
+   ],
+   "amount": "503.36",
+   "why": "number, payer and amount; not a payout"
+  },
+  {
+   "id": "w01_bottega_lanza-0316",
+   "leg": "cash",
+   "type": "listed_charge_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:FT-2026-089"
+   ],
+   "right": [
+    "bank:M00083"
+   ],
+   "pivot": [
+    "bank:M00083"
+   ],
+   "amount": "709.53",
+   "why": "short by a listed charge, but names no invoice"
+  },
+  {
+   "id": "w01_bottega_lanza-0317",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:FT-2026-100"
+   ],
+   "right": [
+    "bank:M00075"
+   ],
+   "amount": "-83.36",
+   "why": "number, customer and amount of the credit note"
+  }
+ ]
+}

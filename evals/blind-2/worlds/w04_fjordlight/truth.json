@@ -1,0 +1,5621 @@
+{
+ "cases": [
+  {
+   "id": "w04_fjordlight-0001",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1014"
+   ],
+   "right": [
+    "txn:ch_00014"
+   ],
+   "amount": "55.26",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0002",
+   "leg": "sales",
+   "type": "cancelled_but_charged",
+   "expect": "ask",
+   "left": [
+    "order:KJ-1120"
+   ],
+   "right": [
+    "txn:ch_00129"
+   ],
+   "pivot": [
+    "txn:ch_00129"
+   ],
+   "amount": "242.50",
+   "why": "cancelled in the shop, charged by the processor, not refunded"
+  },
+  {
+   "id": "w04_fjordlight-0003",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1037"
+   ],
+   "right": [
+    "txn:ch_00037"
+   ],
+   "amount": "219.24",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0004",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1039"
+   ],
+   "right": [
+    "txn:ch_00039"
+   ],
+   "amount": "2517.24",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0005",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0008"
+   ],
+   "right": [
+    "txn:ch_00076"
+   ],
+   "amount": "-25.69",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w04_fjordlight-0006",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0004"
+   ],
+   "right": [
+    "invoice:F10479"
+   ],
+   "amount": "-100.26",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w04_fjordlight-0007",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1003"
+   ],
+   "right": [
+    "txn:ch_00003"
+   ],
+   "amount": "222.98",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0008",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1131"
+   ],
+   "right": [
+    "txn:ch_00142"
+   ],
+   "amount": "1490.54",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0009",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1113"
+   ],
+   "right": [
+    "txn:ch_00120"
+   ],
+   "amount": "964.21",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0010",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1052"
+   ],
+   "right": [
+    "txn:ch_00051"
+   ],
+   "amount": "208.78",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0011",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1056"
+   ],
+   "right": [
+    "txn:ch_00059"
+   ],
+   "amount": "368.95",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0012",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1058"
+   ],
+   "right": [
+    "txn:ch_00061"
+   ],
+   "amount": "222.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0013",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1028"
+   ],
+   "right": [
+    "txn:ch_00029"
+   ],
+   "amount": "2289.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0014",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1044"
+   ],
+   "right": [
+    "txn:ch_00044"
+   ],
+   "amount": "280.79",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0015",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1109"
+   ],
+   "right": [
+    "txn:ch_00113"
+   ],
+   "amount": "201.30",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0016",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1126"
+   ],
+   "right": [
+    "txn:ch_00136"
+   ],
+   "amount": "2483.30",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0017",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1010"
+   ],
+   "right": [
+    "txn:ch_00010"
+   ],
+   "amount": "702.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0018",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1089"
+   ],
+   "right": [
+    "invoice:F10526"
+   ],
+   "amount": "1154.10",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w04_fjordlight-0019",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1018"
+   ],
+   "right": [
+    "txn:ch_00018"
+   ],
+   "amount": "127.93",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0020",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1049"
+   ],
+   "right": [
+    "txn:ch_00050"
+   ],
+   "amount": "370.37",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0021",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1140"
+   ],
+   "right": [
+    "txn:ch_00155"
+   ],
+   "amount": "1695.64",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0022",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1114"
+   ],
+   "right": [
+    "txn:ch_00121"
+   ],
+   "amount": "2133.66",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0023",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1076"
+   ],
+   "right": [
+    "txn:ch_00081"
+   ],
+   "amount": "1993.46",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0024",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1104"
+   ],
+   "right": [
+    "txn:ch_00107"
+   ],
+   "amount": "1952.80",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0025",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00118"
+   ],
+   "amount": "118.71",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w04_fjordlight-0026",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00054"
+   ],
+   "amount": "-270.52",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w04_fjordlight-0027",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0011"
+   ],
+   "right": [
+    "txn:ch_00140"
+   ],
+   "amount": "-194.86",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w04_fjordlight-0028",
+   "leg": "sales",
+   "type": "order_never_charged",
+   "expect": "open",
+   "left": [
+    "order:KJ-1031"
+   ],
+   "right": [],
+   "pivot": [
+    "order:KJ-1031"
+   ],
+   "amount": "283.19",
+   "why": "paid in the shop, no charge anywhere"
+  },
+  {
+   "id": "w04_fjordlight-0029",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1059"
+   ],
+   "right": [
+    "txn:ch_00062"
+   ],
+   "amount": "296.13",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0030",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1065"
+   ],
+   "right": [
+    "txn:ch_00069"
+   ],
+   "amount": "118.49",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0031",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1045"
+   ],
+   "right": [
+    "txn:ch_00045",
+    "txn:ch_00046"
+   ],
+   "amount": "83.23",
+   "why": "both charges name the order and make it"
+  },
+  {
+   "id": "w04_fjordlight-0032",
+   "leg": "sales",
+   "type": "shop_refund_not_executed",
+   "expect": "open",
+   "left": [
+    "shop_refund:RF-0002"
+   ],
+   "right": [],
+   "pivot": [
+    "shop_refund:RF-0002"
+   ],
+   "amount": "83.51",
+   "why": "the processor has not refunded"
+  },
+  {
+   "id": "w04_fjordlight-0033",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1016"
+   ],
+   "right": [
+    "txn:ch_00016"
+   ],
+   "amount": "115.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0034",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1074"
+   ],
+   "right": [
+    "invoice:F10509"
+   ],
+   "amount": "1556.72",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w04_fjordlight-0035",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1007"
+   ],
+   "right": [
+    "txn:ch_00007"
+   ],
+   "amount": "123.08",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0036",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1087"
+   ],
+   "right": [
+    "txn:ch_00092"
+   ],
+   "amount": "241.04",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0037",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1116"
+   ],
+   "right": [
+    "txn:ch_00125"
+   ],
+   "amount": "240.71",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0038",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1144"
+   ],
+   "right": [
+    "txn:ch_00159"
+   ],
+   "amount": "60.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0039",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1072"
+   ],
+   "right": [
+    "txn:ch_00078"
+   ],
+   "amount": "1823.95",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0040",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1137"
+   ],
+   "right": [
+    "txn:ch_00152"
+   ],
+   "amount": "474.92",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0041",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1100"
+   ],
+   "right": [
+    "txn:ch_00102"
+   ],
+   "amount": "1440.39",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0042",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1092"
+   ],
+   "right": [
+    "invoice:F10520"
+   ],
+   "amount": "576.32",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w04_fjordlight-0043",
+   "leg": "sales",
+   "type": "invoice_of_card_order",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "invoice:F10516"
+   ],
+   "pivot": [
+    "invoice:F10516"
+   ],
+   "amount": "299.99",
+   "why": "the order was paid by card; receipt or second claim?"
+  },
+  {
+   "id": "w04_fjordlight-0044",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1083"
+   ],
+   "right": [
+    "txn:ch_00088"
+   ],
+   "amount": "224.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0045",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1053"
+   ],
+   "right": [
+    "txn:ch_00052"
+   ],
+   "amount": "508.81",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0046",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1040"
+   ],
+   "right": [
+    "txn:ch_00040"
+   ],
+   "amount": "200.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0047",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1001"
+   ],
+   "right": [
+    "txn:ch_00001"
+   ],
+   "amount": "1595.51",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0048",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1025"
+   ],
+   "right": [
+    "txn:ch_00025"
+   ],
+   "amount": "272.80",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0049",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1115"
+   ],
+   "right": [
+    "txn:ch_00124"
+   ],
+   "amount": "661.32",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0050",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1021"
+   ],
+   "right": [
+    "txn:ch_00021"
+   ],
+   "amount": "2380.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0051",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1078"
+   ],
+   "right": [
+    "txn:ch_00083"
+   ],
+   "amount": "125.97",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0052",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1035"
+   ],
+   "right": [
+    "txn:ch_00035"
+   ],
+   "amount": "2409.36",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0053",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1133"
+   ],
+   "right": [
+    "txn:ch_00147"
+   ],
+   "amount": "1613.83",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0054",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1068"
+   ],
+   "right": [
+    "txn:ch_00072"
+   ],
+   "amount": "230.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0055",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1042"
+   ],
+   "right": [
+    "txn:ch_00042"
+   ],
+   "amount": "198.21",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0056",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1032"
+   ],
+   "right": [
+    "txn:ch_00032"
+   ],
+   "amount": "962.83",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0057",
+   "leg": "sales",
+   "type": "refund_larger_than_order",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0007"
+   ],
+   "right": [
+    "txn:ch_00073"
+   ],
+   "pivot": [
+    "txn:ch_00073"
+   ],
+   "amount": "-93.35",
+   "why": "the processor returned more than the shop and the order say"
+  },
+  {
+   "id": "w04_fjordlight-0058",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1079"
+   ],
+   "right": [
+    "txn:ch_00084"
+   ],
+   "amount": "482.18",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0059",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1106"
+   ],
+   "right": [
+    "txn:ch_00110"
+   ],
+   "amount": "435.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0060",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1027"
+   ],
+   "right": [
+    "txn:ch_00028"
+   ],
+   "amount": "1146.05",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0061",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1099"
+   ],
+   "right": [
+    "txn:ch_00101"
+   ],
+   "amount": "166.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0062",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1061"
+   ],
+   "right": [
+    "txn:ch_00064"
+   ],
+   "amount": "86.85",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0063",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1013"
+   ],
+   "right": [
+    "txn:ch_00013"
+   ],
+   "amount": "317.67",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0064",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1011"
+   ],
+   "right": [
+    "txn:ch_00011"
+   ],
+   "amount": "1869.74",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0065",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1075"
+   ],
+   "right": [
+    "txn:ch_00080"
+   ],
+   "amount": "177.54",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0066",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1090"
+   ],
+   "right": [
+    "txn:ch_00094"
+   ],
+   "amount": "2036.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0067",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1026"
+   ],
+   "right": [
+    "txn:ch_00026"
+   ],
+   "amount": "1377.35",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0068",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1138"
+   ],
+   "right": [
+    "txn:ch_00153"
+   ],
+   "amount": "228.86",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0069",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1006"
+   ],
+   "right": [
+    "txn:ch_00006"
+   ],
+   "amount": "269.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0070",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00119"
+   ],
+   "amount": "230.43",
+   "why": "the dispute was won"
+  },
+  {
+   "id": "w04_fjordlight-0071",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1033"
+   ],
+   "right": [
+    "txn:ch_00033"
+   ],
+   "amount": "385.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0072",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1136"
+   ],
+   "right": [
+    "txn:ch_00151"
+   ],
+   "amount": "1583.50",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0073",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1050"
+   ],
+   "right": [
+    "invoice:F10470"
+   ],
+   "amount": "501.29",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w04_fjordlight-0074",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0014"
+   ],
+   "right": [
+    "txn:ch_00150"
+   ],
+   "amount": "-146.77",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w04_fjordlight-0075",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1060"
+   ],
+   "right": [
+    "txn:ch_00063"
+   ],
+   "amount": "105.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0076",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1081"
+   ],
+   "right": [
+    "txn:ch_00086"
+   ],
+   "amount": "152.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0077",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1130"
+   ],
+   "right": [
+    "txn:ch_00141"
+   ],
+   "amount": "169.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0078",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1096"
+   ],
+   "right": [
+    "txn:ch_00098"
+   ],
+   "amount": "1084.53",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0079",
+   "leg": "sales",
+   "type": "refund_partial_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0006"
+   ],
+   "right": [
+    "txn:ch_00058"
+   ],
+   "amount": "-831.50",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w04_fjordlight-0080",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00068"
+   ],
+   "amount": "312.21",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w04_fjordlight-0081",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00130"
+   ],
+   "amount": "39.97",
+   "why": "the dispute was won"
+  },
+  {
+   "id": "w04_fjordlight-0082",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1009"
+   ],
+   "right": [
+    "txn:ch_00009"
+   ],
+   "amount": "313.37",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0083",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1020"
+   ],
+   "right": [
+    "txn:ch_00020"
+   ],
+   "amount": "25.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0084",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1093"
+   ],
+   "right": [
+    "txn:ch_00095"
+   ],
+   "amount": "39.97",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0085",
+   "leg": "sales",
+   "type": "charge_differs_from_order",
+   "expect": "ask",
+   "left": [
+    "order:KJ-1043"
+   ],
+   "right": [
+    "txn:ch_00043"
+   ],
+   "pivot": [
+    "txn:ch_00043"
+   ],
+   "amount": "129.49",
+   "why": "charged more than ordered"
+  },
+  {
+   "id": "w04_fjordlight-0086",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1117"
+   ],
+   "right": [
+    "txn:ch_00126"
+   ],
+   "amount": "194.86",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0087",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1005"
+   ],
+   "right": [
+    "txn:ch_00005"
+   ],
+   "amount": "270.52",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0088",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1004"
+   ],
+   "right": [
+    "txn:ch_00004"
+   ],
+   "amount": "2063.58",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0089",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1118"
+   ],
+   "right": [
+    "txn:ch_00127"
+   ],
+   "amount": "103.00",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0090",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1135"
+   ],
+   "right": [
+    "txn:ch_00149"
+   ],
+   "amount": "181.04",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0091",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1122"
+   ],
+   "right": [
+    "txn:ch_00132"
+   ],
+   "amount": "2092.74",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0092",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1057"
+   ],
+   "right": [
+    "txn:ch_00060"
+   ],
+   "amount": "1586.89",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0093",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1094"
+   ],
+   "right": [
+    "txn:ch_00096"
+   ],
+   "amount": "181.37",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0094",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1110"
+   ],
+   "right": [
+    "txn:ch_00114"
+   ],
+   "amount": "2140.16",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0095",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1029"
+   ],
+   "right": [
+    "txn:ch_00030"
+   ],
+   "amount": "41.18",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0096",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1048"
+   ],
+   "right": [
+    "txn:ch_00049"
+   ],
+   "amount": "683.81",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0097",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1054"
+   ],
+   "right": [
+    "txn:ch_00055"
+   ],
+   "amount": "1577.08",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0098",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00123"
+   ],
+   "amount": "-166.31",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w04_fjordlight-0099",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1084"
+   ],
+   "right": [
+    "txn:ch_00089"
+   ],
+   "amount": "1629.57",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0100",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1146"
+   ],
+   "right": [
+    "txn:ch_00161"
+   ],
+   "amount": "265.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0101",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1064"
+   ],
+   "right": [
+    "txn:ch_00067"
+   ],
+   "amount": "312.21",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0102",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1143"
+   ],
+   "right": [
+    "txn:ch_00158"
+   ],
+   "amount": "227.23",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0103",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1023"
+   ],
+   "right": [
+    "txn:ch_00023"
+   ],
+   "amount": "2054.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0104",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1034"
+   ],
+   "right": [
+    "txn:ch_00034"
+   ],
+   "amount": "589.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0105",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1105"
+   ],
+   "right": [
+    "txn:ch_00109"
+   ],
+   "amount": "336.92",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0106",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1127"
+   ],
+   "right": [
+    "txn:ch_00137"
+   ],
+   "amount": "1607.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0107",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1070"
+   ],
+   "right": [
+    "txn:ch_00074"
+   ],
+   "amount": "730.88",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0108",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1121"
+   ],
+   "right": [
+    "txn:ch_00131"
+   ],
+   "amount": "824.52",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0109",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1129"
+   ],
+   "right": [
+    "txn:ch_00139"
+   ],
+   "amount": "613.53",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0110",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1012"
+   ],
+   "right": [
+    "txn:ch_00012"
+   ],
+   "amount": "232.59",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0111",
+   "leg": "sales",
+   "type": "two_equal_refunds",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0012",
+    "shop_refund:RF-0013"
+   ],
+   "right": [
+    "txn:ch_00144",
+    "txn:ch_00145"
+   ],
+   "pivot": [
+    "txn:ch_00144",
+    "txn:ch_00145"
+   ],
+   "amount": "-58.06",
+   "why": "two equal refunds of one order on one day"
+  },
+  {
+   "id": "w04_fjordlight-0112",
+   "leg": "sales",
+   "type": "processor_refund_shop_does_not_know",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00108"
+   ],
+   "pivot": [
+    "txn:ch_00108"
+   ],
+   "amount": "-122.86",
+   "why": "no refund in the shop"
+  },
+  {
+   "id": "w04_fjordlight-0113",
+   "leg": "sales",
+   "type": "two_equal_orders_two_charges",
+   "expect": "ask",
+   "left": [
+    "order:KJ-1123",
+    "order:KJ-1125"
+   ],
+   "right": [
+    "txn:ch_00134",
+    "txn:ch_00135"
+   ],
+   "pivot": [
+    "txn:ch_00134",
+    "txn:ch_00135"
+   ],
+   "amount": "307.74",
+   "why": "one customer, two equal orders, charges without number"
+  },
+  {
+   "id": "w04_fjordlight-0114",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1103"
+   ],
+   "right": [
+    "txn:ch_00106"
+   ],
+   "amount": "233.61",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0115",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1062"
+   ],
+   "right": [
+    "txn:ch_00065"
+   ],
+   "amount": "304.26",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0116",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1030"
+   ],
+   "right": [
+    "txn:ch_00031"
+   ],
+   "amount": "62.23",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0117",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1066"
+   ],
+   "right": [
+    "txn:ch_00070"
+   ],
+   "amount": "154.11",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0118",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1119"
+   ],
+   "right": [
+    "txn:ch_00128"
+   ],
+   "amount": "690.12",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0119",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1055"
+   ],
+   "right": [
+    "txn:ch_00056"
+   ],
+   "amount": "1547.55",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0120",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1017"
+   ],
+   "right": [
+    "txn:ch_00017"
+   ],
+   "amount": "105.89",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0121",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1046"
+   ],
+   "right": [
+    "txn:ch_00047"
+   ],
+   "amount": "1168.09",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0122",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1139"
+   ],
+   "right": [
+    "txn:ch_00154"
+   ],
+   "amount": "203.76",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0123",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1002"
+   ],
+   "right": [
+    "txn:ch_00002"
+   ],
+   "amount": "559.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0124",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1008"
+   ],
+   "right": [
+    "txn:ch_00008"
+   ],
+   "amount": "2161.95",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0125",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1024"
+   ],
+   "right": [
+    "txn:ch_00024"
+   ],
+   "amount": "2359.43",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0126",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0005"
+   ],
+   "right": [
+    "txn:ch_00057"
+   ],
+   "amount": "-370.37",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w04_fjordlight-0127",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1101"
+   ],
+   "right": [
+    "txn:ch_00103"
+   ],
+   "amount": "146.77",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0128",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1128"
+   ],
+   "right": [
+    "txn:ch_00138"
+   ],
+   "amount": "1716.45",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0129",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1142"
+   ],
+   "right": [
+    "txn:ch_00157"
+   ],
+   "amount": "297.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0130",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1112"
+   ],
+   "right": [
+    "txn:ch_00117"
+   ],
+   "amount": "118.71",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0131",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1077"
+   ],
+   "right": [
+    "txn:ch_00082"
+   ],
+   "amount": "629.09",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0132",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1069"
+   ],
+   "right": [
+    "invoice:F10493"
+   ],
+   "amount": "131.93",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w04_fjordlight-0133",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1047"
+   ],
+   "right": [
+    "txn:ch_00048"
+   ],
+   "amount": "977.22",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0134",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00105"
+   ],
+   "amount": "-230.43",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w04_fjordlight-0135",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1134"
+   ],
+   "right": [
+    "txn:ch_00148"
+   ],
+   "amount": "178.71",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0136",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1019"
+   ],
+   "right": [
+    "txn:ch_00019"
+   ],
+   "amount": "1909.75",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0137",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1022"
+   ],
+   "right": [
+    "txn:ch_00022"
+   ],
+   "amount": "836.38",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0138",
+   "leg": "sales",
+   "type": "cancelled_charged_refunded",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1071"
+   ],
+   "right": [
+    "txn:ch_00075"
+   ],
+   "amount": "34.10",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0139",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1041"
+   ],
+   "right": [
+    "txn:ch_00041"
+   ],
+   "amount": "1870.55",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0140",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1063"
+   ],
+   "right": [
+    "txn:ch_00066"
+   ],
+   "amount": "366.15",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0141",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0009"
+   ],
+   "right": [
+    "txn:ch_00077"
+   ],
+   "amount": "-34.10",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w04_fjordlight-0142",
+   "leg": "sales",
+   "type": "refund_partial",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0001"
+   ],
+   "right": [
+    "txn:ch_00027"
+   ],
+   "amount": "-94.41",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w04_fjordlight-0143",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1107"
+   ],
+   "right": [
+    "txn:ch_00111"
+   ],
+   "amount": "63.44",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0144",
+   "leg": "sales",
+   "type": "charge_of_unknown_order",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00143"
+   ],
+   "pivot": [
+    "txn:ch_00143"
+   ],
+   "amount": "54.48",
+   "why": "an order that is not in the shop"
+  },
+  {
+   "id": "w04_fjordlight-0145",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1098"
+   ],
+   "right": [
+    "txn:ch_00100"
+   ],
+   "amount": "829.29",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0146",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1067"
+   ],
+   "right": [
+    "txn:ch_00071"
+   ],
+   "amount": "197.53",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0147",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1145"
+   ],
+   "right": [
+    "txn:ch_00160"
+   ],
+   "amount": "1958.42",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0148",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1086"
+   ],
+   "right": [
+    "txn:ch_00091"
+   ],
+   "amount": "220.02",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0149",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1097"
+   ],
+   "right": [
+    "txn:ch_00099"
+   ],
+   "amount": "245.71",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0150",
+   "leg": "sales",
+   "type": "order_on_two_invoices",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1091"
+   ],
+   "right": [
+    "invoice:F10519",
+    "invoice:F10524"
+   ],
+   "amount": "618.44",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w04_fjordlight-0151",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1073"
+   ],
+   "right": [
+    "txn:ch_00079"
+   ],
+   "amount": "220.71",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0152",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1132"
+   ],
+   "right": [
+    "txn:ch_00146"
+   ],
+   "amount": "1323.32",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0153",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1088"
+   ],
+   "right": [
+    "txn:ch_00093"
+   ],
+   "amount": "299.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0154",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1095"
+   ],
+   "right": [
+    "txn:ch_00097"
+   ],
+   "amount": "2255.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0155",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1036"
+   ],
+   "right": [
+    "txn:ch_00036"
+   ],
+   "amount": "31.51",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0156",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1085"
+   ],
+   "right": [
+    "txn:ch_00090"
+   ],
+   "amount": "65.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0157",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1102"
+   ],
+   "right": [
+    "txn:ch_00104"
+   ],
+   "amount": "1224.23",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0158",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1015"
+   ],
+   "right": [
+    "txn:ch_00015"
+   ],
+   "amount": "2375.70",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0159",
+   "leg": "sales",
+   "type": "cancelled_without_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1051"
+   ],
+   "right": [],
+   "amount": "217.73",
+   "why": "cancelled and never charged"
+  },
+  {
+   "id": "w04_fjordlight-0160",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1141"
+   ],
+   "right": [
+    "txn:ch_00156"
+   ],
+   "amount": "1862.55",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0161",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1080"
+   ],
+   "right": [
+    "txn:ch_00085"
+   ],
+   "amount": "2318.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0162",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1082"
+   ],
+   "right": [
+    "txn:ch_00087"
+   ],
+   "amount": "219.34",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0163",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00115"
+   ],
+   "amount": "-39.97",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w04_fjordlight-0164",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1108"
+   ],
+   "right": [
+    "txn:ch_00112"
+   ],
+   "amount": "153.63",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w04_fjordlight-0165",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0010"
+   ],
+   "right": [
+    "invoice:F10496"
+   ],
+   "amount": "-131.93",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w04_fjordlight-0166",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1124"
+   ],
+   "right": [
+    "txn:ch_00133"
+   ],
+   "amount": "116.10",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0167",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1038"
+   ],
+   "right": [
+    "txn:ch_00038"
+   ],
+   "amount": "162.00",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0168",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0003"
+   ],
+   "right": [
+    "txn:ch_00053"
+   ],
+   "amount": "-1909.75",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w04_fjordlight-0169",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:KJ-1111"
+   ],
+   "right": [
+    "txn:ch_00116"
+   ],
+   "amount": "1051.42",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0170",
+   "leg": "sales",
+   "type": "duplicate_charge_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00122"
+   ],
+   "amount": "-118.71",
+   "why": "refund of the second charge, no shop refund"
+  },
+  {
+   "id": "w04_fjordlight-0171",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00083",
+    "txn:ch_00085",
+    "txn:ch_00086",
+    "txn:ch_00087"
+   ],
+   "right": [
+    "payout:0021"
+   ],
+   "amount": "679.60",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0172",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00147",
+    "txn:ch_00148",
+    "txn:ch_00149",
+    "txn:ch_00150",
+    "txn:ch_00151",
+    "txn:ch_00152"
+   ],
+   "right": [
+    "payout:0033"
+   ],
+   "amount": "519.33",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0173",
+   "leg": "payouts",
+   "type": "negative_payout",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00054",
+    "txn:ch_00055",
+    "txn:ch_00056"
+   ],
+   "right": [
+    "payout:0014"
+   ],
+   "amount": "-21.58",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0174",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00121",
+    "txn:ch_00128",
+    "txn:ch_00131",
+    "txn:ch_00132",
+    "txn:ch_00137",
+    "txn:ch_00138"
+   ],
+   "right": [
+    "payout:0031"
+   ],
+   "amount": "8902.32",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0175",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00002",
+    "txn:ch_00003",
+    "txn:ch_00004",
+    "txn:ch_00005",
+    "txn:ch_00006",
+    "txn:ch_00008"
+   ],
+   "right": [
+    "payout:nordkort/0001"
+   ],
+   "amount": "1146.38",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0176",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00011",
+    "txn:ch_00012",
+    "txn:ch_00014",
+    "txn:ch_00015",
+    "txn:ch_00017",
+    "txn:ch_00019",
+    "txn:ch_00020",
+    "txn:ch_00021"
+   ],
+   "right": [
+    "payout:nordkort/0003"
+   ],
+   "amount": "920.02",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0177",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00153",
+    "txn:ch_00154",
+    "txn:ch_00156"
+   ],
+   "right": [
+    "payout:0034"
+   ],
+   "amount": "586.01",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0178",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00112"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00112"
+   ],
+   "amount": "153.63",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w04_fjordlight-0179",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00061",
+    "txn:ch_00069"
+   ],
+   "right": [
+    "payout:vippelink/0003"
+   ],
+   "amount": "334.15",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0180",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00129",
+    "txn:ch_00130",
+    "txn:ch_00133",
+    "txn:ch_00134",
+    "txn:ch_00135",
+    "txn:ch_00136",
+    "txn:ch_00139",
+    "txn:ch_00140",
+    "txn:ch_00141",
+    "txn:ch_00142",
+    "txn:ch_00143",
+    "txn:ch_00144",
+    "txn:ch_00145"
+   ],
+   "right": [
+    "payout:0032"
+   ],
+   "amount": "1036.18",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0181",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00064",
+    "txn:ch_00065",
+    "txn:ch_00067",
+    "txn:ch_00068",
+    "txn:ch_00070",
+    "txn:ch_00071",
+    "txn:ch_00072",
+    "txn:ch_00073"
+   ],
+   "right": [
+    "payout:0017"
+   ],
+   "amount": "1470.17",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0182",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00100"
+   ],
+   "right": [
+    "payout:0025"
+   ],
+   "amount": "816.65",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0183",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00096"
+   ],
+   "right": [
+    "payout:vippelink/0005"
+   ],
+   "amount": "177.54",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0184",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00030",
+    "txn:ch_00031",
+    "txn:ch_00033",
+    "txn:ch_00036",
+    "txn:ch_00038"
+   ],
+   "right": [
+    "payout:0007"
+   ],
+   "amount": "320.87",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0185",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00058",
+    "txn:ch_00059",
+    "txn:ch_00060",
+    "txn:ch_00063"
+   ],
+   "right": [
+    "payout:0015"
+   ],
+   "amount": "195.99",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0186",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00081",
+    "txn:ch_00082"
+   ],
+   "right": [
+    "payout:0018"
+   ],
+   "amount": "2572.75",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0187",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00027",
+    "txn:ch_00028"
+   ],
+   "right": [
+    "payout:0006"
+   ],
+   "amount": "1.67",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0188",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00039",
+    "txn:ch_00040"
+   ],
+   "right": [
+    "payout:0009"
+   ],
+   "amount": "416.00",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0189",
+   "leg": "payouts",
+   "type": "negative_payout",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00053"
+   ],
+   "right": [
+    "payout:0013"
+   ],
+   "amount": "-167.73",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0190",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00155"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00155"
+   ],
+   "amount": "1695.64",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w04_fjordlight-0191",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00023",
+    "txn:ch_00024"
+   ],
+   "right": [
+    "payout:nordkort/0004"
+   ],
+   "amount": "376.11",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0192",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00084",
+    "txn:ch_00089"
+   ],
+   "right": [
+    "payout:0022"
+   ],
+   "amount": "2045.88",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0193",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00080"
+   ],
+   "right": [
+    "payout:0020"
+   ],
+   "amount": "174.68",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0194",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00113"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00113"
+   ],
+   "amount": "201.30",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w04_fjordlight-0195",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00022",
+    "txn:ch_00026",
+    "txn:ch_00029"
+   ],
+   "right": [
+    "payout:nordkort/0005"
+   ],
+   "amount": "4362.80",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0196",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00007",
+    "txn:ch_00009",
+    "txn:ch_00013",
+    "txn:ch_00016",
+    "txn:ch_00018",
+    "txn:ch_00025"
+   ],
+   "right": [
+    "payout:vippelink/0001"
+   ],
+   "amount": "1243.33",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0197",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00037"
+   ],
+   "right": [
+    "payout:vippelink/0002"
+   ],
+   "amount": "214.66",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0198",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00161"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00161"
+   ],
+   "amount": "265.89",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w04_fjordlight-0199",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00097",
+    "txn:ch_00098",
+    "txn:ch_00099",
+    "txn:ch_00101",
+    "txn:ch_00102",
+    "txn:ch_00103",
+    "txn:ch_00104",
+    "txn:ch_00105"
+   ],
+   "right": [
+    "payout:0026"
+   ],
+   "amount": "804.67",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0200",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00048",
+    "txn:ch_00051"
+   ],
+   "right": [
+    "payout:0012"
+   ],
+   "amount": "285.70",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0201",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00093",
+    "txn:ch_00094",
+    "txn:ch_00095"
+   ],
+   "right": [
+    "payout:0024"
+   ],
+   "amount": "506.15",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0202",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00044",
+    "txn:ch_00047",
+    "txn:ch_00049",
+    "txn:ch_00050",
+    "txn:ch_00052"
+   ],
+   "right": [
+    "payout:0011"
+   ],
+   "amount": "2936.06",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0203",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00146"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00146"
+   ],
+   "amount": "1323.32",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w04_fjordlight-0204",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00106",
+    "txn:ch_00108",
+    "txn:ch_00109",
+    "txn:ch_00110",
+    "txn:ch_00111"
+   ],
+   "right": [
+    "payout:0027"
+   ],
+   "amount": "24.36",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0205",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00127"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00127"
+   ],
+   "amount": "103.00",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w04_fjordlight-0206",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00074",
+    "txn:ch_00075",
+    "txn:ch_00076",
+    "txn:ch_00077",
+    "txn:ch_00078"
+   ],
+   "right": [
+    "payout:0019"
+   ],
+   "amount": "187.68",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0207",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00115",
+    "txn:ch_00117",
+    "txn:ch_00118",
+    "txn:ch_00119",
+    "txn:ch_00120"
+   ],
+   "right": [
+    "payout:0029"
+   ],
+   "amount": "488.34",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0208",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00088",
+    "txn:ch_00090",
+    "txn:ch_00091",
+    "txn:ch_00092"
+   ],
+   "right": [
+    "payout:0023"
+   ],
+   "amount": "734.29",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0209",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00032",
+    "txn:ch_00034",
+    "txn:ch_00035"
+   ],
+   "right": [
+    "payout:0008"
+   ],
+   "amount": "3853.34",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0210",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00079"
+   ],
+   "right": [
+    "payout:vippelink/0004"
+   ],
+   "amount": "216.10",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0211",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00157",
+    "txn:ch_00158",
+    "txn:ch_00159",
+    "txn:ch_00160"
+   ],
+   "right": [
+    "payout:0035"
+   ],
+   "amount": "747.53",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0212",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00001",
+    "txn:ch_00010"
+   ],
+   "right": [
+    "payout:nordkort/0002"
+   ],
+   "amount": "2226.75",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0213",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00122",
+    "txn:ch_00123",
+    "txn:ch_00124",
+    "txn:ch_00125",
+    "txn:ch_00126"
+   ],
+   "right": [
+    "payout:0030"
+   ],
+   "amount": "181.59",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0214",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00057",
+    "txn:ch_00062",
+    "txn:ch_00066"
+   ],
+   "right": [
+    "payout:0016"
+   ],
+   "amount": "276.84",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0215",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00041",
+    "txn:ch_00042",
+    "txn:ch_00043",
+    "txn:ch_00045",
+    "txn:ch_00046"
+   ],
+   "right": [
+    "payout:0010"
+   ],
+   "amount": "555.32",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0216",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00107",
+    "txn:ch_00114",
+    "txn:ch_00116"
+   ],
+   "right": [
+    "payout:0028"
+   ],
+   "amount": "5049.80",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w04_fjordlight-0217",
+   "leg": "cash",
+   "type": "payout_in_two_bank_lines",
+   "expect": "auto",
+   "left": [
+    "payout:nordkort/0004"
+   ],
+   "right": [
+    "bank:17",
+    "bank:20"
+   ],
+   "amount": "376.11",
+   "why": "both name the payout and make it"
+  },
+  {
+   "id": "w04_fjordlight-0218",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:F10458"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10458"
+   ],
+   "amount": "1258.62",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w04_fjordlight-0219",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0014"
+   ],
+   "right": [
+    "bank:60"
+   ],
+   "amount": "-21.58",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0220",
+   "leg": "cash",
+   "type": "family_member_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:F10530"
+   ],
+   "right": [
+    "bank:133"
+   ],
+   "amount": "880.98",
+   "why": "number and amount"
+  },
+  {
+   "id": "w04_fjordlight-0221",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:F10487"
+   ],
+   "right": [
+    "bank:69"
+   ],
+   "amount": "996.05",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w04_fjordlight-0222",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:F10534"
+   ],
+   "right": [
+    "bank:144"
+   ],
+   "amount": "1130.40",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w04_fjordlight-0223",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0033"
+   ],
+   "right": [
+    "bank:156"
+   ],
+   "amount": "519.33",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0224",
+   "leg": "cash",
+   "type": "grant",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:145"
+   ],
+   "pivot": [
+    "bank:145"
+   ],
+   "amount": "1445.46",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w04_fjordlight-0225",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:F10529"
+   ],
+   "right": [
+    "bank:127"
+   ],
+   "amount": "655.60",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w04_fjordlight-0226",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:0018"
+   ],
+   "right": [
+    "bank:90"
+   ],
+   "amount": "219.65",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0227",
+   "leg": "cash",
+   "type": "invoice_of_card_order",
+   "expect": "open",
+   "left": [
+    "invoice:F10516"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10516"
+   ],
+   "amount": "299.99",
+   "why": "nobody paid it at the bank"
+  },
+  {
+   "id": "w04_fjordlight-0228",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:fjellnett|2026-05-04|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:fjellnett|2026-05-04|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w04_fjordlight-0229",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10469"
+   ],
+   "right": [
+    "bank:43"
+   ],
+   "amount": "8549.82",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0230",
+   "leg": "cash",
+   "type": "grant",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:155"
+   ],
+   "pivot": [
+    "bank:155"
+   ],
+   "amount": "1838.64",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w04_fjordlight-0231",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10455"
+   ],
+   "right": [
+    "bank:34"
+   ],
+   "amount": "472.77",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0232",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10519"
+   ],
+   "right": [
+    "bank:121"
+   ],
+   "amount": "247.38",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0233",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:F10479"
+   ],
+   "right": [
+    "bank:61"
+   ],
+   "amount": "-100.26",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w04_fjordlight-0234",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:88"
+   ],
+   "amount": "1509.02",
+   "why": "the same number, payer and amount a second time"
+  },
+  {
+   "id": "w04_fjordlight-0235",
+   "leg": "cash",
+   "type": "old_number_quoted_again",
+   "expect": "ask",
+   "left": [
+    "invoice:F10472"
+   ],
+   "right": [
+    "bank:58"
+   ],
+   "pivot": [
+    "bank:58"
+   ],
+   "amount": "840.12",
+   "why": "amount of the new invoice, number of the paid one"
+  },
+  {
+   "id": "w04_fjordlight-0236",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10444"
+   ],
+   "right": [
+    "bank:2"
+   ],
+   "amount": "7738.32",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0237",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "invoice:F10447"
+   ],
+   "right": [
+    "bank:12",
+    "bank:13"
+   ],
+   "pivot": [
+    "bank:12",
+    "bank:13"
+   ],
+   "amount": "1646.34",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w04_fjordlight-0238",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10443"
+   ],
+   "right": [
+    "bank:6"
+   ],
+   "amount": "1358.68",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0239",
+   "leg": "cash",
+   "type": "invoice_of_recalled_payment",
+   "expect": "open",
+   "left": [
+    "invoice:F10500"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10500"
+   ],
+   "amount": "334.36",
+   "why": "the money went back"
+  },
+  {
+   "id": "w04_fjordlight-0240",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0009"
+   ],
+   "right": [
+    "bank:36"
+   ],
+   "amount": "416.00",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0241",
+   "leg": "cash",
+   "type": "number_of_another_customer",
+   "expect": "ask",
+   "left": [
+    "invoice:F10489"
+   ],
+   "right": [
+    "bank:85"
+   ],
+   "pivot": [
+    "bank:85"
+   ],
+   "amount": "218.19",
+   "why": "quotes another customer's invoice, amount of his own"
+  },
+  {
+   "id": "w04_fjordlight-0242",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:fjellnett|2026-04-18|EUR",
+    "ad:fjellnett|2026-04-19|EUR",
+    "ad:fjellnett|2026-04-20|EUR",
+    "ad:fjellnett|2026-04-21|EUR",
+    "ad:fjellnett|2026-04-22|EUR",
+    "ad:fjellnett|2026-04-23|EUR",
+    "ad:fjellnett|2026-04-24|EUR"
+   ],
+   "right": [
+    "bank:16"
+   ],
+   "amount": "-473.59",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w04_fjordlight-0243",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0006"
+   ],
+   "right": [
+    "bank:25"
+   ],
+   "amount": "1.67",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0244",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10456"
+   ],
+   "right": [
+    "bank:31"
+   ],
+   "amount": "256.98",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0245",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:F10517"
+   ],
+   "right": [
+    "bank:129"
+   ],
+   "amount": "374.21",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w04_fjordlight-0246",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0015"
+   ],
+   "right": [
+    "bank:67"
+   ],
+   "amount": "195.99",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0247",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10524"
+   ],
+   "right": [
+    "bank:128"
+   ],
+   "amount": "371.06",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0248",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:0008"
+   ],
+   "right": [
+    "bank:33"
+   ],
+   "amount": "327.54",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0249",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:150"
+   ],
+   "pivot": [
+    "bank:150"
+   ],
+   "amount": "-562.82",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w04_fjordlight-0250",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:fjellnett|2026-04-25|EUR",
+    "ad:fjellnett|2026-04-26|EUR",
+    "ad:fjellnett|2026-04-27|EUR",
+    "ad:fjellnett|2026-04-28|EUR",
+    "ad:fjellnett|2026-04-29|EUR",
+    "ad:fjellnett|2026-04-30|EUR",
+    "ad:fjellnett|2026-05-01|EUR"
+   ],
+   "right": [
+    "bank:26"
+   ],
+   "amount": "-500.06",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w04_fjordlight-0251",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0035"
+   ],
+   "right": [
+    "bank:160"
+   ],
+   "amount": "747.53",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0252",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0027"
+   ],
+   "right": [
+    "bank:136"
+   ],
+   "amount": "24.36",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0253",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:fjellnett|2026-05-02|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:fjellnett|2026-05-02|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w04_fjordlight-0254",
+   "leg": "cash",
+   "type": "payout_not_in_bank_export",
+   "expect": "open",
+   "left": [
+    "payout:0013"
+   ],
+   "right": [],
+   "pivot": [
+    "payout:0013"
+   ],
+   "amount": "-167.73",
+   "why": "the day is missing in the bank export"
+  },
+  {
+   "id": "w04_fjordlight-0255",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:fjellnett|2026-04-11|EUR",
+    "ad:fjellnett|2026-04-12|EUR",
+    "ad:fjellnett|2026-04-13|EUR",
+    "ad:fjellnett|2026-04-14|EUR",
+    "ad:fjellnett|2026-04-15|EUR",
+    "ad:fjellnett|2026-04-16|EUR",
+    "ad:fjellnett|2026-04-17|EUR"
+   ],
+   "right": [
+    "bank:10"
+   ],
+   "amount": "-514.60",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w04_fjordlight-0256",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10453"
+   ],
+   "right": [
+    "bank:27"
+   ],
+   "amount": "3827.38",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0257",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:63"
+   ],
+   "pivot": [
+    "bank:63"
+   ],
+   "amount": "-401.73",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w04_fjordlight-0258",
+   "leg": "cash",
+   "type": "two_payouts_in_one_bank_line",
+   "expect": "auto",
+   "left": [
+    "payout:0019",
+    "payout:0020"
+   ],
+   "right": [
+    "bank:94"
+   ],
+   "amount": "362.36",
+   "why": "both payouts named, the sum ties"
+  },
+  {
+   "id": "w04_fjordlight-0259",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:F10484"
+   ],
+   "right": [
+    "bank:70"
+   ],
+   "amount": "1288.74",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w04_fjordlight-0260",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0010"
+   ],
+   "right": [
+    "bank:40"
+   ],
+   "amount": "555.32",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0261",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0034"
+   ],
+   "right": [
+    "bank:158"
+   ],
+   "amount": "586.01",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0262",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:111"
+   ],
+   "amount": "-5.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w04_fjordlight-0263",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10531"
+   ],
+   "right": [
+    "bank:141"
+   ],
+   "amount": "15857.77",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0264",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:F10474"
+   ],
+   "right": [
+    "bank:57"
+   ],
+   "amount": "2327.26",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w04_fjordlight-0265",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:F10451"
+   ],
+   "right": [
+    "bank:23"
+   ],
+   "pivot": [
+    "bank:23"
+   ],
+   "amount": "486.93",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w04_fjordlight-0266",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10506"
+   ],
+   "right": [
+    "bank:100"
+   ],
+   "amount": "2792.29",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0267",
+   "leg": "cash",
+   "type": "duplicate_payment_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:96"
+   ],
+   "amount": "-1509.02",
+   "why": "sent back to the same payer, quotes the invoice"
+  },
+  {
+   "id": "w04_fjordlight-0268",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:F10462"
+   ],
+   "right": [
+    "bank:38"
+   ],
+   "amount": "2527.59",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w04_fjordlight-0269",
+   "leg": "cash",
+   "type": "two_equal_invoices_one_payment",
+   "expect": "ask",
+   "left": [
+    "invoice:F10485",
+    "invoice:F10488"
+   ],
+   "right": [
+    "bank:76"
+   ],
+   "pivot": [
+    "bank:76"
+   ],
+   "amount": "457.24",
+   "why": "two equal open invoices, no number"
+  },
+  {
+   "id": "w04_fjordlight-0270",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10480"
+   ],
+   "right": [
+    "bank:71"
+   ],
+   "amount": "2572.09",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0271",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10528"
+   ],
+   "right": [
+    "bank:134"
+   ],
+   "amount": "1554.18",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0272",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:F10504",
+    "invoice:F10510"
+   ],
+   "right": [
+    "bank:113"
+   ],
+   "amount": "890.55",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w04_fjordlight-0273",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10476"
+   ],
+   "right": [
+    "bank:62"
+   ],
+   "amount": "1234.50",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0274",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0021"
+   ],
+   "right": [
+    "bank:101"
+   ],
+   "amount": "679.60",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0275",
+   "leg": "cash",
+   "type": "invoice_cancelled_by_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:F10493",
+    "invoice:F10496"
+   ],
+   "right": [],
+   "amount": "0.00",
+   "why": "same customer, order and amount"
+  },
+  {
+   "id": "w04_fjordlight-0276",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10460"
+   ],
+   "right": [
+    "bank:35"
+   ],
+   "amount": "453.88",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0277",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:fjellnett|2026-05-05|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:fjellnett|2026-05-05|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w04_fjordlight-0278",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10498"
+   ],
+   "right": [
+    "bank:109"
+   ],
+   "amount": "678.40",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0279",
+   "leg": "cash",
+   "type": "ad_platform_credit",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:75"
+   ],
+   "pivot": [
+    "bank:75"
+   ],
+   "amount": "25.23",
+   "why": "no document for the credit"
+  },
+  {
+   "id": "w04_fjordlight-0280",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:F10466"
+   ],
+   "right": [
+    "bank:55"
+   ],
+   "amount": "2267.86",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w04_fjordlight-0281",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10532"
+   ],
+   "right": [
+    "bank:138"
+   ],
+   "amount": "1865.69",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0282",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10490"
+   ],
+   "right": [
+    "bank:83"
+   ],
+   "amount": "297.38",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0283",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10538"
+   ],
+   "right": [
+    "bank:152"
+   ],
+   "amount": "7441.48",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0284",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10540"
+   ],
+   "right": [
+    "bank:147"
+   ],
+   "amount": "3656.38",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0285",
+   "leg": "cash",
+   "type": "overpaid",
+   "expect": "ask",
+   "left": [
+    "invoice:F10473"
+   ],
+   "right": [
+    "bank:59"
+   ],
+   "pivot": [
+    "bank:59"
+   ],
+   "amount": "636.65",
+   "why": "more than the invoice, reason unknown"
+  },
+  {
+   "id": "w04_fjordlight-0286",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:F10459"
+   ],
+   "right": [
+    "bank:29"
+   ],
+   "amount": "745.64",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w04_fjordlight-0287",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10522"
+   ],
+   "right": [
+    "bank:137"
+   ],
+   "amount": "1849.86",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0288",
+   "leg": "cash",
+   "type": "unknown_payer_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:F10511"
+   ],
+   "right": [
+    "bank:114"
+   ],
+   "pivot": [
+    "bank:114"
+   ],
+   "amount": "161.55",
+   "why": "a stranger and an amount"
+  },
+  {
+   "id": "w04_fjordlight-0289",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:F10543"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10543"
+   ],
+   "amount": "1502.03",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w04_fjordlight-0290",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10483"
+   ],
+   "right": [
+    "bank:66"
+   ],
+   "amount": "3278.17",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0291",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:0025"
+   ],
+   "right": [
+    "bank:124"
+   ],
+   "amount": "70.29",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0292",
+   "leg": "cash",
+   "type": "credit_note_not_used",
+   "expect": "open",
+   "left": [
+    "invoice:F10497"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10497"
+   ],
+   "amount": "-299.17",
+   "why": "not netted, not paid out"
+  },
+  {
+   "id": "w04_fjordlight-0293",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:fjellnett|2026-04-04|EUR",
+    "ad:fjellnett|2026-04-05|EUR",
+    "ad:fjellnett|2026-04-06|EUR",
+    "ad:fjellnett|2026-04-07|EUR",
+    "ad:fjellnett|2026-04-08|EUR",
+    "ad:fjellnett|2026-04-09|EUR",
+    "ad:fjellnett|2026-04-10|EUR"
+   ],
+   "right": [
+    "bank:3"
+   ],
+   "amount": "-465.49",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w04_fjordlight-0294",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:nordkort/0003"
+   ],
+   "right": [
+    "bank:9"
+   ],
+   "amount": "920.02",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0295",
+   "leg": "cash",
+   "type": "listed_charge_too_large_a_share",
+   "expect": "ask",
+   "left": [
+    "invoice:F10471"
+   ],
+   "right": [
+    "bank:54"
+   ],
+   "pivot": [
+    "bank:54"
+   ],
+   "amount": "240.40",
+   "why": "a listed charge, but more than a twentieth of the invoice"
+  },
+  {
+   "id": "w04_fjordlight-0296",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0032"
+   ],
+   "right": [
+    "bank:153"
+   ],
+   "amount": "1036.18",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0297",
+   "leg": "cash",
+   "type": "fuel",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:99"
+   ],
+   "pivot": [
+    "bank:99"
+   ],
+   "amount": "-88.69",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w04_fjordlight-0298",
+   "leg": "cash",
+   "type": "payout_fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "payout:0011"
+   ],
+   "right": [
+    "bank:44"
+   ],
+   "pivot": [
+    "bank:44"
+   ],
+   "amount": "240.20",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w04_fjordlight-0299",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10508"
+   ],
+   "right": [
+    "bank:98"
+   ],
+   "amount": "3624.09",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0300",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:F10499"
+   ],
+   "right": [
+    "bank:92"
+   ],
+   "amount": "-89.51",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w04_fjordlight-0301",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10539"
+   ],
+   "right": [
+    "bank:146"
+   ],
+   "amount": "12055.42",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0302",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10491"
+   ],
+   "right": [
+    "bank:81"
+   ],
+   "amount": "1509.02",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0303",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:vippelink/0002"
+   ],
+   "right": [
+    "bank:39"
+   ],
+   "amount": "214.66",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0304",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0024"
+   ],
+   "right": [
+    "bank:115"
+   ],
+   "amount": "506.15",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0305",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0030"
+   ],
+   "right": [
+    "bank:148"
+   ],
+   "amount": "181.59",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0306",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10477"
+   ],
+   "right": [
+    "bank:68"
+   ],
+   "amount": "8139.40",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0307",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10482"
+   ],
+   "right": [
+    "bank:79"
+   ],
+   "amount": "3227.52",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0308",
+   "leg": "cash",
+   "type": "prepayment_quotes_order",
+   "expect": "auto",
+   "left": [
+    "invoice:F10509"
+   ],
+   "right": [
+    "bank:89"
+   ],
+   "amount": "1556.72",
+   "why": "order number, payer and amount; invoiced after the money came"
+  },
+  {
+   "id": "w04_fjordlight-0309",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:F10467"
+   ],
+   "right": [
+    "bank:51"
+   ],
+   "amount": "687.42",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w04_fjordlight-0310",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0007"
+   ],
+   "right": [
+    "bank:28"
+   ],
+   "amount": "320.87",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0311",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:F10478"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10478"
+   ],
+   "amount": "2800.62",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w04_fjordlight-0312",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10457"
+   ],
+   "right": [
+    "bank:32"
+   ],
+   "amount": "2461.42",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0313",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:fjellnett|2026-05-08|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:fjellnett|2026-05-08|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w04_fjordlight-0314",
+   "leg": "cash",
+   "type": "one_payment_all_open_no_number",
+   "expect": "auto",
+   "left": [
+    "invoice:F10512",
+    "invoice:F10514",
+    "invoice:F10515"
+   ],
+   "right": [
+    "bank:117"
+   ],
+   "amount": "2958.36",
+   "why": "payer, and the sum of everything he owes to the cent"
+  },
+  {
+   "id": "w04_fjordlight-0315",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:F10501",
+    "invoice:F10502",
+    "invoice:F10503"
+   ],
+   "right": [
+    "bank:105"
+   ],
+   "amount": "3539.18",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w04_fjordlight-0316",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:73"
+   ],
+   "amount": "-5.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w04_fjordlight-0317",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:F10525"
+   ],
+   "right": [
+    "bank:123"
+   ],
+   "amount": "745.22",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w04_fjordlight-0318",
+   "leg": "cash",
+   "type": "fuel",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:15"
+   ],
+   "pivot": [
+    "bank:15"
+   ],
+   "amount": "-84.19",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w04_fjordlight-0319",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10450"
+   ],
+   "right": [
+    "bank:22"
+   ],
+   "amount": "11230.59",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0320",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:0031"
+   ],
+   "right": [
+    "bank:151"
+   ],
+   "amount": "762.64",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0321",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:F10463"
+   ],
+   "right": [
+    "bank:37"
+   ],
+   "amount": "209.60",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w04_fjordlight-0322",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:F10518"
+   ],
+   "right": [
+    "bank:119"
+   ],
+   "pivot": [
+    "bank:119"
+   ],
+   "amount": "1446.34",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w04_fjordlight-0323",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:F10449"
+   ],
+   "right": [
+    "bank:11"
+   ],
+   "pivot": [
+    "bank:11"
+   ],
+   "amount": "2491.50",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w04_fjordlight-0324",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:42"
+   ],
+   "amount": "-5.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w04_fjordlight-0325",
+   "leg": "cash",
+   "type": "paid_again_after_recall",
+   "expect": "auto",
+   "left": [
+    "invoice:F10505"
+   ],
+   "right": [
+    "bank:108"
+   ],
+   "amount": "480.63",
+   "why": "number, payer and amount; the first payment had gone back"
+  },
+  {
+   "id": "w04_fjordlight-0326",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0026"
+   ],
+   "right": [
+    "bank:126"
+   ],
+   "amount": "804.67",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0327",
+   "leg": "cash",
+   "type": "insurance",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:87"
+   ],
+   "pivot": [
+    "bank:87"
+   ],
+   "amount": "-261.82",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w04_fjordlight-0328",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10446"
+   ],
+   "right": [
+    "bank:14"
+   ],
+   "amount": "1756.26",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0329",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10470"
+   ],
+   "right": [
+    "bank:52"
+   ],
+   "amount": "501.29",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0330",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:F10537"
+   ],
+   "right": [
+    "bank:149"
+   ],
+   "amount": "547.20",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w04_fjordlight-0331",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0012"
+   ],
+   "right": [
+    "bank:47"
+   ],
+   "amount": "285.70",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0332",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:vippelink/0004"
+   ],
+   "right": [
+    "bank:106"
+   ],
+   "amount": "216.10",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0333",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:F10536"
+   ],
+   "right": [
+    "bank:154"
+   ],
+   "amount": "1082.33",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w04_fjordlight-0334",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:F10541"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10541"
+   ],
+   "amount": "1608.81",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w04_fjordlight-0335",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10520"
+   ],
+   "right": [
+    "bank:122"
+   ],
+   "amount": "576.32",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0336",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10542"
+   ],
+   "right": [
+    "bank:157"
+   ],
+   "amount": "2564.66",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0337",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:F10461"
+   ],
+   "right": [
+    "bank:30"
+   ],
+   "amount": "797.88",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w04_fjordlight-0338",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:vippelink/0001"
+   ],
+   "right": [
+    "bank:21"
+   ],
+   "amount": "1243.33",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0339",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:F10441"
+   ],
+   "right": [
+    "bank:1"
+   ],
+   "amount": "2791.65",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w04_fjordlight-0340",
+   "leg": "cash",
+   "type": "family_member_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:F10495"
+   ],
+   "right": [
+    "bank:91"
+   ],
+   "pivot": [
+    "bank:91"
+   ],
+   "amount": "650.34",
+   "why": "only a surname and an amount"
+  },
+  {
+   "id": "w04_fjordlight-0341",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:fjellnett|2026-05-07|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:fjellnett|2026-05-07|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w04_fjordlight-0342",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:fjellnett|2026-05-03|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:fjellnett|2026-05-03|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w04_fjordlight-0343",
+   "leg": "cash",
+   "type": "cash_deposit_takings",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:86"
+   ],
+   "pivot": [
+    "bank:86"
+   ],
+   "amount": "2500.00",
+   "why": "no document of this amount"
+  },
+  {
+   "id": "w04_fjordlight-0344",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:102",
+    "bank:103"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w04_fjordlight-0345",
+   "leg": "cash",
+   "type": "two_payments_do_not_make_it",
+   "expect": "ask",
+   "left": [
+    "invoice:F10481"
+   ],
+   "right": [
+    "bank:65",
+    "bank:74"
+   ],
+   "pivot": [
+    "bank:65",
+    "bank:74"
+   ],
+   "amount": "1932.48",
+   "why": "two payments that do not make the invoice and do not say why"
+  },
+  {
+   "id": "w04_fjordlight-0346",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:159"
+   ],
+   "amount": "-5.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w04_fjordlight-0347",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:nordkort/0002"
+   ],
+   "right": [
+    "bank:8"
+   ],
+   "amount": "190.78",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0348",
+   "leg": "cash",
+   "type": "insurance",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:130"
+   ],
+   "pivot": [
+    "bank:130"
+   ],
+   "amount": "-291.65",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w04_fjordlight-0349",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:0028"
+   ],
+   "right": [
+    "bank:139"
+   ],
+   "amount": "432.21",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0350",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:vippelink/0003"
+   ],
+   "right": [
+    "bank:84"
+   ],
+   "amount": "334.15",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0351",
+   "leg": "cash",
+   "type": "unlisted_charge_deducted",
+   "expect": "ask",
+   "left": [
+    "invoice:F10486"
+   ],
+   "right": [
+    "bank:77"
+   ],
+   "pivot": [
+    "bank:77"
+   ],
+   "amount": "2017.98",
+   "why": "short by something nobody agreed"
+  },
+  {
+   "id": "w04_fjordlight-0352",
+   "leg": "cash",
+   "type": "split_over_weekend",
+   "expect": "auto",
+   "left": [
+    "invoice:F10468"
+   ],
+   "right": [
+    "bank:45",
+    "bank:49"
+   ],
+   "amount": "2693.58",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w04_fjordlight-0353",
+   "leg": "cash",
+   "type": "paid_in_two_parts",
+   "expect": "auto",
+   "left": [
+    "invoice:F10475"
+   ],
+   "right": [
+    "bank:56",
+    "bank:64"
+   ],
+   "amount": "2989.54",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w04_fjordlight-0354",
+   "leg": "cash",
+   "type": "number_not_in_the_files",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:41"
+   ],
+   "pivot": [
+    "bank:41"
+   ],
+   "amount": "316.35",
+   "why": "names a document that is not in the data; the payer has none here"
+  },
+  {
+   "id": "w04_fjordlight-0355",
+   "leg": "cash",
+   "type": "payer_and_amount_own_reference",
+   "expect": "auto",
+   "left": [
+    "invoice:F10452"
+   ],
+   "right": [
+    "bank:19"
+   ],
+   "amount": "1788.01",
+   "why": "payer and amount to the cent, his only open invoice; the number is the payer's own and no document has it"
+  },
+  {
+   "id": "w04_fjordlight-0356",
+   "leg": "cash",
+   "type": "ads_not_billed",
+   "expect": "open",
+   "left": [
+    "ad:fjellnett|2026-05-06|EUR"
+   ],
+   "right": [],
+   "pivot": [
+    "ad:fjellnett|2026-05-06|EUR"
+   ],
+   "amount": "0.00",
+   "why": "no charge in the bank yet"
+  },
+  {
+   "id": "w04_fjordlight-0357",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:143"
+   ],
+   "amount": "-5.00",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w04_fjordlight-0358",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:nordkort/0001"
+   ],
+   "right": [
+    "bank:4"
+   ],
+   "amount": "1146.38",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0359",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:vippelink/0005"
+   ],
+   "right": [
+    "bank:132"
+   ],
+   "amount": "177.54",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0360",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0029"
+   ],
+   "right": [
+    "bank:140"
+   ],
+   "amount": "488.34",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0361",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:118",
+    "bank:125"
+   ],
+   "amount": "0.00",
+   "why": "same name and amount, the bank says that it corrects the day"
+  },
+  {
+   "id": "w04_fjordlight-0362",
+   "leg": "cash",
+   "type": "transfer_own_accounts_fx",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:50",
+    "bank:53"
+   ],
+   "amount": "-4481.61",
+   "why": "own name on both ends, the original amount in the text, the rate fits"
+  },
+  {
+   "id": "w04_fjordlight-0363",
+   "leg": "cash",
+   "type": "listed_charge_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:F10521"
+   ],
+   "right": [
+    "bank:135"
+   ],
+   "pivot": [
+    "bank:135"
+   ],
+   "amount": "504.91",
+   "why": "short by a listed charge, but names no invoice"
+  },
+  {
+   "id": "w04_fjordlight-0364",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0023"
+   ],
+   "right": [
+    "bank:112"
+   ],
+   "amount": "734.29",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0365",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10513"
+   ],
+   "right": [
+    "bank:120"
+   ],
+   "amount": "2791.34",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0366",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10442"
+   ],
+   "right": [
+    "bank:5"
+   ],
+   "amount": "128.18",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0367",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:nordkort/0005"
+   ],
+   "right": [
+    "bank:24"
+   ],
+   "amount": "372.48",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0368",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:F10533"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10533"
+   ],
+   "amount": "355.49",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w04_fjordlight-0369",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10494"
+   ],
+   "right": [
+    "bank:82"
+   ],
+   "amount": "2135.67",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0370",
+   "leg": "cash",
+   "type": "family_member_names_customer",
+   "expect": "auto",
+   "left": [
+    "invoice:F10507"
+   ],
+   "right": [
+    "bank:104"
+   ],
+   "amount": "490.14",
+   "why": "names the customer in full, amount to the cent, his only invoice"
+  },
+  {
+   "id": "w04_fjordlight-0371",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:0016"
+   ],
+   "right": [
+    "bank:72"
+   ],
+   "amount": "23.67",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0372",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:93",
+    "bank:97"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w04_fjordlight-0373",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10445"
+   ],
+   "right": [
+    "bank:7"
+   ],
+   "amount": "2223.85",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0374",
+   "leg": "cash",
+   "type": "payout_over_weekend",
+   "expect": "auto",
+   "left": [
+    "payout:0017"
+   ],
+   "right": [
+    "bank:78"
+   ],
+   "amount": "1470.17",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0375",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:F10465"
+   ],
+   "right": [
+    "bank:46"
+   ],
+   "amount": "1920.97",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w04_fjordlight-0376",
+   "leg": "cash",
+   "type": "payout_fx",
+   "expect": "auto",
+   "left": [
+    "payout:0022"
+   ],
+   "right": [
+    "bank:107"
+   ],
+   "amount": "175.83",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w04_fjordlight-0377",
+   "leg": "cash",
+   "type": "prepayment_quotes_order",
+   "expect": "auto",
+   "left": [
+    "invoice:F10526"
+   ],
+   "right": [
+    "bank:110"
+   ],
+   "amount": "1154.10",
+   "why": "order number, payer and amount; invoiced after the money came"
+  },
+  {
+   "id": "w04_fjordlight-0378",
+   "leg": "cash",
+   "type": "cash_deposit_amount_only",
+   "expect": "ask",
+   "left": [
+    "invoice:F10492"
+   ],
+   "right": [
+    "bank:80"
+   ],
+   "pivot": [
+    "bank:80"
+   ],
+   "amount": "105.61",
+   "why": "an amount alone is never enough"
+  },
+  {
+   "id": "w04_fjordlight-0379",
+   "leg": "cash",
+   "type": "listed_charge_foreign_payer",
+   "expect": "ask",
+   "left": [
+    "invoice:F10464"
+   ],
+   "right": [
+    "bank:48"
+   ],
+   "pivot": [
+    "bank:48"
+   ],
+   "amount": "1567.64",
+   "why": "short by a listed charge, but not from the customer"
+  },
+  {
+   "id": "w04_fjordlight-0380",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10523"
+   ],
+   "right": [
+    "bank:116"
+   ],
+   "amount": "16344.28",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0381",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:F10535"
+   ],
+   "right": [
+    "bank:142"
+   ],
+   "amount": "2172.68",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w04_fjordlight-0382",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:F10448"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10448"
+   ],
+   "amount": "2916.84",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w04_fjordlight-0383",
+   "leg": "cash",
+   "type": "retainer_then_balance",
+   "expect": "auto",
+   "left": [
+    "invoice:F10527"
+   ],
+   "right": [
+    "bank:95",
+    "bank:131"
+   ],
+   "amount": "2470.36",
+   "why": "the balance quotes the invoice, the retainer and its day; together they tie"
+  },
+  {
+   "id": "w04_fjordlight-0384",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:F10454"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:F10454"
+   ],
+   "amount": "2233.35",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w04_fjordlight-0385",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:18"
+   ],
+   "amount": "-5.00",
+   "why": "listed bank fee word"
+  }
+ ]
+}

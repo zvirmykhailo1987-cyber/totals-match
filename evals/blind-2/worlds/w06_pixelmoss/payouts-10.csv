@@ -1,0 +1,3 @@
+payout_id,processor,arrival_date,currency,amount,status
+PO-0013,cardway,2025-12-16,EUR,2558.98,in_transit
+PO-0014,cardway,2025-12-16,EUR,612.50,paid

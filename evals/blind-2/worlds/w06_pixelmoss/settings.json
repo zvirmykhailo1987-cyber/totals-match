@@ -1,0 +1,53 @@
+{
+ "name": "Pixelmoss Games",
+ "processors": {
+  "cardway": [
+   "CARDWAY"
+  ],
+  "nimblepay": [
+   "NIMBLEPAY"
+  ]
+ },
+ "methods": {
+  "card": "cardway",
+  "paylink": "nimblepay"
+ },
+ "platforms": {
+  "adnet": [
+   "ADNET"
+  ],
+  "clickfarmers": [
+   "CLICKFARMERS"
+  ]
+ },
+ "bank_fee_words": [
+  "ACCOUNT FEE"
+ ],
+ "incoming_charges": [
+  "12.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "cardway/eu": {
+   "percent": "0.014",
+   "fixed": "0.25"
+  },
+  "cardway/uk": {
+   "percent": "0.025",
+   "fixed": "0.25"
+  },
+  "cardway/intl": {
+   "percent": "0.029",
+   "fixed": "0.25"
+  },
+  "nimblepay/eu": {
+   "percent": "0.017",
+   "fixed": "0.30"
+  }
+ },
+ "chargeback_fee": {
+  "cardway": "15.00",
+  "nimblepay": "20.00"
+ },
+ "payout_days": 5
+}

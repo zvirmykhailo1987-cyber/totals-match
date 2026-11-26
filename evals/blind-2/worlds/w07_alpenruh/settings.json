@@ -1,0 +1,35 @@
+{
+ "name": "Pension Alpenruh",
+ "processors": {
+  "gastropay": [
+   "GASTROPAY"
+  ],
+  "bergbuchung": [
+   "BERGBUCHUNG"
+  ]
+ },
+ "methods": {
+  "card": "gastropay",
+  "paylink": "bergbuchung"
+ },
+ "platforms": {
+  "reiseblick": [
+   "REISEBLICK"
+  ]
+ },
+ "bank_fee_words": [
+  "KONTOSPESEN"
+ ],
+ "incoming_charges": [
+  "5.00",
+  "9.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "gastropay/eu": {
+   "percent": "0.013",
+   "fixed": "0.10"
+  }
+ },
+ "payout_days": 5
+}

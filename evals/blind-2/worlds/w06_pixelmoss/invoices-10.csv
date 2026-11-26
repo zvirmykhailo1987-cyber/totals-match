@@ -1,0 +1,6 @@
+invoice_id,issued_on,due_on,customer_name,currency,amount,order_ref
+PXM-01291,2025-11-21,2025-12-21,Gamubrel Fobefor LLP,EUR,3698.46,
+PXM-01344,2026-01-14,2026-02-13,Gamubrel Fobefor LLP,EUR,1172.29,
+PXM-01352,2026-01-18,2026-02-17,Pegulan Vigidran PLC,EUR,732.08,
+PXM-01370,2026-01-31,2026-03-02,Gareth Fairweather,EUR,785.43,
+PXM-01376,2026-02-06,2026-03-08,Zanatim Drumiber Ltd,EUR,2032.54,

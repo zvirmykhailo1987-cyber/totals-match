@@ -1,0 +1,4544 @@
+{
+ "cases": [
+  {
+   "id": "w02_hafenwerk-0001",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:B001048"
+   ],
+   "right": [
+    "invoice:RE-2026-0368"
+   ],
+   "amount": "90.99",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w02_hafenwerk-0002",
+   "leg": "sales",
+   "type": "cancelled_without_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001069"
+   ],
+   "right": [],
+   "amount": "179.95",
+   "why": "cancelled and never charged"
+  },
+  {
+   "id": "w02_hafenwerk-0003",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001006"
+   ],
+   "right": [
+    "txn:ch_00006"
+   ],
+   "amount": "86.76",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0004",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001060"
+   ],
+   "right": [
+    "txn:ch_00064"
+   ],
+   "amount": "127.23",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0005",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001079"
+   ],
+   "right": [
+    "txn:ch_00084"
+   ],
+   "amount": "108.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0006",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001081"
+   ],
+   "right": [
+    "txn:ch_00088"
+   ],
+   "amount": "48.96",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0007",
+   "leg": "sales",
+   "type": "two_equal_orders_two_charges",
+   "expect": "ask",
+   "left": [
+    "order:B001027",
+    "order:B001028"
+   ],
+   "right": [
+    "txn:ch_00027",
+    "txn:ch_00028"
+   ],
+   "pivot": [
+    "txn:ch_00027",
+    "txn:ch_00028"
+   ],
+   "amount": "158.48",
+   "why": "one customer, two equal orders, charges without number"
+  },
+  {
+   "id": "w02_hafenwerk-0008",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001022"
+   ],
+   "right": [
+    "txn:ch_00022"
+   ],
+   "amount": "165.61",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0009",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001074"
+   ],
+   "right": [
+    "txn:ch_00079"
+   ],
+   "amount": "97.05",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0010",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001032"
+   ],
+   "right": [
+    "txn:ch_00032"
+   ],
+   "amount": "167.76",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0011",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001058"
+   ],
+   "right": [
+    "txn:ch_00059"
+   ],
+   "amount": "21.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0012",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00046"
+   ],
+   "amount": "30.05",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0013",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001033"
+   ],
+   "right": [
+    "txn:ch_00034"
+   ],
+   "amount": "59.75",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0014",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001078"
+   ],
+   "right": [
+    "txn:ch_00083"
+   ],
+   "amount": "85.59",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0015",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001090"
+   ],
+   "right": [
+    "txn:ch_00100"
+   ],
+   "amount": "60.37",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0016",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00074"
+   ],
+   "amount": "-21.31",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w02_hafenwerk-0017",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001084"
+   ],
+   "right": [
+    "txn:ch_00091"
+   ],
+   "amount": "32.69",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0018",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001017"
+   ],
+   "right": [
+    "txn:ch_00017"
+   ],
+   "amount": "89.57",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0019",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001055"
+   ],
+   "right": [
+    "txn:ch_00056"
+   ],
+   "amount": "79.94",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0020",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001098"
+   ],
+   "right": [
+    "txn:ch_00108"
+   ],
+   "amount": "119.93",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0021",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001096"
+   ],
+   "right": [
+    "txn:ch_00106"
+   ],
+   "amount": "60.27",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0022",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001031"
+   ],
+   "right": [
+    "txn:ch_00031"
+   ],
+   "amount": "153.58",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0023",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001042"
+   ],
+   "right": [
+    "txn:ch_00042"
+   ],
+   "amount": "53.85",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0024",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001038"
+   ],
+   "right": [
+    "txn:ch_00039"
+   ],
+   "amount": "95.67",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0025",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001089"
+   ],
+   "right": [
+    "txn:ch_00099"
+   ],
+   "amount": "152.49",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0026",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0003"
+   ],
+   "right": [
+    "invoice:RE-2026-0374"
+   ],
+   "amount": "-165.65",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0027",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001003"
+   ],
+   "right": [
+    "txn:ch_00003"
+   ],
+   "amount": "17.39",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0028",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001025"
+   ],
+   "right": [
+    "txn:ch_00025"
+   ],
+   "amount": "86.96",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0029",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001052"
+   ],
+   "right": [
+    "txn:ch_00053"
+   ],
+   "amount": "37.01",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0030",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001029"
+   ],
+   "right": [
+    "txn:ch_00029"
+   ],
+   "amount": "73.34",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0031",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001095"
+   ],
+   "right": [
+    "txn:ch_00105"
+   ],
+   "amount": "114.48",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0032",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:B001043"
+   ],
+   "right": [
+    "txn:ch_00043"
+   ],
+   "amount": "73.23",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w02_hafenwerk-0033",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001063"
+   ],
+   "right": [
+    "txn:ch_00067"
+   ],
+   "amount": "19.56",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0034",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:B001035"
+   ],
+   "right": [
+    "invoice:RE-2026-0352"
+   ],
+   "amount": "828.27",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w02_hafenwerk-0035",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:B001088"
+   ],
+   "right": [
+    "txn:ch_00098"
+   ],
+   "amount": "148.71",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w02_hafenwerk-0036",
+   "leg": "sales",
+   "type": "two_equal_refunds",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0004",
+    "shop_refund:RF-0005"
+   ],
+   "right": [
+    "txn:ch_00060",
+    "txn:ch_00061"
+   ],
+   "pivot": [
+    "txn:ch_00060",
+    "txn:ch_00061"
+   ],
+   "amount": "-75.30",
+   "why": "two equal refunds of one order on one day"
+  },
+  {
+   "id": "w02_hafenwerk-0037",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001091"
+   ],
+   "right": [
+    "txn:ch_00101"
+   ],
+   "amount": "97.45",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0038",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001009"
+   ],
+   "right": [
+    "txn:ch_00009"
+   ],
+   "amount": "91.64",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0039",
+   "leg": "sales",
+   "type": "duplicate_charge",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00013"
+   ],
+   "amount": "103.41",
+   "why": "a second charge of the same order and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0040",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001005"
+   ],
+   "right": [
+    "txn:ch_00005"
+   ],
+   "amount": "173.05",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0041",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001040"
+   ],
+   "right": [
+    "txn:ch_00041"
+   ],
+   "amount": "91.60",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0042",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001051"
+   ],
+   "right": [
+    "txn:ch_00052"
+   ],
+   "amount": "54.74",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0043",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001026"
+   ],
+   "right": [
+    "txn:ch_00026"
+   ],
+   "amount": "99.66",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0044",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001082"
+   ],
+   "right": [
+    "txn:ch_00089"
+   ],
+   "amount": "179.41",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0045",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001037"
+   ],
+   "right": [
+    "txn:ch_00038"
+   ],
+   "amount": "40.17",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0046",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001066"
+   ],
+   "right": [
+    "txn:ch_00070"
+   ],
+   "amount": "31.11",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0047",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001092"
+   ],
+   "right": [
+    "txn:ch_00102"
+   ],
+   "amount": "106.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0048",
+   "leg": "sales",
+   "type": "shop_refund_not_executed",
+   "expect": "open",
+   "left": [
+    "shop_refund:RF-0008"
+   ],
+   "right": [],
+   "pivot": [
+    "shop_refund:RF-0008"
+   ],
+   "amount": "45.84",
+   "why": "the processor has not refunded"
+  },
+  {
+   "id": "w02_hafenwerk-0049",
+   "leg": "sales",
+   "type": "chargeback",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00062"
+   ],
+   "amount": "-54.74",
+   "why": "dispute of a charge"
+  },
+  {
+   "id": "w02_hafenwerk-0050",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001086"
+   ],
+   "right": [
+    "txn:ch_00093"
+   ],
+   "amount": "72.94",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0051",
+   "leg": "sales",
+   "type": "cancelled_charged_refunded",
+   "expect": "auto",
+   "left": [
+    "order:B001062"
+   ],
+   "right": [
+    "txn:ch_00066"
+   ],
+   "amount": "28.58",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0052",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001044"
+   ],
+   "right": [
+    "txn:ch_00044"
+   ],
+   "amount": "49.04",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0053",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001094"
+   ],
+   "right": [
+    "txn:ch_00104"
+   ],
+   "amount": "84.14",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0054",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001030"
+   ],
+   "right": [
+    "txn:ch_00030"
+   ],
+   "amount": "60.28",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0055",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001049"
+   ],
+   "right": [
+    "txn:ch_00050"
+   ],
+   "amount": "158.78",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0056",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001070"
+   ],
+   "right": [
+    "txn:ch_00076"
+   ],
+   "amount": "148.52",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0057",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001083"
+   ],
+   "right": [
+    "txn:ch_00090"
+   ],
+   "amount": "54.09",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0058",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001045"
+   ],
+   "right": [
+    "txn:ch_00045"
+   ],
+   "amount": "30.05",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0059",
+   "leg": "sales",
+   "type": "refund_full_next_month",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0010"
+   ],
+   "right": [
+    "txn:ch_00097"
+   ],
+   "amount": "-87.25",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0060",
+   "leg": "sales",
+   "type": "processor_refund_shop_does_not_know",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00033"
+   ],
+   "pivot": [
+    "txn:ch_00033"
+   ],
+   "amount": "-49.83",
+   "why": "no refund in the shop"
+  },
+  {
+   "id": "w02_hafenwerk-0061",
+   "leg": "sales",
+   "type": "order_paid_with_two_cards",
+   "expect": "auto",
+   "left": [
+    "order:B001087"
+   ],
+   "right": [
+    "txn:ch_00095",
+    "txn:ch_00096"
+   ],
+   "amount": "124.60",
+   "why": "both charges name the order and make it"
+  },
+  {
+   "id": "w02_hafenwerk-0062",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001061"
+   ],
+   "right": [
+    "txn:ch_00065"
+   ],
+   "amount": "87.25",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0063",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001093"
+   ],
+   "right": [
+    "txn:ch_00103"
+   ],
+   "amount": "142.48",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0064",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001071"
+   ],
+   "right": [
+    "txn:ch_00077"
+   ],
+   "amount": "114.60",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0065",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001059"
+   ],
+   "right": [
+    "txn:ch_00063"
+   ],
+   "amount": "108.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0066",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0002"
+   ],
+   "right": [
+    "txn:ch_00036"
+   ],
+   "amount": "-167.76",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0067",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001053"
+   ],
+   "right": [
+    "txn:ch_00054"
+   ],
+   "amount": "104.79",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0068",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001047"
+   ],
+   "right": [
+    "txn:ch_00048"
+   ],
+   "amount": "143.18",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0069",
+   "leg": "sales",
+   "type": "refund_partial",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0009"
+   ],
+   "right": [
+    "txn:ch_00087"
+   ],
+   "amount": "-18.23",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0070",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001014"
+   ],
+   "right": [
+    "txn:ch_00014"
+   ],
+   "amount": "57.67",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0071",
+   "leg": "sales",
+   "type": "charge_differs_from_order",
+   "expect": "ask",
+   "left": [
+    "order:B001036"
+   ],
+   "right": [
+    "txn:ch_00037"
+   ],
+   "pivot": [
+    "txn:ch_00037"
+   ],
+   "amount": "182.43",
+   "why": "charged more than ordered"
+  },
+  {
+   "id": "w02_hafenwerk-0072",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001015"
+   ],
+   "right": [
+    "txn:ch_00015"
+   ],
+   "amount": "58.99",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0073",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001057"
+   ],
+   "right": [
+    "txn:ch_00058"
+   ],
+   "amount": "150.59",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0074",
+   "leg": "sales",
+   "type": "order_on_invoice",
+   "expect": "auto",
+   "left": [
+    "order:B001012"
+   ],
+   "right": [
+    "invoice:RE-2026-0323"
+   ],
+   "amount": "686.06",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w02_hafenwerk-0075",
+   "leg": "sales",
+   "type": "chargeback_won",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00086"
+   ],
+   "amount": "21.31",
+   "why": "the dispute was won"
+  },
+  {
+   "id": "w02_hafenwerk-0076",
+   "leg": "sales",
+   "type": "credit_note_of_refund",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0001"
+   ],
+   "right": [
+    "invoice:RE-2026-0332"
+   ],
+   "amount": "-686.06",
+   "why": "same order and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0077",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001046"
+   ],
+   "right": [
+    "txn:ch_00047"
+   ],
+   "amount": "140.40",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0078",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001034"
+   ],
+   "right": [
+    "txn:ch_00035"
+   ],
+   "amount": "86.26",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0079",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001067"
+   ],
+   "right": [
+    "txn:ch_00072"
+   ],
+   "amount": "55.54",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0080",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001020"
+   ],
+   "right": [
+    "txn:ch_00020"
+   ],
+   "amount": "120.47",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0081",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001076"
+   ],
+   "right": [
+    "txn:ch_00081"
+   ],
+   "amount": "73.19",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0082",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001013"
+   ],
+   "right": [
+    "txn:ch_00012"
+   ],
+   "amount": "103.41",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0083",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001002"
+   ],
+   "right": [
+    "txn:ch_00002"
+   ],
+   "amount": "99.17",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0084",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001064"
+   ],
+   "right": [
+    "txn:ch_00068"
+   ],
+   "amount": "48.29",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0085",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001001"
+   ],
+   "right": [
+    "txn:ch_00001"
+   ],
+   "amount": "151.55",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0086",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:B001007"
+   ],
+   "right": [
+    "txn:ch_00007"
+   ],
+   "amount": "87.73",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w02_hafenwerk-0087",
+   "leg": "sales",
+   "type": "duplicate_charge_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "txn:ch_00049"
+   ],
+   "amount": "-30.05",
+   "why": "refund of the second charge, no shop refund"
+  },
+  {
+   "id": "w02_hafenwerk-0088",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001054"
+   ],
+   "right": [
+    "txn:ch_00055"
+   ],
+   "amount": "88.42",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0089",
+   "leg": "sales",
+   "type": "order_on_two_invoices",
+   "expect": "auto",
+   "left": [
+    "order:B001041"
+   ],
+   "right": [
+    "invoice:RE-2026-0363",
+    "invoice:RE-2026-0369"
+   ],
+   "amount": "313.27",
+   "why": "the invoices name the order and make it"
+  },
+  {
+   "id": "w02_hafenwerk-0090",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:B001018"
+   ],
+   "right": [
+    "txn:ch_00018"
+   ],
+   "amount": "159.86",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w02_hafenwerk-0091",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001010"
+   ],
+   "right": [
+    "txn:ch_00010"
+   ],
+   "amount": "104.11",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0092",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001050"
+   ],
+   "right": [
+    "txn:ch_00051"
+   ],
+   "amount": "137.60",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0093",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001097"
+   ],
+   "right": [
+    "txn:ch_00107"
+   ],
+   "amount": "62.63",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0094",
+   "leg": "sales",
+   "type": "invoice_of_card_order",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "invoice:RE-2026-0417"
+   ],
+   "pivot": [
+    "invoice:RE-2026-0417"
+   ],
+   "amount": "97.05",
+   "why": "the order was paid by card; receipt or second claim?"
+  },
+  {
+   "id": "w02_hafenwerk-0095",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001073"
+   ],
+   "right": [
+    "txn:ch_00078"
+   ],
+   "amount": "157.67",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0096",
+   "leg": "sales",
+   "type": "charge_of_unknown_order",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "txn:ch_00094"
+   ],
+   "pivot": [
+    "txn:ch_00094"
+   ],
+   "amount": "148.13",
+   "why": "an order that is not in the shop"
+  },
+  {
+   "id": "w02_hafenwerk-0097",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001016"
+   ],
+   "right": [
+    "txn:ch_00016"
+   ],
+   "amount": "150.07",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0098",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001065"
+   ],
+   "right": [
+    "txn:ch_00069"
+   ],
+   "amount": "52.08",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0099",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001075"
+   ],
+   "right": [
+    "txn:ch_00080"
+   ],
+   "amount": "108.73",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0100",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001085"
+   ],
+   "right": [
+    "txn:ch_00092"
+   ],
+   "amount": "56.93",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0101",
+   "leg": "sales",
+   "type": "order_never_charged",
+   "expect": "open",
+   "left": [
+    "order:B001072"
+   ],
+   "right": [],
+   "pivot": [
+    "order:B001072"
+   ],
+   "amount": "163.66",
+   "why": "paid in the shop, no charge anywhere"
+  },
+  {
+   "id": "w02_hafenwerk-0102",
+   "leg": "sales",
+   "type": "refund_full",
+   "expect": "auto",
+   "left": [
+    "shop_refund:RF-0006"
+   ],
+   "right": [
+    "txn:ch_00071"
+   ],
+   "amount": "-28.58",
+   "why": "order number, related charge and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0103",
+   "leg": "sales",
+   "type": "cancelled_but_charged",
+   "expect": "ask",
+   "left": [
+    "order:B001019"
+   ],
+   "right": [
+    "txn:ch_00019"
+   ],
+   "pivot": [
+    "txn:ch_00019"
+   ],
+   "amount": "59.41",
+   "why": "cancelled in the shop, charged by the processor, not refunded"
+  },
+  {
+   "id": "w02_hafenwerk-0104",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001077"
+   ],
+   "right": [
+    "txn:ch_00082"
+   ],
+   "amount": "120.80",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0105",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001068"
+   ],
+   "right": [
+    "txn:ch_00073"
+   ],
+   "amount": "143.31",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0106",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001024"
+   ],
+   "right": [
+    "txn:ch_00024"
+   ],
+   "amount": "122.12",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0107",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001056"
+   ],
+   "right": [
+    "txn:ch_00057"
+   ],
+   "amount": "79.94",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0108",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001021"
+   ],
+   "right": [
+    "txn:ch_00021"
+   ],
+   "amount": "54.24",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0109",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001080"
+   ],
+   "right": [
+    "txn:ch_00085"
+   ],
+   "amount": "135.42",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0110",
+   "leg": "sales",
+   "type": "refund_larger_than_order",
+   "expect": "ask",
+   "left": [
+    "shop_refund:RF-0007"
+   ],
+   "right": [
+    "txn:ch_00075"
+   ],
+   "pivot": [
+    "txn:ch_00075"
+   ],
+   "amount": "-62.04",
+   "why": "the processor returned more than the shop and the order say"
+  },
+  {
+   "id": "w02_hafenwerk-0111",
+   "leg": "sales",
+   "type": "order_charge_by_token",
+   "expect": "auto",
+   "left": [
+    "order:B001004"
+   ],
+   "right": [
+    "txn:ch_00004"
+   ],
+   "amount": "121.01",
+   "why": "customer token, amount and minute"
+  },
+  {
+   "id": "w02_hafenwerk-0112",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001023"
+   ],
+   "right": [
+    "txn:ch_00023"
+   ],
+   "amount": "106.81",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0113",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001039"
+   ],
+   "right": [
+    "txn:ch_00040"
+   ],
+   "amount": "26.35",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0114",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001008"
+   ],
+   "right": [
+    "txn:ch_00008"
+   ],
+   "amount": "102.44",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0115",
+   "leg": "sales",
+   "type": "order_charge",
+   "expect": "auto",
+   "left": [
+    "order:B001011"
+   ],
+   "right": [
+    "txn:ch_00011"
+   ],
+   "amount": "51.80",
+   "why": "order number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0116",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00090"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00090"
+   ],
+   "amount": "54.09",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w02_hafenwerk-0117",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00054",
+    "txn:ch_00055"
+   ],
+   "right": [
+    "payout:PO-0013"
+   ],
+   "amount": "190.49",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0118",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00100",
+    "txn:ch_00101",
+    "txn:ch_00102",
+    "txn:ch_00103",
+    "txn:ch_00104",
+    "txn:ch_00105",
+    "txn:ch_00106"
+   ],
+   "right": [
+    "payout:PO-0026"
+   ],
+   "amount": "655.96",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0119",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00056"
+   ],
+   "right": [
+    "payout:PO-0014"
+   ],
+   "amount": "78.14",
+   "why": "payout id and the net"
+  },
+  {
+   "id": "w02_hafenwerk-0120",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00048",
+    "txn:ch_00049",
+    "txn:ch_00050",
+    "txn:ch_00051",
+    "txn:ch_00052"
+   ],
+   "right": [
+    "payout:PO-0011"
+   ],
+   "amount": "457.51",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0121",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00107"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00107"
+   ],
+   "amount": "62.63",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w02_hafenwerk-0122",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00088"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00088"
+   ],
+   "amount": "48.96",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w02_hafenwerk-0123",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00057"
+   ],
+   "right": [
+    "payout:PO-0015"
+   ],
+   "amount": "78.14",
+   "why": "payout id and the net"
+  },
+  {
+   "id": "w02_hafenwerk-0124",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00038",
+    "txn:ch_00042"
+   ],
+   "right": [
+    "payout:PO-0012"
+   ],
+   "amount": "91.74",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0125",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00034",
+    "txn:ch_00035",
+    "txn:ch_00036",
+    "txn:ch_00037",
+    "txn:ch_00039"
+   ],
+   "right": [
+    "payout:PO-0009"
+   ],
+   "amount": "250.51",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0126",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00070",
+    "txn:ch_00071",
+    "txn:ch_00072",
+    "txn:ch_00073",
+    "txn:ch_00074",
+    "txn:ch_00075"
+   ],
+   "right": [
+    "payout:PO-0020"
+   ],
+   "amount": "114.67",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0127",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00084",
+    "txn:ch_00085",
+    "txn:ch_00086",
+    "txn:ch_00087"
+   ],
+   "right": [
+    "payout:PO-0023"
+   ],
+   "amount": "243.44",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0128",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00009",
+    "txn:ch_00010",
+    "txn:ch_00011",
+    "txn:ch_00012",
+    "txn:ch_00013",
+    "txn:ch_00014",
+    "txn:ch_00015",
+    "txn:ch_00016"
+   ],
+   "right": [
+    "payout:PO-0003"
+   ],
+   "amount": "710.85",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0129",
+   "leg": "payouts",
+   "type": "payout_more_than_its_lines",
+   "expect": "ask",
+   "left": [
+    "txn:ch_00040",
+    "txn:ch_00041",
+    "txn:ch_00043",
+    "txn:ch_00044",
+    "txn:ch_00045",
+    "txn:ch_00046",
+    "txn:ch_00047"
+   ],
+   "right": [
+    "payout:PO-0010"
+   ],
+   "pivot": [
+    "payout:PO-0010"
+   ],
+   "amount": "469.69",
+   "why": "a line of the payout is missing in the export"
+  },
+  {
+   "id": "w02_hafenwerk-0130",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00008"
+   ],
+   "right": [
+    "payout:PO-0002"
+   ],
+   "amount": "101.01",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0131",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00058",
+    "txn:ch_00059"
+   ],
+   "right": [
+    "payout:PO-0016"
+   ],
+   "amount": "169.43",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0132",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00003",
+    "txn:ch_00006"
+   ],
+   "right": [
+    "payout:PO-0004"
+   ],
+   "amount": "101.66",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0133",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00017",
+    "txn:ch_00018",
+    "txn:ch_00019",
+    "txn:ch_00021"
+   ],
+   "right": [
+    "payout:PO-0005"
+   ],
+   "amount": "357.93",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0134",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00094",
+    "txn:ch_00095",
+    "txn:ch_00096",
+    "txn:ch_00097",
+    "txn:ch_00098"
+   ],
+   "right": [
+    "payout:PO-0025"
+   ],
+   "amount": "328.34",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0135",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00001",
+    "txn:ch_00002",
+    "txn:ch_00004",
+    "txn:ch_00005",
+    "txn:ch_00007"
+   ],
+   "right": [
+    "payout:PO-0001"
+   ],
+   "amount": "623.92",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0136",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00077",
+    "txn:ch_00078",
+    "txn:ch_00079",
+    "txn:ch_00080",
+    "txn:ch_00081",
+    "txn:ch_00082"
+   ],
+   "right": [
+    "payout:PO-0021"
+   ],
+   "amount": "662.78",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0137",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00108"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00108"
+   ],
+   "amount": "119.93",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w02_hafenwerk-0138",
+   "leg": "payouts",
+   "type": "not_paid_out_yet",
+   "expect": "open",
+   "left": [
+    "txn:ch_00099"
+   ],
+   "right": [],
+   "pivot": [
+    "txn:ch_00099"
+   ],
+   "amount": "152.49",
+   "why": "after the last payout"
+  },
+  {
+   "id": "w02_hafenwerk-0139",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00022",
+    "txn:ch_00023",
+    "txn:ch_00024"
+   ],
+   "right": [
+    "payout:PO-0006"
+   ],
+   "amount": "389.20",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0140",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00026",
+    "txn:ch_00027",
+    "txn:ch_00028",
+    "txn:ch_00029",
+    "txn:ch_00030",
+    "txn:ch_00031",
+    "txn:ch_00032",
+    "txn:ch_00033"
+   ],
+   "right": [
+    "payout:PO-0007"
+   ],
+   "amount": "653.32",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0141",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00020",
+    "txn:ch_00025"
+   ],
+   "right": [
+    "payout:PO-0008"
+   ],
+   "amount": "202.88",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0142",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00089",
+    "txn:ch_00091",
+    "txn:ch_00092",
+    "txn:ch_00093"
+   ],
+   "right": [
+    "payout:PO-0024"
+   ],
+   "amount": "337.07",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0143",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00076",
+    "txn:ch_00083"
+   ],
+   "right": [
+    "payout:PO-0022"
+   ],
+   "amount": "229.03",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0144",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00064",
+    "txn:ch_00065",
+    "txn:ch_00066",
+    "txn:ch_00067",
+    "txn:ch_00068",
+    "txn:ch_00069"
+   ],
+   "right": [
+    "payout:PO-0019"
+   ],
+   "amount": "357.44",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0145",
+   "leg": "payouts",
+   "type": "payout_lines",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00053"
+   ],
+   "right": [
+    "payout:PO-0018"
+   ],
+   "amount": "36.07",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0146",
+   "leg": "payouts",
+   "type": "negative_payout",
+   "expect": "auto",
+   "left": [
+    "txn:ch_00060",
+    "txn:ch_00061",
+    "txn:ch_00062",
+    "txn:ch_00063"
+   ],
+   "right": [
+    "payout:PO-0017"
+   ],
+   "amount": "-23.23",
+   "why": "payout id and the sum of the nets"
+  },
+  {
+   "id": "w02_hafenwerk-0147",
+   "leg": "cash",
+   "type": "identical_bank_rows",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0364"
+   ],
+   "right": [
+    "bank:2026-0077",
+    "bank:2026-0078"
+   ],
+   "pivot": [
+    "bank:2026-0077",
+    "bank:2026-0078"
+   ],
+   "amount": "805.54",
+   "why": "paid twice or exported twice look the same"
+  },
+  {
+   "id": "w02_hafenwerk-0148",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0026"
+   ],
+   "right": [
+    "bank:2026-0162"
+   ],
+   "amount": "655.96",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0149",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0009"
+   ],
+   "right": [
+    "bank:2026-0058"
+   ],
+   "amount": "250.51",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0150",
+   "leg": "cash",
+   "type": "unlisted_charge_deducted",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0334"
+   ],
+   "right": [
+    "bank:2026-0054"
+   ],
+   "pivot": [
+    "bank:2026-0054"
+   ],
+   "amount": "2707.22",
+   "why": "short by something nobody agreed"
+  },
+  {
+   "id": "w02_hafenwerk-0151",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0013"
+   ],
+   "right": [
+    "bank:2026-0090"
+   ],
+   "amount": "190.49",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0152",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0023"
+   ],
+   "right": [
+    "bank:2026-0146"
+   ],
+   "amount": "243.44",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0153",
+   "leg": "cash",
+   "type": "payment_with_fee_word_in_text",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0413"
+   ],
+   "right": [
+    "bank:2026-0141"
+   ],
+   "amount": "373.57",
+   "why": "money in, number, payer and amount; not a bank fee"
+  },
+  {
+   "id": "w02_hafenwerk-0154",
+   "leg": "cash",
+   "type": "payout_sent_again",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0001"
+   ],
+   "right": [
+    "bank:2026-0006"
+   ],
+   "amount": "623.92",
+   "why": "names the payout, amount ties"
+  },
+  {
+   "id": "w02_hafenwerk-0155",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0425"
+   ],
+   "right": [
+    "bank:2026-0159"
+   ],
+   "amount": "3705.31",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0156",
+   "leg": "cash",
+   "type": "one_of_two_equal_credit_notes",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0373",
+    "invoice:RE-2026-0375",
+    "invoice:RE-2026-0377"
+   ],
+   "right": [
+    "bank:2026-0094"
+   ],
+   "pivot": [
+    "bank:2026-0094"
+   ],
+   "amount": "2280.81",
+   "why": "two equal credit notes, which one did he take?"
+  },
+  {
+   "id": "w02_hafenwerk-0157",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0402"
+   ],
+   "right": [
+    "bank:2026-0132"
+   ],
+   "amount": "238.40",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0158",
+   "leg": "cash",
+   "type": "number_of_another_customer",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0394"
+   ],
+   "right": [
+    "bank:2026-0121"
+   ],
+   "pivot": [
+    "bank:2026-0121"
+   ],
+   "amount": "398.76",
+   "why": "quotes another customer's invoice, amount of his own"
+  },
+  {
+   "id": "w02_hafenwerk-0159",
+   "leg": "cash",
+   "type": "old_number_quoted_again",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0356"
+   ],
+   "right": [
+    "bank:2026-0073"
+   ],
+   "pivot": [
+    "bank:2026-0073"
+   ],
+   "amount": "891.62",
+   "why": "amount of the new invoice, number of the paid one"
+  },
+  {
+   "id": "w02_hafenwerk-0160",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0019"
+   ],
+   "right": [
+    "bank:2026-0124"
+   ],
+   "amount": "357.44",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0161",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0423"
+   ],
+   "right": [
+    "bank:2026-0154"
+   ],
+   "amount": "431.63",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0162",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0343"
+   ],
+   "right": [
+    "bank:2026-0051"
+   ],
+   "amount": "3348.19",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w02_hafenwerk-0163",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0409"
+   ],
+   "right": [
+    "bank:2026-0138"
+   ],
+   "amount": "2613.00",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w02_hafenwerk-0164",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0412"
+   ],
+   "right": [
+    "bank:2026-0135"
+   ],
+   "amount": "3780.54",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0165",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0369"
+   ],
+   "right": [
+    "bank:2026-0082"
+   ],
+   "amount": "187.96",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0166",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0371"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0371"
+   ],
+   "amount": "1032.32",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w02_hafenwerk-0167",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0335"
+   ],
+   "right": [
+    "bank:2026-0048"
+   ],
+   "amount": "251.69",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0168",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0008"
+   ],
+   "right": [
+    "bank:2026-0056"
+   ],
+   "amount": "202.88",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0169",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0316"
+   ],
+   "right": [
+    "bank:2026-0010"
+   ],
+   "amount": "1594.81",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0170",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0001"
+   ],
+   "pivot": [
+    "bank:2026-0001"
+   ],
+   "amount": "-1518.77",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0171",
+   "leg": "cash",
+   "type": "negative_payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0017"
+   ],
+   "right": [
+    "bank:2026-0115"
+   ],
+   "amount": "-23.23",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0172",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0351"
+   ],
+   "right": [
+    "bank:2026-0071"
+   ],
+   "amount": "585.64",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0173",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0106",
+    "bank:2026-0108"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w02_hafenwerk-0174",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0318"
+   ],
+   "right": [
+    "bank:2026-0024"
+   ],
+   "amount": "1135.21",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0175",
+   "leg": "cash",
+   "type": "supplier",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0069"
+   ],
+   "pivot": [
+    "bank:2026-0069"
+   ],
+   "amount": "-3721.23",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0176",
+   "leg": "cash",
+   "type": "two_equal_payouts",
+   "expect": "ask",
+   "left": [
+    "payout:PO-0014",
+    "payout:PO-0015"
+   ],
+   "right": [
+    "bank:2026-0091",
+    "bank:2026-0093"
+   ],
+   "pivot": [
+    "bank:2026-0091",
+    "bank:2026-0093"
+   ],
+   "amount": "156.28",
+   "why": "two equal payouts of one day, no number at the bank"
+  },
+  {
+   "id": "w02_hafenwerk-0177",
+   "leg": "cash",
+   "type": "number_not_in_the_files",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0123"
+   ],
+   "pivot": [
+    "bank:2026-0123"
+   ],
+   "amount": "342.54",
+   "why": "names a document that is not in the data; the payer has none here"
+  },
+  {
+   "id": "w02_hafenwerk-0178",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0361"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0361"
+   ],
+   "amount": "1006.23",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w02_hafenwerk-0179",
+   "leg": "cash",
+   "type": "tax_refund",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0148"
+   ],
+   "pivot": [
+    "bank:2026-0148"
+   ],
+   "amount": "279.39",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0180",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0379"
+   ],
+   "right": [
+    "bank:2026-0112"
+   ],
+   "amount": "1094.24",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0181",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0004"
+   ],
+   "right": [
+    "bank:2026-0026"
+   ],
+   "amount": "101.66",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0182",
+   "leg": "cash",
+   "type": "payment_and_recall",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0125",
+    "bank:2026-0130"
+   ],
+   "amount": "0.00",
+   "why": "same payer, number and amount, opposite sign"
+  },
+  {
+   "id": "w02_hafenwerk-0183",
+   "leg": "cash",
+   "type": "listed_charge_deducted",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0313"
+   ],
+   "right": [
+    "bank:2026-0007"
+   ],
+   "amount": "2182.72",
+   "why": "short by exactly a listed charge, number and payer fit"
+  },
+  {
+   "id": "w02_hafenwerk-0184",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0370"
+   ],
+   "right": [
+    "bank:2026-0100"
+   ],
+   "amount": "3499.33",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0185",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0326",
+    "invoice:RE-2026-0329"
+   ],
+   "right": [
+    "bank:2026-0039"
+   ],
+   "amount": "2237.63",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w02_hafenwerk-0186",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0030"
+   ],
+   "amount": "1350.60",
+   "why": "the same number, payer and amount a second time"
+  },
+  {
+   "id": "w02_hafenwerk-0187",
+   "leg": "cash",
+   "type": "one_payment_several_numbers",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0400",
+    "invoice:RE-2026-0403",
+    "invoice:RE-2026-0404"
+   ],
+   "right": [
+    "bank:2026-0131"
+   ],
+   "amount": "3007.82",
+   "why": "all numbers quoted, the sum ties"
+  },
+  {
+   "id": "w02_hafenwerk-0188",
+   "leg": "cash",
+   "type": "discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0397"
+   ],
+   "right": [
+    "bank:2026-0117"
+   ],
+   "amount": "1117.20",
+   "why": "agreed percent, in time, says so, number and payer fit"
+  },
+  {
+   "id": "w02_hafenwerk-0189",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0161"
+   ],
+   "pivot": [
+    "bank:2026-0161"
+   ],
+   "amount": "-1544.77",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0190",
+   "leg": "cash",
+   "type": "discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0341"
+   ],
+   "right": [
+    "bank:2026-0049"
+   ],
+   "amount": "568.40",
+   "why": "agreed percent, in time, says so, number and payer fit"
+  },
+  {
+   "id": "w02_hafenwerk-0191",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0337"
+   ],
+   "right": [
+    "bank:2026-0042"
+   ],
+   "amount": "-328.83",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w02_hafenwerk-0192",
+   "leg": "cash",
+   "type": "credit_note_netted_not_named",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0353",
+    "invoice:RE-2026-0357"
+   ],
+   "right": [
+    "bank:2026-0074"
+   ],
+   "amount": "1892.48",
+   "why": "quotes the invoice, short by exactly his only credit note"
+  },
+  {
+   "id": "w02_hafenwerk-0193",
+   "leg": "cash",
+   "type": "similar_names_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0385",
+    "invoice:RE-2026-0391"
+   ],
+   "right": [
+    "bank:2026-0110"
+   ],
+   "pivot": [
+    "bank:2026-0110"
+   ],
+   "amount": "754.87",
+   "why": "two customers with nearly one name and one amount"
+  },
+  {
+   "id": "w02_hafenwerk-0194",
+   "leg": "cash",
+   "type": "customer_renamed_old_name_shown",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0388"
+   ],
+   "right": [
+    "bank:2026-0109"
+   ],
+   "amount": "510.34",
+   "why": "the payer gives the old name too, amount to the cent"
+  },
+  {
+   "id": "w02_hafenwerk-0195",
+   "leg": "cash",
+   "type": "cash_deposit_takings",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0023"
+   ],
+   "pivot": [
+    "bank:2026-0023"
+   ],
+   "amount": "1100.00",
+   "why": "no document of this amount"
+  },
+  {
+   "id": "w02_hafenwerk-0196",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0355"
+   ],
+   "right": [
+    "bank:2026-0061"
+   ],
+   "amount": "986.71",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0197",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0349"
+   ],
+   "right": [
+    "bank:2026-0067"
+   ],
+   "amount": "1220.67",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0198",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0382"
+   ],
+   "right": [
+    "bank:2026-0116"
+   ],
+   "amount": "2223.72",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0199",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0396"
+   ],
+   "right": [
+    "bank:2026-0119"
+   ],
+   "amount": "822.49",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0200",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0002"
+   ],
+   "right": [
+    "bank:2026-0008"
+   ],
+   "amount": "101.01",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0201",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0147"
+   ],
+   "amount": "-12.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w02_hafenwerk-0202",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0007"
+   ],
+   "right": [
+    "bank:2026-0053"
+   ],
+   "amount": "653.32",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0203",
+   "leg": "cash",
+   "type": "discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0407"
+   ],
+   "right": [
+    "bank:2026-0128"
+   ],
+   "amount": "1489.60",
+   "why": "agreed percent, in time, says so, number and payer fit"
+  },
+  {
+   "id": "w02_hafenwerk-0204",
+   "leg": "cash",
+   "type": "payout_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0004",
+    "bank:2026-0005"
+   ],
+   "amount": "0.00",
+   "why": "went back, both name the payout"
+  },
+  {
+   "id": "w02_hafenwerk-0205",
+   "leg": "cash",
+   "type": "paid_in_two_parts",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0317"
+   ],
+   "right": [
+    "bank:2026-0016",
+    "bank:2026-0031"
+   ],
+   "amount": "3465.59",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0206",
+   "leg": "cash",
+   "type": "sister_company_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0360"
+   ],
+   "right": [
+    "bank:2026-0072"
+   ],
+   "amount": "322.64",
+   "why": "number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0207",
+   "leg": "cash",
+   "type": "family_member_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0350"
+   ],
+   "right": [
+    "bank:2026-0059"
+   ],
+   "amount": "120.52",
+   "why": "number and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0208",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0011"
+   ],
+   "right": [
+    "bank:2026-0079"
+   ],
+   "amount": "457.51",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0209",
+   "leg": "cash",
+   "type": "duplicate_payment_returned",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0043"
+   ],
+   "amount": "-1350.60",
+   "why": "sent back to the same payer, quotes the invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0210",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0021"
+   ],
+   "right": [
+    "bank:2026-0140"
+   ],
+   "amount": "662.78",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0211",
+   "leg": "cash",
+   "type": "own_transfer_one_end_missing",
+   "expect": "ask",
+   "left": [],
+   "right": [
+    "bank:2026-0156",
+    "bank:2026-0158",
+    "bank:2026-0160"
+   ],
+   "pivot": [
+    "bank:2026-0156",
+    "bank:2026-0158",
+    "bank:2026-0160"
+   ],
+   "amount": "-4600.00",
+   "why": "two left, one arrived"
+  },
+  {
+   "id": "w02_hafenwerk-0212",
+   "leg": "cash",
+   "type": "bank_error_and_reversal",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0151",
+    "bank:2026-0153"
+   ],
+   "amount": "0.00",
+   "why": "same name and amount, the bank says that it corrects the day"
+  },
+  {
+   "id": "w02_hafenwerk-0213",
+   "leg": "cash",
+   "type": "fx_margin_too_large",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0387"
+   ],
+   "right": [
+    "bank:2026-0114"
+   ],
+   "pivot": [
+    "bank:2026-0114"
+   ],
+   "amount": "437.67",
+   "why": "more than the tolerated margin is missing"
+  },
+  {
+   "id": "w02_hafenwerk-0214",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0352"
+   ],
+   "right": [
+    "bank:2026-0068"
+   ],
+   "amount": "828.27",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0215",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0384"
+   ],
+   "right": [
+    "bank:2026-0113"
+   ],
+   "amount": "1416.12",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w02_hafenwerk-0216",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0064"
+   ],
+   "amount": "-12.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w02_hafenwerk-0217",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0372"
+   ],
+   "right": [
+    "bank:2026-0092"
+   ],
+   "amount": "583.36",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0218",
+   "leg": "cash",
+   "type": "payout_short_at_bank",
+   "expect": "ask",
+   "left": [
+    "payout:PO-0005"
+   ],
+   "right": [
+    "bank:2026-0034"
+   ],
+   "pivot": [
+    "bank:2026-0034"
+   ],
+   "amount": "350.16",
+   "why": "the bank got less than the payout"
+  },
+  {
+   "id": "w02_hafenwerk-0219",
+   "leg": "cash",
+   "type": "tax_refund",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0075"
+   ],
+   "pivot": [
+    "bank:2026-0075"
+   ],
+   "amount": "712.98",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0220",
+   "leg": "cash",
+   "type": "supplier",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0012"
+   ],
+   "pivot": [
+    "bank:2026-0012"
+   ],
+   "amount": "-2144.91",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0221",
+   "leg": "cash",
+   "type": "duplicate_payment",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0104"
+   ],
+   "amount": "1339.76",
+   "why": "the same number, payer and amount a second time"
+  },
+  {
+   "id": "w02_hafenwerk-0222",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0018"
+   ],
+   "right": [
+    "bank:2026-0122"
+   ],
+   "amount": "36.07",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0223",
+   "leg": "cash",
+   "type": "family_member_names_customer",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0327"
+   ],
+   "right": [
+    "bank:2026-0029"
+   ],
+   "amount": "631.98",
+   "why": "names the customer in full, amount to the cent, his only invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0224",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0398"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0398"
+   ],
+   "amount": "1024.82",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w02_hafenwerk-0225",
+   "leg": "cash",
+   "type": "two_equal_invoices_one_payment",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0421",
+    "invoice:RE-2026-0424"
+   ],
+   "right": [
+    "bank:2026-0150"
+   ],
+   "pivot": [
+    "bank:2026-0150"
+   ],
+   "amount": "569.19",
+   "why": "two equal open invoices, no number"
+  },
+  {
+   "id": "w02_hafenwerk-0226",
+   "leg": "cash",
+   "type": "discount_too_high",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0330"
+   ],
+   "right": [
+    "bank:2026-0033"
+   ],
+   "pivot": [
+    "bank:2026-0033"
+   ],
+   "amount": "892.40",
+   "why": "a higher percent than agreed"
+  },
+  {
+   "id": "w02_hafenwerk-0227",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0320"
+   ],
+   "right": [
+    "bank:2026-0017"
+   ],
+   "amount": "1350.60",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0228",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0368"
+   ],
+   "right": [
+    "bank:2026-0084"
+   ],
+   "amount": "90.99",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0229",
+   "leg": "cash",
+   "type": "discount_and_charge_together",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0342"
+   ],
+   "right": [
+    "bank:2026-0047"
+   ],
+   "pivot": [
+    "bank:2026-0047"
+   ],
+   "amount": "1219.90",
+   "why": "the discount and something more"
+  },
+  {
+   "id": "w02_hafenwerk-0230",
+   "leg": "cash",
+   "type": "payer_and_amount",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0367"
+   ],
+   "right": [
+    "bank:2026-0083"
+   ],
+   "amount": "1627.19",
+   "why": "payer and amount to the cent, his only open invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0231",
+   "leg": "cash",
+   "type": "returned_with_charge_inside",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0325"
+   ],
+   "right": [
+    "bank:2026-0025",
+    "bank:2026-0028"
+   ],
+   "pivot": [
+    "bank:2026-0025",
+    "bank:2026-0028"
+   ],
+   "amount": "-3.50",
+   "why": "the return is larger than the payment; who bears the difference?"
+  },
+  {
+   "id": "w02_hafenwerk-0232",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0020"
+   ],
+   "right": [
+    "bank:2026-0133"
+   ],
+   "amount": "114.67",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0233",
+   "leg": "cash",
+   "type": "part_payment_says_so",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0419"
+   ],
+   "right": [
+    "bank:2026-0142"
+   ],
+   "amount": "368.29",
+   "why": "says that it is a part; the rest stays open"
+  },
+  {
+   "id": "w02_hafenwerk-0234",
+   "leg": "cash",
+   "type": "two_equal_invoices_number_decides",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0422"
+   ],
+   "right": [
+    "bank:2026-0149"
+   ],
+   "amount": "883.13",
+   "why": "the number decides between two equal invoices"
+  },
+  {
+   "id": "w02_hafenwerk-0235",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0346"
+   ],
+   "right": [
+    "bank:2026-0062"
+   ],
+   "amount": "3647.59",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0236",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:suchnetz|2026-03-26|EUR",
+    "ad:suchnetz|2026-03-27|EUR",
+    "ad:suchnetz|2026-03-28|EUR",
+    "ad:suchnetz|2026-03-29|EUR",
+    "ad:suchnetz|2026-03-30|EUR",
+    "ad:suchnetz|2026-03-31|EUR",
+    "ad:suchnetz|2026-04-01|EUR"
+   ],
+   "right": [
+    "bank:2026-0032"
+   ],
+   "amount": "-485.68",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w02_hafenwerk-0237",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0006"
+   ],
+   "right": [
+    "bank:2026-0044"
+   ],
+   "amount": "389.20",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0238",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0111"
+   ],
+   "amount": "-12.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w02_hafenwerk-0239",
+   "leg": "cash",
+   "type": "listed_charge_foreign_payer",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0331"
+   ],
+   "right": [
+    "bank:2026-0050"
+   ],
+   "pivot": [
+    "bank:2026-0050"
+   ],
+   "amount": "2727.87",
+   "why": "short by a listed charge, but not from the customer"
+  },
+  {
+   "id": "w02_hafenwerk-0240",
+   "leg": "cash",
+   "type": "overpaid",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0415"
+   ],
+   "right": [
+    "bank:2026-0145"
+   ],
+   "pivot": [
+    "bank:2026-0145"
+   ],
+   "amount": "820.53",
+   "why": "more than the invoice, reason unknown"
+  },
+  {
+   "id": "w02_hafenwerk-0241",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0022"
+   ],
+   "right": [
+    "bank:2026-0143"
+   ],
+   "amount": "229.03",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0242",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0328"
+   ],
+   "right": [
+    "bank:2026-0037"
+   ],
+   "amount": "565.53",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w02_hafenwerk-0243",
+   "leg": "cash",
+   "type": "returned_with_charge_inside",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0376"
+   ],
+   "right": [
+    "bank:2026-0096",
+    "bank:2026-0099"
+   ],
+   "pivot": [
+    "bank:2026-0096",
+    "bank:2026-0099"
+   ],
+   "amount": "-4.75",
+   "why": "the return is larger than the payment; who bears the difference?"
+  },
+  {
+   "id": "w02_hafenwerk-0244",
+   "leg": "cash",
+   "type": "listed_charge_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0366"
+   ],
+   "right": [
+    "bank:2026-0095"
+   ],
+   "pivot": [
+    "bank:2026-0095"
+   ],
+   "amount": "614.00",
+   "why": "short by a listed charge, but names no invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0245",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0024"
+   ],
+   "right": [
+    "bank:2026-0152"
+   ],
+   "amount": "337.07",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0246",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0347"
+   ],
+   "right": [
+    "bank:2026-0057"
+   ],
+   "amount": "2015.83",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0247",
+   "leg": "cash",
+   "type": "bookkeeper_pays_two_customers",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0378",
+    "invoice:RE-2026-0381"
+   ],
+   "right": [
+    "bank:2026-0101"
+   ],
+   "amount": "992.04",
+   "why": "both numbers and the exact sum"
+  },
+  {
+   "id": "w02_hafenwerk-0248",
+   "leg": "cash",
+   "type": "credit_note_not_used",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0410"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0410"
+   ],
+   "amount": "-286.18",
+   "why": "not netted, not paid out"
+  },
+  {
+   "id": "w02_hafenwerk-0249",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0380"
+   ],
+   "right": [
+    "bank:2026-0098"
+   ],
+   "amount": "1339.76",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0250",
+   "leg": "cash",
+   "type": "wages",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0163"
+   ],
+   "pivot": [
+    "bank:2026-0163"
+   ],
+   "amount": "-2982.79",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0251",
+   "leg": "cash",
+   "type": "payout_in_two_bank_lines",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0016"
+   ],
+   "right": [
+    "bank:2026-0102",
+    "bank:2026-0103"
+   ],
+   "amount": "169.43",
+   "why": "both name the payout and make it"
+  },
+  {
+   "id": "w02_hafenwerk-0252",
+   "leg": "cash",
+   "type": "tax_refund",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0155"
+   ],
+   "pivot": [
+    "bank:2026-0155"
+   ],
+   "amount": "268.98",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0253",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0365"
+   ],
+   "right": [
+    "bank:2026-0097"
+   ],
+   "amount": "2956.79",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0254",
+   "leg": "cash",
+   "type": "third_party_with_number",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0358"
+   ],
+   "right": [
+    "bank:2026-0087"
+   ],
+   "amount": "88.50",
+   "why": "somebody else pays, but quotes the number and the exact amount"
+  },
+  {
+   "id": "w02_hafenwerk-0255",
+   "leg": "cash",
+   "type": "ads_charge_differs",
+   "expect": "ask",
+   "left": [
+    "ad:suchnetz|2026-03-12|EUR",
+    "ad:suchnetz|2026-03-13|EUR",
+    "ad:suchnetz|2026-03-14|EUR",
+    "ad:suchnetz|2026-03-15|EUR",
+    "ad:suchnetz|2026-03-16|EUR",
+    "ad:suchnetz|2026-03-17|EUR",
+    "ad:suchnetz|2026-03-18|EUR"
+   ],
+   "right": [
+    "bank:2026-0009"
+   ],
+   "pivot": [
+    "bank:2026-0009"
+   ],
+   "amount": "-568.81",
+   "why": "charged more than the spend of any run of days"
+  },
+  {
+   "id": "w02_hafenwerk-0256",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0088"
+   ],
+   "amount": "-7.50",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w02_hafenwerk-0257",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0420"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0420"
+   ],
+   "amount": "1769.03",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w02_hafenwerk-0258",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0411"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0411"
+   ],
+   "amount": "432.56",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w02_hafenwerk-0259",
+   "leg": "cash",
+   "type": "invoice_cancelled_by_credit_note",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0323",
+    "invoice:RE-2026-0332"
+   ],
+   "right": [],
+   "amount": "0.00",
+   "why": "same customer, order and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0260",
+   "leg": "cash",
+   "type": "discount_taken_late",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0383"
+   ],
+   "right": [
+    "bank:2026-0126"
+   ],
+   "pivot": [
+    "bank:2026-0126"
+   ],
+   "amount": "2156.00",
+   "why": "the discount days were over"
+  },
+  {
+   "id": "w02_hafenwerk-0261",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0363"
+   ],
+   "right": [
+    "bank:2026-0080"
+   ],
+   "amount": "125.31",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0262",
+   "leg": "cash",
+   "type": "supplier",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0105"
+   ],
+   "pivot": [
+    "bank:2026-0105"
+   ],
+   "amount": "-3089.06",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0263",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0359"
+   ],
+   "right": [
+    "bank:2026-0081"
+   ],
+   "amount": "282.00",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0264",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0399"
+   ],
+   "right": [
+    "bank:2026-0134"
+   ],
+   "amount": "1782.42",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0265",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0315"
+   ],
+   "right": [
+    "bank:2026-0011"
+   ],
+   "amount": "1242.92",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0266",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0021"
+   ],
+   "amount": "-12.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w02_hafenwerk-0267",
+   "leg": "cash",
+   "type": "split_over_weekend",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0348"
+   ],
+   "right": [
+    "bank:2026-0060",
+    "bank:2026-0065"
+   ],
+   "amount": "2221.55",
+   "why": "both quote the number and make the invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0268",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0418"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0418"
+   ],
+   "amount": "883.13",
+   "why": "the equal one was not paid"
+  },
+  {
+   "id": "w02_hafenwerk-0269",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0012"
+   ],
+   "right": [
+    "bank:2026-0086"
+   ],
+   "amount": "91.74",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0270",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0025"
+   ],
+   "right": [
+    "bank:2026-0157"
+   ],
+   "amount": "328.34",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0271",
+   "leg": "cash",
+   "type": "wages",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0041"
+   ],
+   "pivot": [
+    "bank:2026-0041"
+   ],
+   "amount": "-2941.74",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0272",
+   "leg": "cash",
+   "type": "one_payment_all_open_no_number",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0333",
+    "invoice:RE-2026-0338",
+    "invoice:RE-2026-0339"
+   ],
+   "right": [
+    "bank:2026-0052"
+   ],
+   "amount": "3350.68",
+   "why": "payer, and the sum of everything he owes to the cent"
+  },
+  {
+   "id": "w02_hafenwerk-0273",
+   "leg": "cash",
+   "type": "two_payments_do_not_make_it",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0408"
+   ],
+   "right": [
+    "bank:2026-0129",
+    "bank:2026-0139"
+   ],
+   "pivot": [
+    "bank:2026-0129",
+    "bank:2026-0139"
+   ],
+   "amount": "4168.53",
+   "why": "two payments that do not make the invoice and do not say why"
+  },
+  {
+   "id": "w02_hafenwerk-0274",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0311"
+   ],
+   "right": [
+    "bank:2026-0013"
+   ],
+   "amount": "3358.36",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0275",
+   "leg": "cash",
+   "type": "bank_fee_twice_one_day",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0089"
+   ],
+   "amount": "-7.50",
+   "why": "two bank fees of one day are two bank fees"
+  },
+  {
+   "id": "w02_hafenwerk-0276",
+   "leg": "cash",
+   "type": "one_payment_two_combinations",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0389",
+    "invoice:RE-2026-0392",
+    "invoice:RE-2026-0393",
+    "invoice:RE-2026-0395"
+   ],
+   "right": [
+    "bank:2026-0118"
+   ],
+   "pivot": [
+    "bank:2026-0118"
+   ],
+   "amount": "786.55",
+   "why": "two pairs of invoices make the same sum"
+  },
+  {
+   "id": "w02_hafenwerk-0277",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0312"
+   ],
+   "right": [
+    "bank:2026-0027"
+   ],
+   "amount": "2834.20",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0278",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0324"
+   ],
+   "right": [
+    "bank:2026-0038"
+   ],
+   "amount": "3358.88",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0279",
+   "leg": "cash",
+   "type": "cash_deposit_amount_only",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0401"
+   ],
+   "right": [
+    "bank:2026-0120"
+   ],
+   "pivot": [
+    "bank:2026-0120"
+   ],
+   "amount": "304.69",
+   "why": "an amount alone is never enough"
+  },
+  {
+   "id": "w02_hafenwerk-0280",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0416"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0416"
+   ],
+   "amount": "1421.50",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w02_hafenwerk-0281",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:suchnetz|2026-04-02|EUR",
+    "ad:suchnetz|2026-04-03|EUR",
+    "ad:suchnetz|2026-04-04|EUR",
+    "ad:suchnetz|2026-04-05|EUR",
+    "ad:suchnetz|2026-04-06|EUR",
+    "ad:suchnetz|2026-04-07|EUR",
+    "ad:suchnetz|2026-04-08|EUR"
+   ],
+   "right": [
+    "bank:2026-0045"
+   ],
+   "amount": "-588.21",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w02_hafenwerk-0282",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0003"
+   ],
+   "right": [
+    "bank:2026-0018"
+   ],
+   "amount": "710.85",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0283",
+   "leg": "cash",
+   "type": "discount_in_time",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0354"
+   ],
+   "right": [
+    "bank:2026-0063"
+   ],
+   "amount": "2175.60",
+   "why": "agreed percent, in time, says so, number and payer fit"
+  },
+  {
+   "id": "w02_hafenwerk-0284",
+   "leg": "cash",
+   "type": "sister_company_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0362"
+   ],
+   "right": [
+    "bank:2026-0076"
+   ],
+   "pivot": [
+    "bank:2026-0076"
+   ],
+   "amount": "991.26",
+   "why": "a company with a similar name and the amount"
+  },
+  {
+   "id": "w02_hafenwerk-0285",
+   "leg": "cash",
+   "type": "invoice_of_recalled_payment",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0386"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0386"
+   ],
+   "amount": "1639.95",
+   "why": "the money went back"
+  },
+  {
+   "id": "w02_hafenwerk-0286",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0406"
+   ],
+   "right": [
+    "bank:2026-0127"
+   ],
+   "amount": "440.28",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0287",
+   "leg": "cash",
+   "type": "transfer_own_accounts",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0035",
+    "bank:2026-0040"
+   ],
+   "amount": "0.00",
+   "why": "own name on both ends, amount and days fit"
+  },
+  {
+   "id": "w02_hafenwerk-0288",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0310"
+   ],
+   "right": [
+    "bank:2026-0003"
+   ],
+   "amount": "3317.55",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0289",
+   "leg": "cash",
+   "type": "fx_invoice_bank_margin",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0319"
+   ],
+   "right": [
+    "bank:2026-0020"
+   ],
+   "amount": "214.09",
+   "why": "number, payer, the original amount in the text, the rate within tolerance"
+  },
+  {
+   "id": "w02_hafenwerk-0290",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:suchnetz|2026-03-19|EUR",
+    "ad:suchnetz|2026-03-20|EUR",
+    "ad:suchnetz|2026-03-21|EUR",
+    "ad:suchnetz|2026-03-22|EUR",
+    "ad:suchnetz|2026-03-23|EUR",
+    "ad:suchnetz|2026-03-24|EUR",
+    "ad:suchnetz|2026-03-25|EUR"
+   ],
+   "right": [
+    "bank:2026-0019"
+   ],
+   "amount": "-445.30",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w02_hafenwerk-0291",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0322"
+   ],
+   "right": [
+    "bank:2026-0015"
+   ],
+   "amount": "1128.09",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0292",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0321"
+   ],
+   "right": [
+    "bank:2026-0022"
+   ],
+   "amount": "741.76",
+   "why": "number, payer and amount"
+  },
+  {
+   "id": "w02_hafenwerk-0293",
+   "leg": "cash",
+   "type": "listed_charge_too_large_a_share",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0336"
+   ],
+   "right": [
+    "bank:2026-0055"
+   ],
+   "pivot": [
+    "bank:2026-0055"
+   ],
+   "amount": "165.40",
+   "why": "a listed charge, but more than a twentieth of the invoice"
+  },
+  {
+   "id": "w02_hafenwerk-0294",
+   "leg": "cash",
+   "type": "credit_note_paid_out",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0374"
+   ],
+   "right": [
+    "bank:2026-0085"
+   ],
+   "amount": "-165.65",
+   "why": "number, customer and amount of the credit note"
+  },
+  {
+   "id": "w02_hafenwerk-0295",
+   "leg": "cash",
+   "type": "bank_fee",
+   "expect": "auto",
+   "left": [],
+   "right": [
+    "bank:2026-0164"
+   ],
+   "amount": "-12.90",
+   "why": "listed bank fee word"
+  },
+  {
+   "id": "w02_hafenwerk-0296",
+   "leg": "cash",
+   "type": "unknown_payer_equal_amount",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0414"
+   ],
+   "right": [
+    "bank:2026-0144"
+   ],
+   "pivot": [
+    "bank:2026-0144"
+   ],
+   "amount": "172.01",
+   "why": "a stranger and an amount"
+  },
+  {
+   "id": "w02_hafenwerk-0297",
+   "leg": "cash",
+   "type": "wages",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0137"
+   ],
+   "pivot": [
+    "bank:2026-0137"
+   ],
+   "amount": "-2653.73",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0298",
+   "leg": "cash",
+   "type": "payer_and_amount_own_reference",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0314"
+   ],
+   "right": [
+    "bank:2026-0014"
+   ],
+   "amount": "746.08",
+   "why": "payer and amount to the cent, his only open invoice; the number is the payer's own and no document has it"
+  },
+  {
+   "id": "w02_hafenwerk-0299",
+   "leg": "cash",
+   "type": "invoice_of_card_order",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0417"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0417"
+   ],
+   "amount": "97.05",
+   "why": "nobody paid it at the bank"
+  },
+  {
+   "id": "w02_hafenwerk-0300",
+   "leg": "cash",
+   "type": "payout_bank",
+   "expect": "auto",
+   "left": [
+    "payout:PO-0010"
+   ],
+   "right": [
+    "bank:2026-0070"
+   ],
+   "amount": "469.69",
+   "why": "processor, amount and days"
+  },
+  {
+   "id": "w02_hafenwerk-0301",
+   "leg": "cash",
+   "type": "discount_not_said",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0340"
+   ],
+   "right": [
+    "bank:2026-0046"
+   ],
+   "pivot": [
+    "bank:2026-0046"
+   ],
+   "amount": "1234.80",
+   "why": "the agreed percent, but the payment does not say why it is short"
+  },
+  {
+   "id": "w02_hafenwerk-0302",
+   "leg": "cash",
+   "type": "rent",
+   "expect": "open",
+   "left": [],
+   "right": [
+    "bank:2026-0036"
+   ],
+   "pivot": [
+    "bank:2026-0036"
+   ],
+   "amount": "-1499.71",
+   "why": "no document in the data"
+  },
+  {
+   "id": "w02_hafenwerk-0303",
+   "leg": "cash",
+   "type": "ads_week",
+   "expect": "auto",
+   "left": [
+    "ad:suchnetz|2026-03-05|EUR",
+    "ad:suchnetz|2026-03-06|EUR",
+    "ad:suchnetz|2026-03-07|EUR",
+    "ad:suchnetz|2026-03-08|EUR",
+    "ad:suchnetz|2026-03-09|EUR",
+    "ad:suchnetz|2026-03-10|EUR",
+    "ad:suchnetz|2026-03-11|EUR"
+   ],
+   "right": [
+    "bank:2026-0002"
+   ],
+   "amount": "-485.12",
+   "why": "platform, period and sum"
+  },
+  {
+   "id": "w02_hafenwerk-0304",
+   "leg": "cash",
+   "type": "unpaid_invoice",
+   "expect": "open",
+   "left": [
+    "invoice:RE-2026-0344"
+   ],
+   "right": [],
+   "pivot": [
+    "invoice:RE-2026-0344"
+   ],
+   "amount": "296.02",
+   "why": "nobody paid it"
+  },
+  {
+   "id": "w02_hafenwerk-0305",
+   "leg": "cash",
+   "type": "paid_again_after_recall",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0405"
+   ],
+   "right": [
+    "bank:2026-0136"
+   ],
+   "amount": "1879.80",
+   "why": "number, payer and amount; the first payment had gone back"
+  },
+  {
+   "id": "w02_hafenwerk-0306",
+   "leg": "cash",
+   "type": "family_member_no_number",
+   "expect": "ask",
+   "left": [
+    "invoice:RE-2026-0390"
+   ],
+   "right": [
+    "bank:2026-0107"
+   ],
+   "pivot": [
+    "bank:2026-0107"
+   ],
+   "amount": "563.86",
+   "why": "only a surname and an amount"
+  },
+  {
+   "id": "w02_hafenwerk-0307",
+   "leg": "cash",
+   "type": "invoice_exact",
+   "expect": "auto",
+   "left": [
+    "invoice:RE-2026-0345"
+   ],
+   "right": [
+    "bank:2026-0066"
+   ],
+   "amount": "1670.86",
+   "why": "number, payer and amount"
+  }
+ ]
+}

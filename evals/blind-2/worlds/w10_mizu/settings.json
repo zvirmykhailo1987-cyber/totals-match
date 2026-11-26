@@ -1,0 +1,43 @@
+{
+ "name": "Mizu Imports",
+ "processors": {
+  "kuripay": [
+   "KURIPAY"
+  ],
+  "oliva": [
+   "OLIVA LINK"
+  ]
+ },
+ "methods": {
+  "card": "kuripay",
+  "paylink": "oliva"
+ },
+ "platforms": {
+  "hanabi": [
+   "HANABI ADS"
+  ]
+ },
+ "bank_fee_words": [
+  "WIRE FEE",
+  "MONTHLY CHARGE"
+ ],
+ "incoming_charges": [
+  "18.00",
+  "25.00"
+ ],
+ "fx_tolerance": "0.02",
+ "fees": {
+  "kuripay/eu": {
+   "percent": "0.018",
+   "fixed": "0.20"
+  },
+  "kuripay/intl": {
+   "percent": "0.034",
+   "fixed": "0.20"
+  }
+ },
+ "chargeback_fee": {
+  "kuripay": "18.00"
+ },
+ "payout_days": 5
+}
