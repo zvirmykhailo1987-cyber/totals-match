@@ -90,7 +90,7 @@ def lock(path: Path, until: float = 0.0) -> Iterator[None]:
 
 def _grab(fd: int) -> bool:
     try:
-        if os.name == "nt":
+        if sys.platform == "win32":  # mypy follows sys.platform, not os.name
             import msvcrt
 
             os.lseek(fd, 0, os.SEEK_SET)
