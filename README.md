@@ -179,7 +179,8 @@ report and the console, and counted in the workbook, until the row is read in a 
 | `TM_MODEL`, `TM_MODEL_MAX_USD` | model opinions on questions: off unless `1`; spend cap per process (0.50) |
 
 BI: views in schema `bi` (`bi_tie_out`, `bi_bank`, `bi_sales`, `bi_open_items`, `bi_alerts`, `bi_fees`), a
-[Looker Studio / Power BI guide](bi/LOOKER_STUDIO_POWER_BI.md), an
+[Looker Studio / Power BI guide](bi/LOOKER_STUDIO_POWER_BI.md) with a
+[live Looker Studio report](https://lookerstudio.google.com/reporting/3c22706e-f2ba-4982-b7fb-720f1ce2641d) on the views of one demo run, an
 [Apps Script sample](bi/apps_script_sample.gs) and the models in the [BigQuery dialect](bigquery/).
 
 Reproduce the numbers:
@@ -276,10 +277,10 @@ Why it is built this way: [`docs/DESIGN.md`](docs/DESIGN.md).
 * **Access control is one shared code**; the name in the log is what the person typed. Who can write to both the log and
   the warehouse can rewrite history.
 * **Workbook cells are doubles**, as in every spreadsheet; the check cells round to the cent.
-* **CI is configured and has never run**: the project has not been pushed anywhere. Every check was run on one Windows
-  machine, and the container on the same.
+* **CI** runs on GitHub (Ubuntu) on every push; before publication every check was run on one Windows machine and in the
+  container.
 * **Not tested against the live service:** BigQuery (translated and linted with sqlglot only, and nothing writes `rec.*`
-  there), Looker Studio, Power BI, Google Apps Script, any real shop, processor, ad platform or bank API (only the mock),
+  there), Looker Studio's PostgreSQL connector (the live report reads the views exported to Google Sheets), Power BI, Google Apps Script, any real shop, processor, ad platform or bank API (only the mock),
   the Anthropic API (fakes only).
 
 ## AI and privacy

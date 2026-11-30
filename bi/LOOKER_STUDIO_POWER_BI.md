@@ -1,7 +1,9 @@
 # Connecting a BI tool
 
-**Untested.** Written from the tools' public documentation; nobody has connected Looker Studio or Power BI to
-these views yet. The views themselves are built and tested by dbt on DuckDB and PostgreSQL.
+**Partly tested.** Looker Studio: a [live report](https://lookerstudio.google.com/reporting/3c22706e-f2ba-4982-b7fb-720f1ce2641d)
+(30.11.2026) reads `bi_tie_out`, `bi_sales` and `bi_open_items` of one demo run, exported to Google Sheets and connected with the
+Google Sheets connector and owner's credentials. The PostgreSQL connector below and Power BI are written from the tools'
+public documentation and have not been tried. The views themselves are built and tested by dbt on DuckDB and PostgreSQL.
 
 ## What to connect to
 
