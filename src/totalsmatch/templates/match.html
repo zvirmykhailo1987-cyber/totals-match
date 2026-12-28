@@ -1,29 +1,33 @@
 {% extends "base.html" %}
 {% block title %}{{ KIND_NAME.get(m_.kind, m_.kind) }}{% endblock %}
 {% block content %}
-<div class="head"><div><div class="eyebrow">{{ LEG_TITLE[m_.leg] }} · match {{ m_.key }}</div><h1>{{ KIND_NAME.get(m_.kind, m_.kind) }}</h1></div><div class="actions">{{ m.state(m_) }}</div></div>
+<div class="head"><div><div class="eyebrow">Explained · {{ LEG_HEAD[m_.leg] }}</div><h1>{{ KIND_NAME.get(m_.kind, m_.kind) }}</h1></div><div class="actions">{{ m.state(m_) }}<a class="btn" href="/matches">All matches</a></div></div>
+{{ m.wrong(error) }}
+<div class="verdict"><div class="verdict-say">Matches, to the cent</div>
+<div class="verdict-line">{{ m.icon('check') }}<span class="verdict-amt double">{{ m.amt(left_sum, 'EUR') }}</span><span class="verdict-note">the same on both sides, counted from the lines</span></div></div>
 <div class="split">
 <div>
 <div class="t-account">
   <div class="t-cols">
-    <div class="t-col"><h2 class="h3">{{ 'What should be' }}</h2>
+    <div class="t-col"><h2 class="h3">{{ SIDES[m_.leg][0] }}</h2>
     {% for i, a in left[:12] %}{{ m.t_line(i, a, m_.leg) }}{% else %}<p class="muted small">Nothing on this side: the line explains itself.</p>{% endfor %}
-    {% if left | length > 12 %}<details><summary>{{ left | length - 12 }} more lines</summary>{% for i, a in left[12:] %}{{ m.t_line(i, a, m_.leg) }}{% endfor %}</details>{% endif %}</div>
-    <div class="t-col"><h2 class="h3">What there is</h2>
+    {% if left | length > 12 %}<details><summary>{{ left | length - 12 }} more</summary>{% for i, a in left[12:] %}{{ m.t_line(i, a, m_.leg) }}{% endfor %}</details>{% endif %}</div>
+    <div class="t-col"><h2 class="h3">{{ SIDES[m_.leg][1] }}</h2>
     {% for i, a in right %}<div class="t-line"><span>{{ m.line(i, m_.leg) }}{% if a.amount != i.amount %} <span class="tag">part of {{ i.amount | money(i.currency) }}</span>{% endif %}</span>{{ m.amt(a.base) }}<span class="more">{{ i.day | day }}{% if i.party %} · {{ i.party }}{% endif %}{% if i.text %} · {{ i.text }}{% endif %}{% if i.currency != 'EUR' %} · {{ a.amount | money(i.currency) }}{% endif %}</span></div>{% endfor %}
     {% for c in m_.components %}<div class="t-line part"><span>{{ COMPONENTS[c.kind] }}</span>{{ m.amt(c.base) }}</div>{% endfor %}</div>
   </div>
-  <div class="t-sum"><div><span>EUR</span><span class="double">{{ m.amt(left_sum) }}</span></div><div><span>EUR</span><span class="double">{{ m.amt(right_sum) }}</span></div></div>
+  <div class="t-sum"><div><span><span class="t-sum-all">EUR</span><span class="t-sum-side">{{ SIDES[m_.leg][0] }}</span></span><span class="double">{{ m.amt(left_sum) }}</span></div><div><span><span class="t-sum-all">EUR</span><span class="t-sum-side">{{ SIDES[m_.leg][1] }}</span></span><span class="double">{{ m.amt(right_sum) }}</span></div></div>
 </div>
+<p class="small muted gap-s">Both sides sum to the same amount: a match that does not add up cannot be made.</p>
 </div>
 <aside class="stack">
-  <div class="card"><h2 class="h3">Why</h2><ul class="why">{% for w in m_.why %}<li>{{ m.icon('check') }}<span>{{ w }}</span></li>{% endfor %}</ul>
+  <div class="card"><h2 class="h3">{{ 'Why a person matched them' if own else 'Why they belong together' }}</h2><ul class="why">{% for w in m_.why %}<li>{{ m.icon('check') }}<span>{{ w }}</span></li>{% endfor %}</ul>
   {% if about %}<p class="small muted gap">About {% for i in about %}{{ m.line(i, m_.leg) }}{{ ', ' if not loop.last }}{% endfor %}.</p>{% endif %}</div>
-  <div class="card"><h2 class="h3">Is it wrong?</h2><p class="small muted gap-s">Undoing is an entry in the audit log. {% if confirmed %}The question comes back.{% else %}The lines become a question, and this exact match is not made again.{% endif %}</p>
-  <form class="undo gap" method="post" action="/matches/{{ m_.key }}/undo"><input type="hidden" name="csrf" value="{{ csrf }}">
-    {% if demo %}<label class="field">Who<input type="text" name="who" value="{{ who }}" maxlength="60" required autocomplete="off"></label>{% endif %}
-    <label class="field">Why<input type="text" name="reason" maxlength="300" required autocomplete="off"></label>
-    <button class="btn" type="submit">{{ m.icon('undo') }}Undo this match</button></form></div>
+  <div class="card"><h2 class="h3">Is it wrong?</h2><p class="small muted gap-s">Take it apart. {% if confirmed %}The line is a question again, and you can answer it differently.{% else %}The line becomes a question for you, and the program does not make this match again.{% endif %} It is written to the history.</p>
+  <form class="stack gap" method="post" action="/matches/{{ m_.key }}/undo"><input type="hidden" name="csrf" value="{{ csrf }}">
+    {% if demo %}<label class="field">Your name, for the history<input type="text" name="who" value="{{ given.who or who or 'Demo visitor' }}" maxlength="60" required autocomplete="off"></label>{% endif %}
+    <label class="field">What is wrong with it<input type="text" name="reason" value="{{ given.reason }}" maxlength="300" required autocomplete="off" placeholder="this payment was for another invoice"{% if error %} aria-invalid="true" aria-describedby="wrong"{% endif %}></label>
+    <p><button class="btn" type="submit">{{ m.icon('undo') }}Take this match apart</button></p></form></div>
 </aside>
 </div>
 {% endblock %}

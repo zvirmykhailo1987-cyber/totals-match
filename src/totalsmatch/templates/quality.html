@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Quality{% endblock %}
+{% block title %}How often it is right{% endblock %}
 {% macro ci(r) %}{% if r.rate is none %}—{% else %}{{ r.rate | pct(2) }} <span class="muted small">{{ r.k | num }} of {{ r.n | num }}, {{ r.ci[0] | pct(2) }}–{{ r.ci[1] | pct(2) }}</span>{% endif %}{% endmacro %}
 {% block content %}
 <div class="head"><div><h1>How often is it right?</h1><p class="lead">Two blind runs on worlds by other authors, each before its failures were fixed, and a lot of synthetic books by the author of the engine. The synthetic books are circular evidence: read them as a regression test, not as a promise about your data. Rules only, no model.</p></div></div>

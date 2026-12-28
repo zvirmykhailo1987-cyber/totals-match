@@ -95,10 +95,9 @@ def main() -> None:
         # a visitor who did something: an answer, an upload, a filled log
         pg.goto(a.url + "/questions?reason=late_discount")
         pg.goto(a.url + pg.eval_on_selector_all("a[href^='/questions/']", "es => es.map(e => e.getAttribute('href'))")[-1])
-        pg.check("input[name=choice] >> nth=0")
         pg.fill("input[name=who]", "Reviewer")
         pg.fill("input[name=reason]", "asked the customer")
-        pg.click("text=Record the answer")
+        pg.click("button[name=choice] >> nth=0")  # the first offered answer: one press records it
         pages["after-answer"] = re.sub(r"^https?://[^/]+", "", pg.url)
         pages["audit"] = "/audit"
         for width in (1280, 375):
@@ -137,13 +136,19 @@ def main() -> None:
         pg.goto(a.url + "/upload")
         sample = Path(__file__).resolve().parents[1] / "data" / "late" / "bank_lines-late.csv"
         pg.set_input_files("input[type=file]", str(sample))
-        pg.click("text=Load it")
+        pg.select_option("select[name=source]", "bank_lines")
+        pg.click("text=Show what it would add")  # nothing is written yet: the page shows what the file would add
+        pg.screenshot(path=str(a.out / "upload-look-1280-light.png"), full_page=True)
+        m = pg.evaluate(MEASURE)
+        if m["overflow"] > 0 or m["clipped"] or m["contrast"]:
+            bad.append({"page": "upload-look", "issues": [str(m)]})
+        pg.click("button:has-text('Write')")
         pg.screenshot(path=str(a.out / "upload-result-1280-light.png"), full_page=True)
         m = pg.evaluate(MEASURE)
         if m["overflow"] > 0 or m["clipped"] or m["contrast"]:
             bad.append({"page": "upload-result", "issues": [str(m)]})
         br.close()
-    result = {"screens": n + 1, "pages": sorted(pages), "widths": [1280, 375], "schemes": ["light", "dark"], "problems": bad}
+    result = {"screens": n + 2, "pages": sorted(pages), "widths": [1280, 375], "schemes": ["light", "dark"], "problems": bad}
     text = json.dumps(result, indent=1, ensure_ascii=False)
     print(text)
     if not a.only:

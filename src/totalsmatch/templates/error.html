@@ -1,5 +1,8 @@
 {% extends "base.html" %}
-{% block title %}{{ code }}{% endblock %}
+{% block title %}{{ {404: 'Not found', 403: 'Sent again, please', 409: 'Not recorded', 413: 'Too large', 429: 'A short wait'}.get(code, 'Something is off') }}{% endblock %}
 {% block content %}
-<div class="card center-page empty" data-state="error">{{ m.icon('alert') }}<h1>{{ {404: 'Not found', 403: 'Not allowed', 409: 'That did not work', 413: 'Too large', 429: 'Slow down'}.get(code, 'Something is off') }}</h1><p class="gap-s">{{ message }}</p><p><a class="btn" href="/">Back to the overview</a></p></div>
+<div class="card center-page empty" data-state="error">{{ m.icon('alert') }}<h1>{{ {404: 'This page does not exist', 403: 'Nothing was recorded', 409: 'That was not recorded', 413: 'The file is too large', 429: 'A short wait, then go on'}.get(code, 'Something is off') }}</h1>
+<p class="gap-s">{{ message }}</p>
+<p class="small muted">{{ {404: 'The address may be old: a line that got an answer is no longer a question.', 403: 'The page was open for a long time. Go back, and send it again.', 409: 'Nothing changed in the books.', 413: 'Split the export into smaller files, up to 2 MB each.', 429: 'Nothing is lost: what was recorded so far stays recorded.'}.get(code, 'Nothing changed in the books.') }}</p>
+<p>{% if back %}<a class="btn primary" href="{{ back }}">Back to where you were</a> {% endif %}<a class="btn" href="/">Overview</a></p></div>
 {% endblock %}

@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light dark">
 <title>{% block title %}Overview{% endblock %} · totals-match</title>
-<meta name="description" content="Reconciliation that ties to the cent and says why.">
+<meta name="description" content="Which money is explained, which waits for your answer, and which has no document.">
 <link rel="preload" href="/static/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/app.css?v={{ version }}">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
@@ -17,25 +17,32 @@
 <div class="frame">
 <aside class="side">
   <a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="26" height="26">totals-match</a>
-  <div class="shop">{{ shop }}</div>
+  <div class="shop">{{ shop | replace(' (synthetic)', ', an invented shop') }}</div>
   {% include "_nav.html" %}
   <div class="side-foot">
-    {% if demo %}<p>Your own copy of the demo books.{% if changed %} You changed it.{% endif %}</p>
+    {% if demo %}<p>A demo with invented data. {% if changed %}What you change is yours alone and is gone after two idle hours.{% else %}Try anything: nothing here is real.{% endif %}</p>
     {% if changed %}<form method="post" action="/reset"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn quiet" type="submit">{{ m.icon('undo') }}Start over</button></form>{% endif %}
     {% else %}<p>{{ who }}</p><form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn quiet" type="submit">{{ m.icon('logout') }}Log out</button></form>{% endif %}
   </div>
 </aside>
 <div>
 <div class="topbar"><div><a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="26" height="26">totals-match</a>
-  <details><summary>{{ m.icon('menu') }}Menu</summary>{% include "_nav.html" %}</details></div></div>
+  <nav class="quick" aria-label="Most used">
+    <a href="/"{% if path == '/' %} aria-current="page"{% endif %}>Overview</a>
+    <a href="/questions"{% if path.startswith('/questions') or path.startswith('/pair') %} aria-current="page"{% endif %}>Questions for you{% if n_asks %}<span class="n ask">{{ n_asks }}</span>{% endif %}</a>
+    <a href="/matches"{% if path.startswith('/matches') %} aria-current="page"{% endif %}>Explained</a>
+    <a href="/open"{% if path.startswith('/open') or path.startswith('/lines') %} aria-current="page"{% endif %}>No document yet</a>
+    <a href="/alerts"{% if path.startswith('/alerts') %} aria-current="page"{% endif %}>Money to follow up</a>
+  </nav>
+  <details><summary>{{ m.icon('menu') }}Menu</summary>{% with folded = true %}{% include "_nav.html" %}{% endwith %}</details></div></div>
 <main id="content" data-state="{{ state | default('ready') }}">
-{% if log_problem %}<div class="note bad" role="alert">{{ m.icon('alert') }}<span><strong>No decision is applied.</strong> {{ log_problem | capitalize }}. Compare the log with a backup before anything is booked.</span></div>{% endif %}
-{% if outside.refused or outside.rejected or excluded %}<div class="note warn" role="status">{{ m.icon('alert') }}<span>Not in these numbers: {% if outside.refused %}{{ outside.refused | length }} refused file{{ 's' if outside.refused | length > 1 }}{% endif %}{% if outside.refused and (outside.rejected or excluded) %}, {% endif %}{% if outside.rejected %}{% set gone = outside.rejected | sum(attribute='rows') %}{{ gone }} rejected row{{ 's' if gone > 1 }}{% endif %}{% if outside.rejected and excluded %}, {% endif %}{% if excluded %}{{ excluded }} amount{{ 's' if excluded > 1 }} without a reference rate{% endif %}. <a href="/loads">What is missing</a></span></div>{% endif %}
-{% for kind, text in flash %}<div class="note flash {{ kind }}" role="status">{{ m.icon('check' if kind == 'ok' else 'alert') }}<span>{{ text }}</span></div>{% endfor %}
+{% if log_problem %}<div class="note bad" role="alert" data-state="error">{{ m.icon('alert') }}<span><strong>No answer of a person is applied.</strong> {{ log_problem | capitalize }}. Compare the history with a backup before anything is booked.</span></div>{% endif %}
+{% for f in flash %}<div class="note flash {{ f[0] }}" role="status">{{ m.icon('check' if f[0] == 'ok' else 'alert') }}<span>{{ f[1] }}</span>{% if f | length > 2 and f[2].seq %}<form class="flash-undo" method="post" action="/audit/{{ f[2].seq }}/revoke"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="who" value="{{ who or 'Demo visitor' }}"><input type="hidden" name="reason" value="{{ f[2].why }}"><input type="hidden" name="back" value="{{ f[2].back }}"><button class="btn small-btn" type="submit">{{ m.icon('undo') }}Take it back</button></form>{% endif %}</div>{% endfor %}
 {% block content %}{% endblock %}
 </main>
 <footer class="foot">
-  <p>{% if demo %}Synthetic data of an invented shop, up to {{ as_of | day }}. No person and no company in it is real.{% else %}Data up to {{ as_of | day }}, from {{ origin }}.{% endif %} Decided by rules; no model decides anything. Nothing is sent anywhere.</p>
+  {% if unread.n and path != '/' %}<p class="outside" data-state="partial">{{ m.icon('alert') }} Not in any sum on this page: {{ unread.says }}. <a href="/loads#unread">See {{ 'them' if unread.n > 1 else 'it' }}</a></p>{% endif %}
+  <p>{% if demo %}Invented data of an invented shop, up to {{ as_of | day }}. No person and no company in it is real.{% else %}Data up to {{ as_of | day }}, from {{ origin }}.{% endif %} Fixed rules propose, a person decides the doubtful; no model decides anything. Nothing is sent anywhere.</p>
   <p>© 2026 Mykhailo Zvir · MIT · v{{ version }}</p>
 </footer>
 </div>

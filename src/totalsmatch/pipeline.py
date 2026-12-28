@@ -503,7 +503,7 @@ def outside_of(reports: dict[str, list[Parsed]]) -> dict[str, Any]:
     for s, ps in reports.items():
         for p in ps:
             o = p.origin or s
-            what = [{"id": reject_id(o, r.row, r.raw), "row": r.row, "reason": r.reason} for r in p.rejects]
+            what = [{"id": reject_id(o, r.row, r.raw), "row": r.row, "reason": r.reason, "key": r.key} for r in p.rejects]
             if not p.ok:
                 first = next(x for x in what if not x["row"])
                 refused.append({"id": first["id"], "source": s, "origin": o, "reason": first["reason"]})

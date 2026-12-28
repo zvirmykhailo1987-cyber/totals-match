@@ -142,7 +142,7 @@ def test_full_cycle(served, month, tmp_path, monkeypatch):
     wh = connect(url)
     assert wh.query("SELECT count(*) FROM rec.matches WHERE status = 'confirmed'")[0][0] == now["confirmed"]
     wh.close()
-    assert log.verify()[0] and "chain intact" in c.get("/audit").text
+    assert log.verify()[0] and "nothing was altered" in c.get("/audit").text
 
     # the workbook, the report and the MCP tools say the same
     wb = load_workbook(io.BytesIO(c.get("/export.xlsx").content))

@@ -1,24 +1,65 @@
 {% extends "base.html" %}
 {% block title %}Add a file{% endblock %}
 {% block content %}
-<div class="head"><div><h1>Add a file</h1><p class="lead">A CSV export, as the sender writes it: commas or semicolons, decimal points or commas, known column names. {% if demo %}It goes into your own copy of the books, in memory, and is gone after two idle hours. <strong>Do not upload real data here.</strong>{% endif %}</p></div></div>
-{% if error %}<div class="note bad flash">{{ m.icon('alert') }}<span>{{ error }}</span></div>{% endif %}
+<div class="head"><div><div class="eyebrow">Files</div><h1>{% if look %}Check before it is written{% elif result %}The file is in the books{% else %}Add a file{% endif %}</h1>
+<p class="lead">{% if look %}Nothing is written yet. This is what the file would add and what it would leave out.{% elif result %}Written, and it can be taken back.{% else %}A CSV export, as the bank, the shop or the payment processor writes it: commas or semicolons, decimal points or commas. You see what it would change before anything is written.{% endif %}{% if demo and not look and not result %} It goes into your own copy, in memory, and is gone after two idle hours. <strong>Do not add real data here.</strong>{% endif %}</p></div>
+<div class="actions"><a class="btn" href="/loads">All files</a></div></div>
+{% if error %}<div class="note bad wrong" role="alert">{{ m.icon('alert') }}<span><strong>Nothing was added.</strong> {{ error }}</span></div>{% endif %}
+
+{% if look %}
+{% if not look.ok %}<div class="note bad" role="alert">{{ m.icon('alert') }}<span><strong>This file cannot be added as it is.</strong> {% for r in look.rejects[:3] %}{{ r.reason | plain(look.events) | cap }}{{ '. ' }}{% endfor %}Check that “{{ SOURCES[source].title }}” is what the file holds, or choose another file below.</span></div>
+{% else %}
+<div class="look">
+  <div class="card"><h2 class="h3">{{ look.file }}</h2><p class="small muted">{{ SOURCES[source].title }} · {{ look.read }} row{{ '' if look.read == 1 else 's' }} read</p>
+  <table class="sum gap-s">
+    <tr class="yours"><td>New: will be added</td><td><span class="amt">{{ look.new }}</span></td></tr>
+    <tr><td>Changed: will replace what is there</td><td><span class="amt">{{ look.changed }}</span></td></tr>
+    <tr><td>Already there, the same: skipped</td><td><span class="amt">{{ look.unchanged }}</span></td></tr>
+    <tr><td>Could not be read: left out</td><td><span class="amt">{{ look.rejected }}</span></td></tr>
+  </table>
+  {% if runs_to and runs_to > as_of %}<p class="small gap">The file runs to {{ runs_to | day }}; the books now end on {{ as_of | day }} and will move to that day.</p>{% endif %}
+  {% for e in look.events %}<p class="small muted gap-s">{{ e | plain | cap }}</p>{% endfor %}
+  {% if look.new or look.changed %}<form class="gap" method="post" action="/upload/write"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="ticket" value="{{ look.ticket }}">
+    <button class="btn primary" type="submit">{{ m.icon('check') }}Write {{ look.new + look.changed }} row{{ '' if look.new + look.changed == 1 else 's' }} to the books</button> <a class="btn" href="/upload">Do not add it</a></form>
+    <p class="small muted gap-s">You can take the whole file back afterwards.</p>
+  {% else %}<p class="note gap">Nothing in this file is new: every row is already in the books{% if look.rejected %} or could not be read{% endif %}. There is nothing to write.</p><p class="gap-s"><a class="btn" href="/upload">Choose another file</a></p>{% endif %}
+  </div>
+  <div>
+  {% if look.rejects %}<section><h2 class="h3">Left out, and why</h2><div class="table-wrap rows gap-s"><table><thead><tr><th scope="col" class="n">Row</th><th scope="col">Why</th><th scope="col">As it stands in the file</th></tr></thead><tbody>
+  {% for r in look.rejects %}<tr><td class="n key">{{ r.row or 'file' }}</td><td class="main">{{ r.reason | plain(look.events) | cap }}</td><td class="small mono wrap-any">{{ r.raw }}</td></tr>{% endfor %}</tbody></table></div>
+  <p class="small muted gap-s">Nothing is guessed. Correct the row in the export and add the file again: only the corrected row will be new.</p></section>{% endif %}
+  {% if look.rows %}<section><h2 class="h3">{{ 'What will be written' if look.new or look.changed else 'What the file holds' }}</h2><div class="table-wrap rows gap-s"><table><thead><tr><th scope="col">Row</th><th scope="col">In the file</th></tr></thead><tbody>
+  {% for r in look.rows %}{% if r.state != 'unchanged' or not (look.new or look.changed) %}<tr><td><span class="chip{{ ' person' if r.state == 'new' }}">{{ {'new': 'new', 'changed': 'changed', 'unchanged': 'already there'}[r.state] }}</span></td><td class="main small wrap-any">{{ r.now.values() | select | join(' · ') }}{% if r.was and r.state == 'changed' %}<br><span class="muted">was: {{ r.was.values() | select | join(' · ') }}</span>{% endif %}</td></tr>{% endif %}{% endfor %}</tbody></table></div>
+  {% if look.more %}<p class="small muted gap-s">And {{ look.more }} more rows.</p>{% endif %}</section>{% endif %}
+  </div>
+</div>
+{% endif %}
+{% endif %}
+
 {% if result %}
-<div class="note {{ 'ok' if result.ok else 'bad' }} flash">{{ m.icon('check' if result.ok else 'alert') }}<span>{% if result.ok %}Read {{ result.read }} rows: {{ result.new }} new, {{ result.changed }} changed, {{ result.unchanged }} unchanged, {{ result.rejected }} rejected.{% else %}The file was refused whole, nothing was added.{% endif %}</span></div>
+<div class="note ok" role="status">{{ m.icon('check') }}<span>{{ result.file }}: {{ result.new }} new, {{ result.changed }} changed, {{ result.unchanged }} already there, {{ result.rejected }} left out.</span>
+{% if result.seq %}<form class="flash-undo" method="post" action="/upload/{{ result.seq }}/back"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="who" value="{{ who or 'Demo visitor' }}"><input type="hidden" name="reason" value="Taken back right after adding"><button class="btn small-btn" type="submit">{{ m.icon('undo') }}Take this file back</button></form>{% endif %}</div>
 <div class="two">
 <div class="card"><h2 class="h3">What changed in the books</h2><table class="sum three gap-s">
 <tr><td></td><td>before</td><td>now</td></tr>
+<tr><td>Explained at the bank, EUR</td><td>{{ m.amt(result.before.bank_explained) }}</td><td>{{ m.amt(result.after.bank_explained) }}</td></tr>
 <tr><td>Matches</td><td><span class="amt">{{ result.before.matches | num }}</span></td><td><span class="amt">{{ result.after.matches | num }}</span></td></tr>
-<tr><td>Questions</td><td><span class="amt">{{ result.before.questions | num }}</span></td><td><span class="amt">{{ result.after.questions | num }}</span></td></tr>
-<tr><td>Bank explained, EUR</td><td>{{ m.amt(result.before.bank_explained) }}</td><td>{{ m.amt(result.after.bank_explained) }}</td></tr>
-<tr class="total"><td>Difference inside matches, EUR</td><td>{{ m.amt(result.before.difference) }}</td><td><span class="double">{{ m.amt(result.after.difference) }}</span></td></tr></table></div>
-<div class="card"><h2 class="h3">Rejected rows</h2>{% if result.rejects %}<ul class="list gap-s">{% for r in result.rejects %}<li><span>{{ r.reason }}</span><span class="tag">{{ 'row ' ~ r.row if r.row else 'file' }}</span></li>{% endfor %}</ul>{% else %}<p class="muted gap-s">None.</p>{% endif %}{% if result.events %}<h3 class="gap">Noticed</h3><ul class="list gap-s">{% for e in result.events %}<li><span>{{ e }}</span></li>{% endfor %}</ul>{% endif %}</div>
-</div>{% endif %}
+<tr><td>Questions for you</td><td><span class="amt">{{ result.before.questions | num }}</span></td><td><span class="amt">{{ result.after.questions | num }}</span></td></tr>
+<tr class="total"><td>Difference inside what is explained</td><td>{{ m.amt(result.before.difference) }}</td><td><span class="double">{{ m.amt(result.after.difference) }}</span></td></tr></table>
+<p class="gap">{% if result.after.questions > result.before.questions %}<a class="btn primary" href="/questions">{{ m.icon('ask') }}See the new questions</a> {% endif %}<a class="btn" href="/">Overview</a></p></div>
+<div class="card"><h2 class="h3">Left out</h2>{% if result.rejects %}<ul class="list gap-s">{% for r in result.rejects %}<li><span>{{ r.reason | plain(result.events) | cap }}</span><span class="tag">{{ 'row ' ~ r.row if r.row else 'file' }}</span></li>{% endfor %}</ul><p class="small muted gap-s">They stay listed under <a href="/loads#unread">Files</a> until a corrected file brings them.</p>{% else %}<p class="muted gap-s">Nothing: every row was read.</p>{% endif %}</div>
+</div>
+{% endif %}
+
+{% if not look or not look.ok or not (look.new or look.changed) %}
 <div class="split gap-l">
 <form class="card stack" method="post" action="/upload" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+{% if result or look %}<h2 class="h3">Another file</h2>{% endif %}
 <label class="field">What the file holds<select name="source">{% for k, s in SOURCES.items() %}<option value="{{ k }}"{% if source == k %} selected{% endif %}>{{ s.title }}</option>{% endfor %}</select></label>
-<label class="field">File, up to 2 MB<input type="file" name="file" accept=".csv,text/csv,text/plain" required></label>
-<p><button class="btn primary" type="submit">{{ m.icon('upload') }}Load it</button></p></form>
-<aside class="card"><h2 class="h3">Try it</h2><p class="small muted gap-s">A late bank export: lines that arrived after the books were closed, one line that is already there and one that cannot be read. Load it twice: the second time nothing is new.</p><p class="gap"><a class="btn" href="/sample/late-bank-lines.csv">{{ m.icon('download') }}Sample file</a></p></aside>
+<label class="field">File, CSV, up to 2 MB<input type="file" name="file" accept=".csv,text/csv,text/plain" required></label>
+<p><button class="btn{{ '' if result else ' primary' }}" type="submit">{{ m.icon('search') }}Show what it would add</button></p>
+<p class="small muted">Nothing is written at this step.</p></form>
+<aside class="card"><h2 class="h3">No file at hand?</h2><p class="small muted gap-s">A sample bank export with five rows: three new lines, one that is already in the books and one with an impossible date.</p><p class="gap"><a class="btn" href="/sample/late-bank-lines.csv">{{ m.icon('download') }}Get the sample file</a></p></aside>
 </div>
+{% endif %}
 {% endblock %}

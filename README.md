@@ -109,10 +109,22 @@ taken back, no wrong automatic match left at the end of all 43 evenings, tied to
 
 ## The console
 
-`python -m totalsmatch.web`, port 8164: **Overview** (the proof and the bridge from orders to the bank), **Questions**,
-**Matches** as T accounts with the facts behind them, **Open items** by age, **Alerts** with what each costs and what
-that number means, **Proof**, **Sales and ads**, **Loads** (batches, control totals, rejects, schema changes, late rows),
-**Audit log**, **Quality**.
+`python -m totalsmatch.web`, port 8164. The menu, in the words on the screen:
+
+- **Overview** says in one sentence how much of the bank statement is explained, how much waits for a person's answer and
+  how much has no document yet, and what to do first.
+- **Questions for you**: each shows the statement line next to the document the rules offer; one press records the answer.
+  When the right document is not among the offers, **Find the document yourself** searches the open documents by number,
+  amount, date or name; the pick is recorded as the person's own match and has to add up like every match. The list keeps
+  its filter from one question to the next.
+- **Explained** (matches as T accounts with the facts behind them), **No document yet** (open lines by age, with the note
+  a person left), **Money to follow up** (alerts, with what each costs and what that number means), **Sales and ads**.
+- **Files**: a file is shown before it is written (what it would add, change, skip and leave out, and why), and a written
+  file can be taken back whole. Rows that could not be read are listed with the reason.
+- **History** (every answer, match and file, each with a way to take it back), **Check the sums** (the proof),
+  **How often it is right** (the measurements below).
+
+A form that cannot be recorded stays on its page with what was typed and says what to correct.
 
 | A question | A match | Dark |
 |---|---|---|
@@ -175,7 +187,7 @@ report and the console, and counted in the workbook, until the row is read in a 
 | `TM_DBT_TIMEOUT_S` | when a dbt build that does not end is given up and the run fails (1800) |
 | `TM_REFRESH_S` | how often a running console or MCP server looks for a newer run (20) |
 | `TM_API_KEY` | bearer key of the REST API |
-| `TM_WRITES_PER_IP`, `TM_EXPORTS_PER_IP` | limits per address and ten minutes (60, 20) |
+| `TM_WRITES_PER_IP`, `TM_EXPORTS_PER_IP` | limits per address and ten minutes (120, 20) |
 | `TM_MODEL`, `TM_MODEL_MAX_USD` | model opinions on questions: off unless `1`; spend cap per process (0.50) |
 
 BI: views in schema `bi` (`bi_tie_out`, `bi_bank`, `bi_sales`, `bi_open_items`, `bi_alerts`, `bi_fees`), a

@@ -4,8 +4,8 @@
 {%- endmacro %}
 {% macro amt(v, cur='') -%}<span class="amt">{{ v | money(cur or none) }}</span>{%- endmacro %}
 {% macro state(m) -%}
-{%- if m.status == 'confirmed' -%}<span class="chip ok">{{ icon('approve') }}by {{ m.by or 'a person' }}</span>
-{%- else -%}<span class="chip">automatic</span>{%- endif -%}
+{%- if m.status == 'confirmed' -%}<span class="chip person">{{ icon('approve') }}by {{ m.by or 'a person' }}</span>
+{%- else -%}<span class="chip">by a rule</span>{%- endif -%}
 {%- endmacro %}
 {% macro line(item, leg) -%}<a href="/lines/{{ leg }}/{{ item.id | q }}">{{ describe(item) }}</a>{%- endmacro %}
 {% macro meter(w, cls='fg') -%}
@@ -16,7 +16,7 @@
 {%- endmacro %}
 {% macro pager(total, page_n, pages, qs, noun) -%}
 <div class="table-foot"><span>{{ total | num }} {{ noun }}{% if pages > 1 %}, page {{ page_n }} of {{ pages }}{% endif %}</span>
-{% if pages > 1 %}<span class="pager">{% if page_n > 1 %}<a href="{{ qs(page_n=page_n - 1) }}">Newer</a>{% else %}<span>Newer</span>{% endif %}{% if page_n < pages %}<a href="{{ qs(page_n=page_n + 1) }}">Older</a>{% else %}<span>Older</span>{% endif %}</span>{% endif %}</div>
+{% if pages > 1 %}<span class="pager">{% if page_n > 1 %}<a href="{{ qs(page_n=page_n - 1) }}">Previous page</a>{% else %}<span>Previous page</span>{% endif %}{% if page_n < pages %}<a href="{{ qs(page_n=page_n + 1) }}">Next page</a>{% else %}<span>Next page</span>{% endif %}</span>{% endif %}</div>
 {%- endmacro %}
 {% macro columns(c, label) -%}
 <div class="chart-scroll"><svg class="chart" viewBox="0 0 {{ c.w }} {{ c.h }}" role="img" aria-label="{{ label }}">
@@ -28,3 +28,15 @@
 {%- endmacro %}
 {% macro t_line(i, a, leg) -%}
 <div class="t-line"><span>{{ line(i, leg) }}{% if a.amount != i.amount %} <span class="tag">part of {{ i.amount | money(i.currency) }}</span>{% endif %}</span>{{ amt(a.base) }}<span class="more">{{ i.day | day }}{% if i.party %} · {{ i.party }}{% endif %}{% if i.currency != 'EUR' %} · {{ a.amount | money(i.currency) }}{% endif %}</span></div>{% endmacro %}
+{# A line as it stands on a statement: the day, who and what for, the amount. The one familiar thing every page shows the same way. #}
+{% macro slip(i, rem=none, label='', leg='') -%}
+<div class="slip">{% if label %}<div class="slip-l">{{ label }}</div>{% endif %}
+<div class="slip-row"><span class="slip-day">{{ i.day | day }}</span><span class="slip-who">{% if leg %}<a href="/lines/{{ leg }}/{{ i.id | q }}">{{ describe(i) }}</a>{% else %}{{ describe(i) }}{% endif %}{% if i.party %} · {{ i.party }}{% endif %}{% if i.text %}<span class="slip-text">{{ i.text }}</span>{% endif %}</span><span class="slip-amt">{{ amt(i.amount, i.currency) }}{% if rem is not none and rem != i.amount %}<span class="slip-rest">{{ rem | money(i.currency) }} still open</span>{% endif %}</span></div></div>
+{%- endmacro %}
+{# What went wrong with a form, said at the top of the page the person is still on. #}
+{% macro wrong(error) -%}
+{% if error %}<div class="note bad wrong" role="alert" id="wrong" tabindex="-1" data-state="error">{{ icon('alert') }}<span><strong>Not recorded.</strong> {{ error }}</span></div>{% endif %}
+{%- endmacro %}
+{% macro where(item) -%}
+{{ {'bank': 'On the bank statement', 'payout': 'Payout of the payment processor', 'invoice': 'Invoice', 'credit_note': 'Credit note', 'order': 'Order in the shop', 'shop_refund': 'Refund in the shop', 'ad_spend': 'Ad platform bill'}.get(item.kind, 'At the payment processor') }}
+{%- endmacro %}

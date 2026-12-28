@@ -1,19 +1,23 @@
 {% extends "base.html" %}
-{% block title %}Questions{% endblock %}
+{% block title %}Questions for you{% endblock %}
 {% block content %}
-<div class="head"><div><h1>Questions for the accountant</h1>
-<p class="lead">Lines the rules would have had to guess. Every offered answer ties to the cent; choosing one is an entry in the audit log and can be taken back.</p></div></div>
+{% set filtered = f.leg or f.reason or f.q %}
+<div class="head"><div><h1>Questions for you</h1>
+<p class="lead">Lines the program will not decide alone: the amount fits, but a second fact is missing or two documents fit equally. Largest first. Every answer can be taken back.</p></div>
+{% if rows %}<div class="actions"><a class="btn primary" href="/questions/{{ rows[0][0].key }}{{ keep }}">{{ m.icon('ask') }}Answer {{ 'these' if filtered else 'them' }}, largest first</a></div>{% endif %}</div>
 <form class="filters" method="get">
-  <label class="field">Where<select name="leg"><option value="">Everywhere</option>{% for x in LEGS %}<option value="{{ x }}"{% if f.leg == x %} selected{% endif %}>{{ LEG_NAME[x] }}</option>{% endfor %}</select></label>
-  <label class="field">Why<select name="reason"><option value="">Any reason</option>{% for k, n in counts.most_common() %}<option value="{{ k }}"{% if f.reason == k %} selected{% endif %}>{{ REASON_NAME.get(k, k) }} ({{ n }})</option>{% endfor %}</select></label>
-  <label class="field grow">Text or number<input type="search" name="q" value="{{ f.q }}" maxlength="80" placeholder="customer, invoice, order"></label>
-  <button class="btn" type="submit">{{ m.icon('filter') }}Show</button>
+  <label class="field">About<select name="leg"><option value="">Everything</option>{% for x in LEGS %}<option value="{{ x }}"{% if f.leg == x %} selected{% endif %}>{{ LEG_NAME[x] }}</option>{% endfor %}</select></label>
+  <label class="field">Why it is asked<select name="reason"><option value="">Any reason</option>{% for k, n in counts.most_common() %}<option value="{{ k }}"{% if f.reason == k %} selected{% endif %}>{{ REASON_NAME.get(k, k) }} ({{ n }})</option>{% endfor %}</select></label>
+  <label class="field grow">Name, number or amount<input type="search" name="q" value="{{ f.q }}" maxlength="80" placeholder="customer, invoice, order"></label>
+  <button class="btn" type="submit">{{ m.icon('filter') }}Show</button>{% if filtered %}<a class="btn quiet" href="/questions">Clear</a>{% endif %}
 </form>
+{% if not filtered and split.n %}<p class="shown"><strong>{{ split.n | num }}</strong> question{{ '' if split.n == 1 else 's' }}{% if split.other_n and split.bank_n %}: {{ split.bank_n }} about bank lines, {{ split.other_n }} about {{ split.other_what }}{% endif %}.</p>{% endif %}
+{% if filtered %}<p class="shown">Showing {{ total }} of {{ split.n | num }} questions, filter:{% if f.leg %} <span class="tag">{{ LEG_NAME[f.leg] }}</span>{% endif %}{% if f.reason %} <span class="tag">{{ REASON_NAME.get(f.reason, f.reason) }}</span>{% endif %}{% if f.q %} <span class="tag">“{{ f.q }}”</span>{% endif %} <a href="/questions">Show all</a></p>{% endif %}
 {% if rows %}
-<div class="table-wrap rows"><table><thead><tr><th scope="col">Question</th><th scope="col">Line</th><th scope="col" class="n">EUR</th><th scope="col" class="n">Answers</th></tr></thead><tbody>
-{% for a, i, v in rows %}<tr><td class="main"><a href="/questions/{{ a.key }}">{{ REASON_NAME.get(a.reason, a.reason) }}</a><br><span class="small muted">{{ a.question }}</span></td>
-<td class="say"><span class="nowrap">{{ describe(i) }}</span><br><span class="small">{{ i.day | day }}{% if i.party %} · {{ i.party }}{% endif %}</span></td><td class="n key">{{ m.amt(v) }}</td><td class="n" data-l="Answers">{{ a.candidates | length }}</td></tr>{% endfor %}
+<div class="table-wrap rows"><table><thead><tr><th scope="col">Day</th><th scope="col">Line</th><th scope="col">Why it is asked</th><th scope="col" class="n">Answers offered</th><th scope="col" class="n">EUR</th></tr></thead><tbody>
+{% for a, i, v in rows %}<tr><td class="nowrap" data-l="Day">{{ i.day | day }}</td><td class="main"><a href="/questions/{{ a.key }}{{ keep }}">{{ describe(i) }}</a>{% if i.party %}<br><span class="small muted wrap-any">{{ i.party }}</span>{% endif %}</td>
+<td class="small">{% if not f.reason %}<strong>{{ REASON_NAME.get(a.reason, a.reason) }}</strong><br>{% endif %}{{ a.question }}</td><td class="n" data-l="Answers offered">{{ a.candidates | length or 'none' }}</td><td class="n key">{{ m.amt(v) }}</td></tr>{% endfor %}
 </tbody></table></div>
-{{ m.pager(total, page_n, pages, qs, 'questions, largest first') }}
-{% else %}<div class="card">{{ m.empty('No open question fits this filter.' if f.leg or f.reason or f.q else 'No questions are open.', 'check', '/questions' if f.leg or f.reason or f.q else '/', 'Show all questions' if f.leg or f.reason or f.q else 'Back to the overview') }}</div>{% endif %}
+{{ m.pager(total, page_n, pages, qs, ('question' if total == 1 else 'questions') ~ ', largest first') }}
+{% else %}<div class="card">{{ m.empty('No open question fits this filter.' if filtered else 'No questions are open. New ones show here when a new file brings a doubt.', 'check', '/questions' if filtered else '/', 'Show all questions' if filtered else 'Back to the overview') }}</div>{% endif %}
 {% endblock %}

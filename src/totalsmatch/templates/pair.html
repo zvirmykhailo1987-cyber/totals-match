@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Find the document{% endblock %}
+{% block content %}
+<div class="head"><div><div class="eyebrow">Your own match · {{ LEG_SAYS[leg] }}</div><h1>Which document is this?</h1>
+<p class="lead">Pick it from what is still open. What you record here is your decision: it is written to the history with your name, it has to add up like every match, and it can be taken back.</p></div>
+<div class="actions">{% if ask %}<a class="btn" href="/questions/{{ ask.key }}{{ keep }}">Back to the offered answers</a>{% else %}<a class="btn" href="/lines/{{ leg }}/{{ i.id | q }}">Back to the line</a>{% endif %}</div></div>
+{{ m.wrong(error) }}
+<div class="q-line">
+  {{ m.slip(i, lg.rem[i.id], m.where(i), leg) }}
+  {% if parked %}<p class="small muted gap-s">Left open by {{ parked[1] }}: “{{ parked[2] }}”. Recording a match here replaces that.</p>{% endif %}
+</div>
+
+<div class="pair">
+<section class="pair-find">
+  <h2>Open documents</h2>
+  <form class="filters" method="get" action="{{ here }}">
+    {% for d in picked %}<input type="hidden" name="doc" value="{{ d.id }}">{% endfor %}{% for k, v in f.items() if v %}<input type="hidden" name="f_{{ k }}" value="{{ v }}">{% endfor %}
+    <label class="field grow">Number, amount, date or name<input type="search" name="q" value="{{ q }}" maxlength="80" placeholder="a number, 250.00, 06.07.2026 or a name"></label>
+    <button class="btn" type="submit">{{ m.icon('search') }}Search</button>{% if q %}<a class="btn quiet" href="{{ clear }}">Clear</a>{% endif %}
+  </form>
+  {% if rows %}
+  <div class="table-wrap rows"><table><thead><tr><th scope="col">Document</th><th scope="col">Day</th><th scope="col" class="n">Still open</th><th scope="col"><span class="sr">Pick</span></th></tr></thead><tbody>
+  {% for r in rows %}<tr><td class="main"><strong>{{ describe(r.item) }}</strong>{% if r.same_name %} <span class="tag">same name</span>{% endif %}{% if r.asked %} <span class="tag">in question itself</span>{% endif %}<br><span class="small muted wrap-any">{{ r.item.party or r.item.sender }}{% if r.item.text %} · {{ r.item.text }}{% endif %}</span></td><td class="nowrap" data-l="Day">{{ r.item.day | day }}</td><td class="n key">{{ m.amt(r.rem, r.item.currency) }}{% if r.rem != r.item.amount %}<br><span class="small muted">of {{ r.item.amount | money }}</span>{% endif %}</td><td class="act">{% if r.cannot %}<span class="small muted">Cannot be picked: {{ r.cannot }}.{% if r.held %} <a href="/matches/{{ r.held }}">See that match</a>; taking it apart frees the document.{% endif %}</span>{% else %}<a class="btn small-btn" href="{{ add(r.item.id) }}">Pick<span class="sr"> {{ describe(r.item) }}</span></a>{% endif %}</td></tr>{% endfor %}
+  </tbody></table></div>
+  <p class="small muted gap-s">{% if found > rows | length %}The {{ rows | length }} nearest of {{ found | num }}{% else %}{{ found }} document{{ '' if found == 1 else 's' }}{% endif %}{% if not q %}: the same name first, then the nearest amount{% endif %}.{% if not q %} Not listed: documents matched in full (search for one to see what holds it), money going the other way under another name, and other currencies (search for one to see it){% endif %}.</p>
+  {% else %}<div class="card">{{ m.empty('Nothing else holds “' ~ q ~ '”: what you picked is under “Your match”.' if q and picked else 'No document holds “' ~ q ~ '”, open or matched. Try a part of the number, the amount as 250.00, or the name.' if q else 'No open document goes the same way as this line. Search by number, amount or name to see the rest.', 'search', clear, 'Show the nearest again' if q else 'Start again') }}</div>{% endif %}
+</section>
+
+<section class="pair-mine{% if picked %} picked{% endif %}">
+  <h2>Your match</h2>
+  <form class="card stack" method="post" action="{{ here }}">
+  <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="q" value="{{ q }}">{% for k, v in f.items() if v %}<input type="hidden" name="f_{{ k }}" value="{{ v }}">{% endfor %}
+  {% if picked %}
+  <table class="calc picked">
+  {% for d in picked %}<tr><td><input type="hidden" name="doc" value="{{ d.id }}">{{ describe(d) }}<span class="more">{{ d.party or d.sender }} · {{ d.day | day }} · <a href="{{ drop(d.id) }}">remove</a></span></td><td>{{ m.amt(lg.rem[d.id], d.currency) }}</td></tr>{% endfor %}
+  <tr class="total"><td>{{ describe(i) }}</td><td>{{ m.amt(lg.rem[i.id], i.currency) }}</td></tr>
+  {% if p and not p.problem %}<tr class="gap-row"><td>{% if p.gap %}Difference{% else %}Difference: none{% endif %}</td><td>{{ m.amt(p.gap, p.currency) }}</td></tr>{% endif %}
+  </table>
+  {% if p.problem %}<p class="note bad">{{ p.problem }}</p>
+  {% else %}
+    {% if p.ways | length > 1 or p.ways[0].code != 'exact' %}<fieldset class="ways"><legend>What is the difference of {{ p.gap | abs | money(p.currency) }}?</legend>
+    {% for w in p.ways %}<label class="way"><input type="radio" name="how" value="{{ w.code }}" required{% if (given.how or p.ways[0].code) == w.code %} checked{% endif %}><span><strong>{{ w.title }}</strong><br><span class="small muted">{{ w.says }}{% if w.needs_reason %} A note is needed.{% endif %}{% if unusual.get(w.code) %} <span class="odd">{{ unusual[w.code] }}</span>{% endif %}</span></span></label>{% endfor %}</fieldset>
+    {% else %}<input type="hidden" name="how" value="exact"><p class="note ok">{{ m.icon('check') }} The sums are equal.</p>{% endif %}
+    {% if demo %}<label class="field">Your name, for the history<input type="text" name="who" value="{{ given.who or who or 'Demo visitor' }}" maxlength="60" required autocomplete="off"></label>{% endif %}
+    <label class="field">Note (optional, except for a write-off)<input type="text" name="reason" value="{{ given.reason }}" maxlength="300" placeholder="the customer wrote the wrong number" autocomplete="off"{% if error and 'why' in error | lower %} aria-invalid="true" aria-describedby="wrong" autofocus{% endif %}></label>
+    {% if doubts %}<div class="note doubt" data-state="partial"><strong>Check before you record</strong>{% for d in doubts %}<br>{{ d }}{% endfor %}<br><span class="small">You can still record it: you may know what the program does not.</span></div>{% endif %}
+    <p><button class="btn primary" type="submit">{{ m.icon('check') }}Record my match</button></p>
+    <p class="small muted">It can be taken back right after, or any time in the history.</p>
+  {% endif %}
+  {% else %}
+  <p class="muted">Nothing picked yet. Press “Pick” next to the document this line belongs to. You can pick several when one payment covers more than one.</p>
+  {% endif %}
+  </form>
+</section>
+</div>
+{% endblock %}

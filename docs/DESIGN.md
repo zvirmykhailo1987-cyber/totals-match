@@ -216,9 +216,17 @@ Server-rendered, no script on any page (`script-src 'none'`), charts are SVG fro
 needed: the form token is an HMAC of the session id. Bodies are limited while they arrive. In the demo every visitor
 reads the shared books until the first change and then gets a copy of their own; at most 40 changed copies are kept.
 
-Visual idea: **the double rule**. Accounting closes a sum with a single line above and a double line below; that
-is the product's one ornament, and it appears only under a total that has been proved. Matches are T accounts. One
-accent (petrol) means "ties"; amber means "a person is asked"; amounts are monospaced; white ground, graphite text.
+Visual idea: **the statement line**. A person who keeps books knows a bank statement line and the document next to
+it, so every question, open line and own match starts with that line (day, who, bank text, amount) and puts the
+document beside it with both sums. Matches are T accounts; a proved total keeps the accountant's double rule. One
+accent (petrol) means one thing, "this waits for you or can be pressed"; a status is said in words and shape, not by
+a second colour; amounts are monospaced; white ground, graphite text.
+
+What a person can do alone, without touching a rule: answer a question with one press; pick another open document
+when the offer is wrong (the pick has to add up like every match); leave a line open with a note; look at a file
+before it is written and take a written file back; say what became of a row that could not be read. Each is one
+entry in the hashed history and, except the last, can be taken back there. A form that cannot be recorded is shown
+again on its own page with what was typed.
 
 ## What it deliberately does not do
 

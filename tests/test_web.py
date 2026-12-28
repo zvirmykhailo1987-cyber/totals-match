@@ -64,7 +64,7 @@ def first(c, path, pattern):
 
 
 def question(c, reason="", nth=0):
-    return re.findall(r'href="/questions/([0-9a-f]{12})"', c.get(f"/questions?reason={reason}").text)[nth]
+    return re.findall(r'href="/questions/([0-9a-f]{12})["?]', c.get(f"/questions?reason={reason}").text)[nth]
 
 
 def answer(c, key, choice, who="Ada", reason="asked"):
@@ -133,10 +133,58 @@ def test_every_amount_on_every_page_has_two_decimals(c):
             assert re.fullmatch(r"[+−]?[\d\u00a0]+(\.\d{2})?(\u00a0[A-Z]{3})?|[\d.]+( EUR| USD| GBP)?", text), (path, text)
 
 
+def test_the_number_in_the_menu_is_the_number_of_rows_behind_it(c):
+    """One function counts the questions: the menu, the overview, the list and the rows of the list agree."""
+    home, api = c.get("/").text, c.get("/api/summary").json()
+    badge = [int(n) for n in re.findall(r'Questions for you<span class="n ask">(\d+)</span>', home)]
+    assert badge and set(badge) == {api["questions"]}
+    rows, page_n = set(), 1
+    while True:
+        found = re.findall(r'<td class="main"><a href="/questions/([0-9a-f]{12})"', c.get(f"/questions?page_n={page_n}").text)
+        if not found or set(found) <= rows:
+            break
+        rows |= set(found)
+        page_n += 1
+    assert len(rows) == badge[0], "a click on the number shows that many rows"
+    assert f"<strong>{badge[0]}</strong> questions" in c.get("/questions").text
+    # the row of the bank on the overview leads to a list of as many rows as it says
+    said = re.search(
+        r"Waiting for your answer</a><span class=\"more\">(\d+) of the (\d+) questions?: the bank lines?"
+        r"(?: \((\d+) questions touch the bank\))?",
+        home,
+    )
+    assert said and int(said[2]) == badge[0], "the link names the same whole as the count beside it"
+    said = (said[0], said[1], said[3])
+    bank = c.get("/questions?leg=cash").text
+    assert f"Showing {said[2] or said[1]} of {badge[0]} questions, filter:" in bank
+
+
 def test_the_overview_shows_the_proof(c):
     html, api = c.get("/").text, c.get("/api/summary").json()
-    assert "Every match ties to the cent." in html and api["ties"] and api["bridge_ties"] and api["difference"] == "0.00"
+    assert api["ties"] and api["bridge_ties"] and api["difference"] == "0.00"
+    # the first screen says what is not finished, and never that everything agrees while questions wait
+    assert "Not everything is explained yet" in html and "ties to the cent" not in html and api["questions"] > 0
+    assert "waits for your answer" in html and "has no document yet" in html and "largest" in html
+    assert "Stop any time: every answer can be taken back." in html
     total = Decimal(api["bank_total"])
+
+    def shown(v):
+        return f"{Decimal(v):,.2f}".replace(",", "\u00a0")
+
+    for k in ("bank_explained", "bank_asked", "bank_open"):
+        assert shown(api[k]) in html, k
+    # the sum of all questions is another thing than the bank's sum in question: the page says so in words
+    assert f"<strong>{api['questions']}</strong> questions wait for you" in html and " about bank lines + " in html
+    n = api["questions"]
+    # one unit, the question, on the count, the button and the link to the list; a question nobody can answer here is not asked
+    assert "Is that what happened?" not in html and f" of the {n} questions: the bank line" in html and ", as a list" in html
+    assert ("Start with the 10 largest questions" if n > 10 else "largest first") in html
+    # what the program has done already is said beside what waits, and what is not explained comes before what agrees
+    done = re.search(r"the program explained ([\d\u00a0 ]+) of the ([\d\u00a0 ]+) bank lines by itself", html)
+    alone, lines = (int(re.sub(r"\D", "", x)) for x in done.groups())
+    assert lines == api["bank_lines"] and 0 < alone < lines, "from the data, and less than all while questions wait"
+    assert html.index("Not explained yet") < html.index("documents and bank agree to the cent")
+    assert '<details class="fold" open' not in html, "what only some people need is folded, under a name"
     assert f"{total:,.2f}".replace(",", " ") in html
     assert Decimal(api["bank_explained"]) + Decimal(api["bank_asked"]) + Decimal(api["bank_open"]) == total
     assert c.get("/health").json()["ok"] is True
@@ -153,7 +201,7 @@ def test_an_answer_is_recorded_and_can_be_taken_back(c):
     assert s["questions"] == n - 1 and s["confirmed"] == 1 and s["difference"] == "0.00" and s["ties"]
     assert "Recorded as" in c.get(r.headers["location"]).text
     log = c.get("/audit").text
-    assert "Ada" in log and "chain intact" in log
+    assert "Ada" in log and "nothing was altered" in log
     r = c.post("/audit/1/revoke", data={"csrf": csrf(c), "who": "Ada", "reason": "wrong"})
     assert r.status_code == 303 and c.get("/api/summary").json()["questions"] == n
     assert c.post("/audit/1/revoke", data={"csrf": csrf(c), "who": "Ada", "reason": "again"}).status_code == 409
@@ -210,20 +258,69 @@ def test_forms_without_the_token_are_refused(c):
 
 
 def upload(c, data, source="bank_lines", name="f.csv"):
+    """The first step: the file is read and shown. Nothing is written."""
     return c.post("/upload", data={"csrf": csrf(c, "/upload"), "source": source}, files={"file": (name, data, "text/csv")})
+
+
+def write(c, shown):
+    """The second step: the person says yes to what was shown."""
+    ticket = re.search(r'name="ticket" value="([0-9a-f]{24})"', shown.text)
+    assert ticket, "nothing to write is offered"
+    return c.post("/upload/write", data={"csrf": csrf(c, "/upload"), "ticket": ticket[1]})
+
+
+LATE = b"line_id;Account;Booking date;currency;amount;Name;Remittance\nX1;MAIN-EUR;31.05.2026;EUR;1.234,56;NEW PAYER;late\nX2;MAIN-EUR;32.05.2026;EUR;1,00;a;b\n"
+
+
+def test_an_upload_is_shown_before_it_is_written(c):
+    n = c.get("/api/summary").json()
+    r = upload(c, LATE)
+    assert r.status_code == 200 and "Nothing is written yet" in r.text
+    assert (
+        "NEW PAYER" in r.text and "Left out, and why" in r.text and "32.05.2026" in r.text
+    )  # what is added, what is not, and why
+    assert c.get("/api/summary").json() == n and "f.csv" not in c.get("/loads").text, "looking changes nothing"
+    assert "Added a file" not in c.get("/audit").text
 
 
 def test_an_upload_is_idempotent_and_keeps_the_totals(c):
     n = c.get("/api/summary").json()
-    text = b"line_id;Account;Booking date;currency;amount;Name;Remittance\nX1;MAIN-EUR;31.05.2026;EUR;1.234,56;NEW PAYER;late\nX2;MAIN-EUR;32.05.2026;EUR;1,00;a;b\n"
-    r = upload(c, text)
-    assert r.status_code == 200 and "Read 2 rows: 1 new, 0 changed, 0 unchanged, 1 rejected" in r.text
+    r = write(c, upload(c, LATE))
+    assert r.status_code == 200 and "1 new, 0 changed, 0 already there, 1 left out" in r.text
     s = c.get("/api/summary").json()
     assert s["bank_lines"] == n["bank_lines"] + 1 and s["difference"] == "0.00"
     assert Decimal(s["bank_total"]) == Decimal(n["bank_total"]) + Decimal("1234.56")
-    assert "0 new, 0 changed, 1 unchanged" in upload(c, text).text
+    again = upload(c, LATE)
+    assert "Nothing in this file is new" in again.text and 'name="ticket"' not in again.text
     assert c.get("/api/summary").json()["bank_total"] == s["bank_total"]
     assert "f.csv" in c.get("/loads").text and "Added a file" in c.get("/audit").text
+
+
+def test_an_uploaded_file_can_be_taken_back(c):
+    n = c.get("/api/summary").json()
+    done = write(c, upload(c, LATE))
+    back = re.search(r'action="(/upload/\d+/back)"', done.text)
+    assert back and "Take this file back" in done.text
+    assert (
+        "32.05.2026" not in c.get("/loads").text and "A date that does not exist" in c.get("/loads").text
+    )  # its lost row is listed
+    assert c.post(back[1], data={"csrf": "x"}).status_code == 403
+    r = c.post(back[1], data={"csrf": csrf(c), "who": "Ada", "reason": "wrong month"})
+    assert r.status_code == 303 and r.headers["location"] == "/loads"
+    after = c.get("/api/summary").json()
+    assert after == n, "the books are what they were before the file"
+    page_ = c.get("/loads").text
+    assert "is taken back: 1 row left the books" in page_ and "Taken back" in page_
+    assert c.post(back[1], data={"csrf": csrf(c), "who": "Ada"}).status_code == 409, "once is enough"
+    log = c.get("/audit").text
+    assert "Took back the file of entry 1" in log and "wrong month" in log
+    # the same file can come again afterwards
+    assert "1 new, 0 changed" in write(c, upload(c, LATE)).text
+
+
+def test_a_file_that_is_not_held_any_more_says_so(c):
+    r = c.post("/upload/write", data={"csrf": csrf(c), "ticket": "0" * 24})
+    assert r.status_code == 409 and "Choose it again" in r.text and 'type="file"' in r.text
 
 
 def test_bad_uploads(c, make):
@@ -537,16 +634,15 @@ def test_uploads_into_one_copy_of_the_books_have_an_end(make, monkeypatch):
     c = make()()
     head = "line_id,account,booked_on,currency,amount,counterparty,text\n"
 
-    def put(n):
-        return c.post(
-            "/upload",
-            data={"csrf": csrf(c), "source": "bank_lines"},
-            files={"file": ("b.csv", (head + f"Z{n},A,2026-05-05,EUR,1.00,x,y\n").encode(), "text/csv")},
-        ).status_code
+    def show(n):
+        return upload(c, (head + f"Z{n},A,2026-05-05,EUR,1.00,x,y\n").encode(), name="b.csv")
 
-    assert put(1) == 200
+    assert write(c, show(1)).status_code == 200
+    held = show(2)  # looked at while there was room
+    assert held.status_code == 200
     monkeypatch.setattr(web, "MAX_UPLOADED", 0)
-    assert put(2) == 409
+    assert show(3).status_code == 409 and "Take a file back" in show(3).text
+    assert write(c, held).status_code == 409, "what was looked at before does not get past the end either"
 
 
 def test_a_busy_demo_drops_the_oldest_copy_and_says_so():
@@ -574,9 +670,9 @@ def test_what_is_missing_from_the_numbers_is_on_every_page(make):
     }
     loads = {"runs": [], "batches": [], "rejects": [], "events": [], "last_good_run": "", "audit_head": "", "outside": outside}
     c = make(snapshot.Snapshot(rows, settings(), loads, "a test"))()
-    for path in ("/", "/proof", "/loads"):
-        assert "1 refused file, 1 amount without a reference rate" in c.get(path).text
-    assert "orders-9.csv" in c.get("/loads").text
+    for path in ("/", "/proof", "/loads", "/questions", "/matches", "/open", "/audit"):
+        assert "1 file refused whole, 1 amount in a currency without a rate" in c.get(path).text, path
+    assert "orders-9.csv" in c.get("/loads").text and "orders-9.csv" in c.get("/").text
 
 
 def test_a_broken_log_is_on_every_page_and_takes_no_answer(monkeypatch, tmp_path):
@@ -591,5 +687,5 @@ def test_a_broken_log_is_on_every_page_and_takes_no_answer(monkeypatch, tmp_path
     monkeypatch.setenv("TM_AUDIT", str(tmp_path / "audit.db"))
     c = TestClient(web.create_app(snap()), base_url="http://testserver", follow_redirects=False)
     c.post("/login", data={"csrf": csrf(c, "/login"), "who": "Ada", "access": "long enough code"})
-    assert "No decision is applied" in c.get("/").text and c.get("/audit").status_code == 200
+    assert "No answer of a person is applied" in c.get("/").text and c.get("/audit").status_code == 200
     assert answer(c, question(c), "leave", reason="x").status_code == 409

@@ -24,9 +24,9 @@ from datetime import date
 from decimal import Decimal
 from pathlib import Path
 from typing import Annotated, Any
-from urllib.parse import quote, urlencode
+from urllib.parse import quote, urlencode, urlsplit
 
-from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, Query, Request, UploadFile
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
@@ -39,7 +39,7 @@ from totalsmatch.cli import jsonable
 from totalsmatch.ledger import COMPONENTS, CONFIRMED, LEGS
 from totalsmatch.money import show, total
 from totalsmatch.paths import HOME
-from totalsmatch.service import Books, Refused, describe
+from totalsmatch.service import MAX_PICKED, Books, Refused, describe
 from totalsmatch.sources import SOURCES
 from totalsmatch.suggest import suggest
 from totalsmatch.xlsx import LEG_TITLE, workbook
@@ -65,15 +65,25 @@ def day(d: date | None) -> str:
 
 
 templates.env.filters.update(
-    money=show, eur=lambda s: show(Decimal(str(s))), pct=pct, num=num, day=day, q=lambda s: quote(str(s), safe="")
+    money=show,
+    eur=lambda s: show(Decimal(str(s))),
+    pct=pct,
+    num=num,
+    day=day,
+    q=lambda s: quote(str(s), safe=""),
+    plain=console.plain_reason,
+    cap=lambda s: str(s)[:1].upper() + str(s)[1:],  # a sentence starts with a capital; a currency code inside it stays as it is
 )
 templates.env.globals.update(
     describe=describe,
     LEG_NAME=console.LEG_NAME,
     LEG_SAYS=console.LEG_SAYS,
+    LEG_HEAD=console.LEG_HEAD,
+    SIDES=console.SIDES,
     LEG_TITLE=LEG_TITLE,
     KIND_NAME=console.KIND_NAME,
     REASON_NAME=console.REASON_NAME,
+    REASON_LACKS=console.REASON_LACKS,
     COMPONENTS=COMPONENTS,
     LEGS=LEGS,
     SOURCES=SOURCES,
@@ -101,6 +111,13 @@ class RateLimiter:
                 return False
             seen.append(now)
             return True
+
+    def wait_s(self, ip: str, now: float | None = None) -> int:
+        """Seconds until the oldest change of this address leaves the window."""
+        now = time.time() if now is None else now
+        with self.lock:
+            seen = self.hits.get(ip)
+            return max(1, math.ceil(self.window_s - (now - seen[0]))) if seen else 0
 
 
 class BodyLimit:
@@ -143,7 +160,8 @@ class Session:
     last: float = 0.0
     who: str = ""
     books: Books | None = None  # only once the visitor changes something; until then the shared books are read
-    flash: list[tuple[str, str]] = field(default_factory=list)
+    # (kind, text) or (kind, text, how to take it back): shown once, on the next page
+    flash: list[tuple[Any, ...]] = field(default_factory=list)
     suggestions: dict[str, Any] = field(default_factory=dict)
 
 
@@ -231,7 +249,8 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
         return live.snap if live is not None else given
 
     _ = (shared().result, shared().alerts)  # compute once, before the first visitor
-    writes = RateLimiter(int(os.environ.get("TM_WRITES_PER_IP", "60")), 600)
+    # an answer is one click: sixty in ten minutes stopped a person who works through the first backlog
+    writes = RateLimiter(int(os.environ.get("TM_WRITES_PER_IP", "120")), 600)
     heavy = RateLimiter(int(os.environ.get("TM_EXPORTS_PER_IP", "20")), 600)
     logins = RateLimiter(10, 600)
     budget = llm.Budget(Decimal(os.environ.get("TM_MODEL_MAX_USD", "0.50")))
@@ -289,9 +308,33 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
 
     def guard(request: Request, csrf: str) -> None:
         if not hmac.compare_digest(token(session(request)).encode(), csrf.encode()):
-            raise HTTPException(403, "The form expired. Open the page again and resend.")
+            raise HTTPException(403, "The form expired, so nothing was recorded. What you entered is still here: send it again.")
         if not writes.allow(ip(request)):
-            raise HTTPException(429, "Too many changes in a short time. Try again in a few minutes.")
+            minutes = max(1, math.ceil(writes.wait_s(ip(request)) / 60))
+            wait = f"about {minutes} minute{'s' if minutes > 1 else ''}"
+            raise HTTPException(
+                429, f"Too many changes in a short time from this address. Go on in {wait}; what you entered stays here."
+            )
+
+    def told(exc: Exception) -> tuple[int, str]:
+        """Status and words for a form that is shown again where the person was. Anything else is raised on."""
+        if isinstance(exc, Refused):
+            return 409, str(exc)
+        if isinstance(exc, HTTPException) and exc.status_code in (403, 429):
+            return exc.status_code, str(exc.detail)
+        raise exc
+
+    def came_from(request: Request) -> str:
+        """The page of this console the person came from, as a path; empty when it is not one of ours."""
+        ref = urlsplit(request.headers.get("referer", ""))
+        if ref.netloc != request.url.netloc or request.url.path == ref.path:
+            return ""
+        return local(ref.path + (f"?{ref.query}" if ref.query else ""))
+
+    def local(path: str) -> str:
+        """A path inside this console, or nothing: a form must not send a person elsewhere."""
+        ok = path.startswith("/") and not path.startswith("//") and "\\" not in path and len(path) <= 400
+        return path if ok and path.isprintable() else ""
 
     def ip(request: Request) -> str:
         """The address that counts for the limits. Behind a proxy every request comes from the proxy: with
@@ -316,16 +359,21 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
             "flash": flash,
             "changed": s.books is not None,
             "shop": b.settings.name,
-            "n_asks": len(b.result.asks),
+            "n_asks": console.ask_count(b),
             "n_alerts": len(b.alerts),
             "as_of": b.world.as_of,
             "ties": b.result.ties,
             "origin": current().origin,
             "log_problem": b.log_problem,
             "outside": b.outside,
+            "unread": console.unread(b),
             "excluded": len(b.world.excluded),
+            "can_dismiss": live is None or not live.url,
         }
         return templates.TemplateResponse(request, name, {**common, **ctx}, status_code=status)
+
+    def oops(request: Request, code: int, message: str) -> HTMLResponse:
+        return page(request, "error.html", code, code=code, message=message, back=came_from(request))
 
     @app.exception_handler(StarletteHTTPException)
     async def http_error(request: Request, exc: StarletteHTTPException) -> Response:
@@ -334,17 +382,17 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
             text = "This address does not accept that."
         if request.url.path.startswith("/api/"):
             return JSONResponse({"error": text}, exc.status_code)
-        return page(request, "error.html", exc.status_code, code=exc.status_code, message=text)
+        return oops(request, exc.status_code, text)
 
     @app.exception_handler(RequestValidationError)
     async def bad_input(request: Request, exc: RequestValidationError) -> Response:
         if request.url.path.startswith("/api/"):
             return JSONResponse({"error": "invalid parameter"}, 400)
-        return page(request, "error.html", 400, code=400, message="The address or the form has a value that cannot be read.")
+        return oops(request, 400, "The address or the form has a value that cannot be read.")
 
     @app.exception_handler(Refused)
     async def refused(request: Request, exc: Refused) -> Response:
-        return page(request, "error.html", 409, code=409, message=str(exc))
+        return oops(request, 409, str(exc))
 
     # ── reading ──────────────────────────────────────────────────────────────────────────────────
 
@@ -352,17 +400,20 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
     def home(request: Request) -> HTMLResponse:
         b = books(request)
         br = b.bridge()
+        asks = console.ask_rows(b)
+        first = asks[0] if asks else None
         return page(
             request,
             "home.html",
             s=b.summary(),
             bridge=br,
-            fall=console.waterfall(br.steps),
+            split=console.question_split(b),
+            p=console.portion(b),
             costs=cost_by_meaning(b.alerts),
-            alerts=b.alerts[:6],
-            asks=console.ask_rows(b)[:6],
-            bank=console.bank_split(b),
-            kinds=console.kinds(b),
+            alerts=b.alerts[:4],
+            first=first,
+            says=console.says(b, first[0]) if first else None,
+            asks=asks[1:5],
         )
 
     @app.get("/matches", response_class=HTMLResponse)
@@ -392,15 +443,25 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
 
     @app.get("/matches/{key}", response_class=HTMLResponse)
     def match(request: Request, key: str) -> HTMLResponse:
+        return match_page(request, key)
+
+    def match_page(
+        request: Request, key: str, status: int = 200, error: str = "", given: dict[str, str] | None = None
+    ) -> HTMLResponse:
         b = books(request)
         try:
             m = b.find_match(key)
         except Refused as exc:
+            if error:
+                return oops(request, status, error)
             raise HTTPException(404, str(exc)) from None
         lg = b.result.legs[m.leg]
         return page(
             request,
             "match.html",
+            status,
+            error=error,
+            given=given or {},
             m_=m,
             lg=lg,
             left=[(lg.items[a.item], a) for a in m.left],
@@ -409,6 +470,7 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
             right_sum=total(a.base for a in m.right) + total(c.base for c in m.components),
             about=[lg.items[i] for i in m.about if i in lg.items],
             confirmed=m.status == CONFIRMED,
+            own=any(w.startswith("Picked by a person") for w in m.why),
         )
 
     @app.get("/lines/{leg}/{item_id:path}", response_class=HTMLResponse)
@@ -428,44 +490,159 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
             ask=lg.asks.get(item_id),
             about=[m for m in lg.matches if item_id in m.about],
             others=others,
+            parked=b.parked().get((leg, item_id)),
         )
+
+    def ask_filter(leg: str, reason: str, q: str) -> dict[str, str]:
+        """The filter of the list of questions: it travels with the person from question to question."""
+        return {"leg": leg if leg in LEGS else "", "reason": reason if reason in console.REASON_NAME else "", "q": q[:80]}
+
+    def query(f: dict[str, str]) -> str:
+        params = {k: v for k, v in f.items() if v}
+        return "?" + urlencode(params) if params else ""
+
+    def pair_params(f: dict[str, str]) -> list[tuple[str, str]]:
+        """The filter of the list of questions, as it travels through the page where a person finds a document."""
+        return [("f_" + k, v) for k, v in f.items() if v]
+
+    def pair_query(f: dict[str, str]) -> str:
+        return "?" + urlencode(pair_params(f)) if pair_params(f) else ""
+
+    def unusual(p: Any) -> dict[str, str]:
+        """A remark for the ways to name a difference that would be unusual for one this large: a bank charge or a
+        discount of more than a tenth of the larger sum. A part payment named by the person gets no remark."""
+        if p is None or p.problem or not p.gap:
+            return {}
+        larger = max(abs(p.line_sum), abs(p.docs_sum))
+        if not larger or abs(p.gap) * 10 <= larger:
+            return {}
+        share = int(abs(p.gap) * 100 / larger)
+        return dict.fromkeys(("charge", "discount"), f"Unusual for a difference this large: it is {share}% of the larger sum.")
 
     @app.get("/questions", response_class=HTMLResponse)
     def questions(request: Request, leg: str = "", reason: str = "", q: str = "", page_n: int = 1) -> HTMLResponse:
         b = books(request)
-        leg = leg if leg in LEGS else ""
-        reason = reason if reason in console.REASON_NAME else ""
-        q = q[:80]
-        rows = console.ask_rows(b, leg, reason, q)
+        f = ask_filter(leg, reason, q)
+        rows = console.ask_rows(b, f["leg"], f["reason"], f["q"])
         counts = Counter(a.reason for a in b.result.asks)
-        return listing(request, "questions.html", rows, page_n, {"leg": leg, "reason": reason, "q": q}, counts=counts)
+        return listing(request, "questions.html", rows, page_n, f, counts=counts, keep=query(f), split=console.question_split(b))
 
     @app.get("/questions/{key}", response_class=HTMLResponse)
-    def question(request: Request, key: str) -> HTMLResponse:
+    def question(request: Request, key: str, leg: str = "", reason: str = "", q: str = "") -> HTMLResponse:
+        return question_page(request, key, ask_filter(leg, reason, q))
+
+    def question_page(
+        request: Request, key: str, f: dict[str, str], status: int = 200, error: str = "", given: dict[str, str] | None = None
+    ) -> HTMLResponse:
         b = books(request)
         try:
             a = b.find_ask(key)
         except Refused as exc:
+            if error:  # the form was about a question that is no more: say what went wrong, not "not found"
+                return oops(request, status, error)
             raise HTTPException(404, str(exc)) from None
         lg = b.result.legs[a.leg]
         s = session(request)
         if key not in s.suggestions:
             s.suggestions[key] = suggest(b.result, a, budget)
-        order = [x[0].key for x in console.ask_rows(b)]
+        order = [x[0].key for x in console.ask_rows(b, f["leg"], f["reason"], f["q"])]
+        if key not in order:  # opened from elsewhere: the filter does not hold it, so the whole list counts
+            f = ask_filter("", "", "")
+            order = [x[0].key for x in console.ask_rows(b)]
         n = order.index(key)
+        v = console.verdict(b, a)  # heading, sentence and first answer from one reading; the overview's sentence
         return page(
             request,
             "question.html",
+            status,
             a=a,
             lg=lg,
             i=lg.items[a.pivot],
+            v=v,
+            p=console.portion(b, n),
             suggestion=s.suggestions[key],
-            answers=[(c, [(lg.items[i], x) for i, x in c.left], [(lg.items[i], x) for i, x in c.right]) for c in a.candidates],
+            answers=[(c, [(lg.items[i], x) for i, x in c.left], [(lg.items[i], x) for i, x in c.right]) for c in v["answers"]],
+            # an answer that books money as owed back: say first where else the money may belong
+            elsewhere=console.same_name_open(b, a)[:3]
+            if any(k.kind in ("duplicate", "overpayment") for c in a.candidates for k in c.components)
+            else [],
+            pair_keep=pair_query(f),
             before=order[n - 1] if n else "",
             after=order[n + 1] if n + 1 < len(order) else "",
             at=n + 1,
             of=len(order),
+            all_n=console.ask_count(b),
+            f=f,
+            keep=query(f),
+            error=error,
+            given=given or {},
         )
+
+    def pair_page(
+        request: Request,
+        leg: str,
+        item_id: str,
+        q: str,
+        docs: list[str],
+        status: int = 200,
+        error: str = "",
+        given: dict[str, str] | None = None,
+        f: dict[str, str] | None = None,
+    ) -> HTMLResponse:
+        b = books(request)
+        if leg not in LEGS or item_id not in b.result.legs[leg].items:
+            if error:
+                return oops(request, status, error)
+            raise HTTPException(404, "There is no line with this number.")
+        lg = b.result.legs[leg]
+        f = f or ask_filter("", "", "")
+        picked = tuple(d for d in dict.fromkeys(docs) if d in lg.items and d != item_id)[: MAX_PICKED + 1]
+        rows, found = console.doc_rows(b, leg, item_id, q[:80], picked)
+        here = f"/pair/{leg}/{quote(item_id, safe='')}"
+
+        def link(docs_: tuple[str, ...], text: str = q[:80]) -> str:
+            params = [*([("q", text)] if text else []), *(("doc", d) for d in docs_), *pair_params(f)]
+            return here + ("?" + urlencode(params) if params else "")
+
+        p = b.pairing(leg, item_id, picked) if picked else None
+        return page(
+            request,
+            "pair.html",
+            status,
+            i=lg.items[item_id],
+            lg=lg,
+            leg=leg,
+            ask=lg.asks.get(item_id),
+            picked=[lg.items[d] for d in picked],
+            p=p,
+            doubts=console.name_doubts(b, leg, item_id, picked),
+            unusual=unusual(p),
+            f=f,
+            keep=query(f),
+            rows=rows,
+            found=found,
+            q=q[:80],
+            here=here,
+            add=lambda d: link((*picked, d)),
+            drop=lambda d: link(tuple(x for x in picked if x != d)),
+            clear=link(picked, ""),
+            parked=b.parked().get((leg, item_id)),
+            error=error,
+            given=given or {},
+        )
+
+    @app.get("/pair/{leg}/{item_id:path}", response_class=HTMLResponse)
+    def pair_form(
+        request: Request,
+        leg: str,
+        item_id: str,
+        q: str = "",
+        doc: Annotated[list[str] | None, Query()] = None,
+        f_leg: str = "",
+        f_reason: str = "",
+        f_q: str = "",
+    ) -> HTMLResponse:
+        return pair_page(request, leg, item_id, q, doc or [], f=ask_filter(f_leg, f_reason, f_q))
 
     @app.get("/open", response_class=HTMLResponse)
     def open_(request: Request, leg: str = "", kind: str = "", page_n: int = 1) -> HTMLResponse:
@@ -501,6 +678,9 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
             s=b.summary(),
             not_converted=b.world.excluded,
             bank=console.bank_split(b),
+            bridge=b.bridge(),
+            fall=console.waterfall(b.bridge().steps),
+            kinds=console.kinds(b),
         )
 
     @app.get("/sales", response_class=HTMLResponse)
@@ -535,9 +715,36 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
 
     @app.get("/loads", response_class=HTMLResponse)
     def loads(request: Request) -> HTMLResponse:
+        return loads_page(request)
+
+    def loads_page(request: Request, status: int = 200, error: str = "", given: dict[str, str] | None = None) -> HTMLResponse:
         b = books(request)
-        uploads = [e for e in b.log.entries() if e.action == "upload"]
-        return page(request, "loads.html", loads=current().loads, uploads=uploads, counts={s: len(r) for s, r in b.rows.items()})
+        uploads = [r for r in console.log_rows(b) if r.e.action == "upload"]
+        waiting = {w["id"]: (x["origin"], w) for x in b.outside["rejected"] for w in x["what"]}
+        known = {r.get("id") for r in current().loads["rejects"]}
+        mine_ = [  # rows that files added here lost: the list of the last run does not know them
+            {"source": x["source"], "row": w["row"], "reason": w["reason"], "raw": "", "resolved": "", "id": w["id"]}
+            for x in b.outside["rejected"]
+            for w in x["what"]
+            if w["id"] not in known
+        ]
+        return page(
+            request,
+            "loads.html",
+            status,
+            loads=current().loads,
+            uploads=uploads,
+            counts={s: len(r) for s, r in b.rows.items()},
+            waiting=waiting,
+            dealt={
+                str(e.payload.get("id", "")): (e.who, str(e.payload.get("reason", "")))
+                for e in b.log.entries()
+                if e.action == "resolve"
+            },
+            added=mine_,
+            error=error,
+            given=given or {},
+        )
 
     @app.get("/quality", response_class=HTMLResponse)
     def quality(request: Request) -> HTMLResponse:
@@ -555,15 +762,20 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
 
     @app.get("/audit", response_class=HTMLResponse)
     def audit(request: Request) -> HTMLResponse:
+        return audit_page(request)
+
+    def audit_page(request: Request, status: int = 200, error: str = "", given: dict[str, str] | None = None) -> HTMLResponse:
         b = books(request)
-        told = b.log_problem
+        broken = b.log_problem
         return page(
             request,
             "audit.html",
-            entries=list(reversed(b.log.entries())),
-            ok=not told,
-            head=told or b.log.head()[1],
-            live={} if told else b.log.live(),
+            status,
+            entries=console.log_rows(b),
+            ok=not broken,
+            head=broken or b.log.head()[1],
+            error=error,
+            given=given or {},
         )
 
     @app.get("/about", response_class=HTMLResponse)
@@ -580,24 +792,95 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
         choice: Annotated[str, Form()] = "",
         who: Annotated[str, Form()] = "",
         reason: Annotated[str, Form()] = "",
+        f_leg: Annotated[str, Form()] = "",
+        f_reason: Annotated[str, Form()] = "",
+        f_q: Annotated[str, Form()] = "",
     ) -> Response:
-        guard(request, csrf)
-        s, b = session(request), mine(request)
-        if demo:
-            s.who = " ".join(who.split())[:60]
-        if not choice:
-            raise Refused("Choose one of the answers, or leave it open.")
-        order = [x[0].key for x in console.ask_rows(b)]
-        n = order.index(key) if key in order else 0
-        m = b.answer(key, choice, s.who if demo else s.who or who, reason)
-        rest = [x[0].key for x in console.ask_rows(b)]
+        f = ask_filter(f_leg, f_reason, f_q)
+        s = session(request)
+        try:
+            guard(request, csrf)
+            b = mine(request)
+            if demo:
+                s.who = " ".join(who.split())[:60]
+            if not choice:
+                raise Refused("Choose one of the answers, or leave it open.")
+            a = b.find_ask(key)
+            line = b.result.legs[a.leg].items[a.pivot]
+            order = [x[0].key for x in console.ask_rows(b, f["leg"], f["reason"], f["q"])]
+            n = order.index(key) if key in order else 0
+            m = b.answer(key, choice, s.who if demo else s.who or who, reason)
+        except (Refused, HTTPException) as exc:
+            status, text = told(exc)
+            return question_page(request, key, f, status, text, {"choice": choice, "reason": reason, "who": who})
+        rest = [x[0].key for x in console.ask_rows(b, f["leg"], f["reason"], f["q"])]
+        every = len(b.result.asks)
+        left = f"{every} questions left" if len(rest) == every else f"{len(rest)} left of this kind, {every} in all"
+        seq = next((k for k, d in reversed(b.log.live().items()) if d.leg == a.leg and d.pivot == a.pivot), 0)
+        again = {"seq": seq, "back": f"/questions/{key}{query(f)}", "why": "Taken back right after answering"}
+        what = f"{describe(line)}, {show(line.amount, line.currency)}"
         if m is not None:
             name = console.KIND_NAME.get(m.kind, m.kind).lower()
-            s.flash.append(("ok", f"Recorded as {name}. {len(rest)} questions left; everything still ties."))
+            s.flash.append(("ok", f"Recorded as {name}: {what}. {left}; everything still ties.", again))
         else:
-            s.flash.append(("ok", f"Left open, with your reason. {len(rest)} questions left."))
-        to = f"/questions/{rest[min(n, len(rest) - 1)]}" if rest else "/questions"
-        return RedirectResponse(to, 303)
+            s.flash.append(("ok", f"Left open, with your reason: {what}. {left}.", again))
+        if rest:
+            return RedirectResponse(f"/questions/{rest[min(n, len(rest) - 1)]}{query(f)}", 303)
+        if every:
+            s.flash.append(("ok", "That was the last question of this kind. These are the others."))
+        return RedirectResponse("/questions", 303)
+
+    @app.post("/pair/{leg}/{item_id:path}")
+    def pair(
+        request: Request,
+        leg: str,
+        item_id: str,
+        csrf: Annotated[str, Form()] = "",
+        doc: Annotated[list[str] | None, Form()] = None,
+        how: Annotated[str, Form()] = "",
+        who: Annotated[str, Form()] = "",
+        reason: Annotated[str, Form()] = "",
+        q: Annotated[str, Form()] = "",
+        f_leg: Annotated[str, Form()] = "",
+        f_reason: Annotated[str, Form()] = "",
+        f_q: Annotated[str, Form()] = "",
+    ) -> Response:
+        s = session(request)
+        docs = doc or []
+        f = ask_filter(f_leg, f_reason, f_q)
+        try:
+            guard(request, csrf)
+            b = mine(request)
+            if demo:
+                s.who = " ".join(who.split())[:60]
+            lg = b.result.legs.get(leg)
+            ask = lg.asks.get(item_id) if lg is not None else None
+            order = [x[0].key for x in console.ask_rows(b, f["leg"], f["reason"], f["q"])]
+            if ask is not None and ask.key not in order:  # opened from elsewhere: the whole list counts
+                f = ask_filter("", "", "")
+                order = [x[0].key for x in console.ask_rows(b)]
+            n = order.index(ask.key) if ask is not None and ask.key in order else -1
+            m = b.pair(leg, item_id, docs, how, s.who if demo else s.who or who, reason)
+        except (Refused, HTTPException) as exc:
+            status, text = told(exc)
+            given = {"how": how, "reason": reason, "who": who}
+            return pair_page(request, leg, item_id, q, docs, status, text, given, f)
+        line = b.result.legs[leg].items[item_id]
+        seq = next((k for k, d in reversed(b.log.live().items()) if d.leg == leg and d.pivot == item_id), 0)
+        back = f"/pair/{leg}/{quote(item_id, safe='')}"
+        back += "?" + urlencode([*(("doc", d) for d in docs), *pair_params(f)]) if docs or pair_params(f) else ""
+        name = console.KIND_NAME.get(m.kind, m.kind).lower() if m is not None else "your own match"
+        again = {"seq": seq, "back": back, "why": "Taken back right after recording"}
+        rest = [x[0].key for x in console.ask_rows(b, f["leg"], f["reason"], f["q"])]
+        every = console.ask_count(b)
+        left = f"{every} questions left" if len(rest) == every else f"{len(rest)} left in your filter, {every} in all"
+        s.flash.append(("ok", f"Recorded as {name}, picked by you: {describe(line)}. {left}; everything still ties.", again))
+        if n >= 0 and rest:
+            return RedirectResponse(f"/questions/{rest[min(n, len(rest) - 1)]}{query(f)}", 303)
+        if n >= 0 and every:
+            s.flash.append(("ok", "That was the last question in your filter. These are the others."))
+            return RedirectResponse("/questions", 303)
+        return RedirectResponse(f"/lines/{leg}/{quote(item_id, safe='')}", 303)
 
     @app.post("/matches/{key}/undo")
     def undo(
@@ -607,10 +890,15 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
         who: Annotated[str, Form()] = "",
         reason: Annotated[str, Form()] = "",
     ) -> Response:
-        guard(request, csrf)
-        s, b = session(request), mine(request)
-        b.undo(key, s.who or who, reason)
-        s.flash.append(("ok", "Undone and written to the log. What it held is a question or open again."))
+        s = session(request)
+        try:
+            guard(request, csrf)
+            b = mine(request)
+            b.undo(key, s.who or who, reason)
+        except (Refused, HTTPException) as exc:
+            status, text = told(exc)
+            return match_page(request, key, status, text, {"reason": reason, "who": who})
+        s.flash.append(("ok", "Taken apart and written to the history. What it held is a question or open again."))
         return RedirectResponse("/audit", 303)
 
     @app.post("/audit/{seq}/revoke")
@@ -620,16 +908,46 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
         csrf: Annotated[str, Form()] = "",
         who: Annotated[str, Form()] = "",
         reason: Annotated[str, Form()] = "",
+        back: Annotated[str, Form()] = "",
     ) -> Response:
-        guard(request, csrf)
-        s, b = session(request), mine(request)
-        b.revoke(seq, s.who or who, reason)
-        s.flash.append(("ok", f"Entry {seq} is no longer in force. The log keeps both."))
-        return RedirectResponse("/audit", 303)
+        s = session(request)
+        try:
+            guard(request, csrf)
+            b = mine(request)
+            b.revoke(seq, s.who or who, reason)
+        except (Refused, HTTPException) as exc:
+            status, text = told(exc)
+            return audit_page(request, status, text, {"seq": str(seq), "reason": reason})
+        s.flash.append(("ok", f"Entry {seq} is no longer in force. The history keeps both."))
+        return RedirectResponse(local(back) or "/audit", 303)
+
+    @app.post("/loads/{ident}/done")
+    def dismiss(
+        request: Request,
+        ident: str,
+        csrf: Annotated[str, Form()] = "",
+        who: Annotated[str, Form()] = "",
+        reason: Annotated[str, Form()] = "",
+    ) -> Response:
+        s = session(request)
+        try:
+            guard(request, csrf)
+            if live is not None and live.url:
+                raise Refused(f"With a warehouse this is said on the command line: totals-match resolve {ident[:12]}")
+            mine(request).dismiss(ident, s.who or who, reason)
+        except (Refused, HTTPException) as exc:
+            status, text = told(exc)
+            return loads_page(request, status, text, {"id": ident, "reason": reason})
+        s.flash.append(("ok", "Noted in the history. The row is off the list of what is in no sum."))
+        return RedirectResponse("/loads", 303)
+
+    def upload_page(request: Request, status: int = 200, **ctx: Any) -> HTMLResponse:
+        base: dict[str, Any] = {"look": None, "result": None, "source": "bank_lines", "error": "", "runs_to": None}
+        return page(request, "upload.html", status, **{**base, **ctx})
 
     @app.get("/upload", response_class=HTMLResponse)
     def upload_form(request: Request) -> HTMLResponse:
-        return page(request, "upload.html", result=None, source="bank_lines", error="")
+        return upload_page(request)
 
     @app.post("/upload", response_class=HTMLResponse)
     async def upload(
@@ -638,21 +956,66 @@ def create_app(snap: snapshot.Snapshot | None = None) -> FastAPI:
         csrf: Annotated[str, Form()] = "",
         source: Annotated[str, Form()] = "",
     ) -> HTMLResponse:
-        guard(request, csrf)
-        if source not in SOURCES:
-            raise HTTPException(400, "Choose what the file holds.")
+        """Reads the file and shows what it would do. Nothing is written until the person says so."""
+        source = source if source in SOURCES else ""
+        try:
+            guard(request, csrf)
+        except HTTPException as exc:
+            status, text = told(exc)
+            return upload_page(request, status, source=source or "bank_lines", error=text + " Choose the file again.")
+        if not source:
+            return upload_page(request, 400, error="Choose what the file holds.")
         data = await file.read(MAX_BODY)
         if not data.strip():
-            return page(request, "upload.html", 400, result=None, source=source, error="Choose a file that is not empty.")
+            return upload_page(request, 400, source=source, error="This file is empty. Choose one that has rows.")
         from starlette.concurrency import run_in_threadpool
 
-        s, b = session(request), mine(request)
-        if sum(len(new) for _, new in b.uploads) > MAX_UPLOADED:
-            return page(
-                request, "upload.html", 409, result=None, source=source, error="These books already hold 60 000 uploaded rows."
-            )
-        result = await run_in_threadpool(b.upload, source, file.filename or "upload.csv", data, s.who or "visitor")
-        return page(request, "upload.html", 200 if result["ok"] else 422, result=result, source=source, error="")
+        b = mine(request)
+        try:
+            room(b)
+        except Refused as exc:
+            return upload_page(request, 409, source=source, error=str(exc))
+        look = await run_in_threadpool(b.look, source, file.filename or "upload.csv", data)
+        if not look["ok"]:  # refused whole: name the rows a person has to correct
+            look["rejects"] = [r if r["row"] else r | {"reason": console.which_rows(r["reason"], data)} for r in look["rejects"]]
+        runs_to = date.fromisoformat(look["last_day"]) if look["last_day"] else None
+        return upload_page(request, 200 if look["ok"] else 422, source=source, look=look, runs_to=runs_to)
+
+    def room(b: Books) -> None:
+        if sum(len(up.rows) for up in b.uploads) > MAX_UPLOADED:
+            raise Refused("These books already hold 60 000 uploaded rows. Take a file back before adding another.")
+
+    @app.post("/upload/write", response_class=HTMLResponse)
+    def upload_write(request: Request, csrf: Annotated[str, Form()] = "", ticket: Annotated[str, Form()] = "") -> HTMLResponse:
+        s = session(request)
+        try:
+            guard(request, csrf)
+            b = mine(request)
+            room(b)
+            result = b.write_staged(ticket, s.who or "visitor")
+        except (Refused, HTTPException) as exc:
+            status, text = told(exc)
+            return upload_page(request, status, error=text)
+        return upload_page(request, result=result, source=result["source"])
+
+    @app.post("/upload/{seq}/back")
+    def upload_back(
+        request: Request,
+        seq: int,
+        csrf: Annotated[str, Form()] = "",
+        who: Annotated[str, Form()] = "",
+        reason: Annotated[str, Form()] = "",
+    ) -> Response:
+        s = session(request)
+        try:
+            guard(request, csrf)
+            out = mine(request).unload(seq, s.who or who or "visitor", reason)
+        except (Refused, HTTPException) as exc:
+            status, text = told(exc)
+            return loads_page(request, status, text, {"seq": str(seq), "reason": reason})
+        rows = f"{out['rows']} row{'' if out['rows'] == 1 else 's'}"
+        s.flash.append(("ok", f"{out['file']} is taken back: {rows} left the books. The history keeps both entries."))
+        return RedirectResponse("/loads", 303)
 
     @app.get("/sample/late-bank-lines.csv")
     def sample() -> Response:

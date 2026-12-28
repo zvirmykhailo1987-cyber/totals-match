@@ -52,7 +52,8 @@ def web(base: str) -> dict[str, Any]:
     )
     parts = Decimal(s["bank_explained"]) + Decimal(s["bank_asked"]) + Decimal(s["bank_open"])
     check("bank explained + asked + open = moved", parts == Decimal(s["bank_total"]), s["bank_total"])
-    q = re.findall(r'href="(/questions/[0-9a-f]{12})"', c.get("/questions").text)
+    # the button above the list opens the first question too: the same address twice
+    q = list(dict.fromkeys(re.findall(r'href="(/questions/[0-9a-f]{12})"', c.get("/questions").text)))
     m = re.findall(r'href="(/matches/[0-9a-f]{12})"', c.get("/matches").text)
     a = re.findall(r'href="(/alerts/[0-9a-f]{10})"', c.get("/alerts").text)
     ln = re.findall(r'href="(/lines/[^"]+)"', c.get("/open").text)
@@ -85,7 +86,7 @@ def web(base: str) -> dict[str, Any]:
             bad.append(f"{p}:script-or-foreign-url")
     check(f"{len(pages)} pages answer, CSP without scripts, no foreign URL", not bad, ", ".join(bad))
     check("unknown page is 404", c.get("/no/such").status_code == 404)
-    runs = "Batches" in c.get("/loads").text
+    runs = "Files and pages" in c.get("/loads").text
 
     def token(x: httpx.Client) -> str:
         return re.search(r'name="csrf" value="([0-9a-f]{64})"', x.get("/upload").text)[1]
@@ -100,22 +101,41 @@ def web(base: str) -> dict[str, Any]:
     other = httpx.Client(base_url=base, timeout=30)
     check("another visitor does not see it", other.get("/api/summary").json()["questions"] == s["questions"])
     sample = c.get("/sample/late-bank-lines.csv").content
-    up = [
-        c.post("/upload", data={"csrf": token(c), "source": "bank_lines"}, files={"file": ("late.csv", sample, "text/csv")}).text
-        for _ in range(2)
-    ]
-    n = [re.search(r"(\d+) new, (\d+) changed, (\d+) unchanged, (\d+) rejected", t).groups() for t in up]
+
+    def look() -> str:
+        form = {"csrf": token(c), "source": "bank_lines"}
+        return c.post("/upload", data=form, files={"file": ("late.csv", sample, "text/csv")}).text
+
+    shown = look()
+    ticket = re.search(r'name="ticket" value="([0-9a-f]{24})"', shown)
+    untouched = c.get("/api/summary").json()["bank_lines"] == after["bank_lines"]
+    done = c.post("/upload/write", data={"csrf": token(c), "ticket": ticket[1]}).text if ticket else ""
+    n = re.search(r"(\d+) new, (\d+) changed, (\d+) already there, (\d+) left out", done)
+    again = look()
     check(
-        "a late file is loaded, and the second time nothing is new",
-        int(n[0][0]) > 0 and n[1][0] == "0" and n[1][3] == "1",
-        f"{n[0]} then {n[1]}",
+        "a late file is shown first, written on a yes, and the second time nothing is new",
+        bool(n) and untouched and int(n[1]) > 0 and "Nothing in this file is new" in again and 'name="ticket"' not in again,
+        f"{n.groups() if n else 'not written'}",
     )
-    check("it ties after the upload", c.get("/api/summary").json()["difference"] == "0.00")
+    with_file = c.get("/api/summary").json()
+    check("it ties after the upload", with_file["difference"] == "0.00" and with_file["bank_lines"] > after["bank_lines"])
+    back = re.search(r'action="(/upload/\d+/back)"', done)
+    r = c.post(back[1], data={"csrf": token(c), "who": "e2e", "reason": "check"}) if back else None
+    without = c.get("/api/summary").json()
+    check(
+        "the file is taken back whole and the books are as before it",
+        r is not None and r.status_code == 303 and without["bank_lines"] == after["bank_lines"] and without["ties"],
+    )
     key = m[0]
     r = c.post(key + "/undo", data={"csrf": token(c), "who": "e2e", "reason": "check"})
     check(
         "an undo is recorded",
-        r.status_code == 303 and "Undid a match" in c.get("/audit").text and "chain intact" in c.get("/audit").text,
+        r.status_code == 303 and "Took a match apart" in c.get("/audit").text and "nothing was altered" in c.get("/audit").text,
+    )
+    r = c.post(q[1], data={"csrf": token(c), "choice": "leave", "who": "Somebody", "reason": ""})
+    check(
+        "a wrong form stays on its page with what was typed",
+        r.status_code == 409 and "Say why it stays open." in r.text and 'value="Somebody"' in r.text,
     )
     check(
         "a form without its token is refused",

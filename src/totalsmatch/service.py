@@ -8,7 +8,7 @@ from __future__ import annotations
 import os
 import threading
 from collections.abc import Callable, Collection
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from decimal import Decimal
 from pathlib import Path
 from typing import Any
@@ -16,15 +16,58 @@ from typing import Any
 from totalsmatch import alerts as alerts_
 from totalsmatch.audit import AuditLog, LogBroken, candidate_to
 from totalsmatch.cash import reconcile
-from totalsmatch.engine import Result
-from totalsmatch.ledger import CASH, CONFIRMED, LEGS, PAYOUTS, SALES, Ask, Item, Match
-from totalsmatch.money import ZERO, total
+from totalsmatch.engine import Core, Result, comp
+from totalsmatch.ledger import CASH, CONFIRMED, LEGS, PAYOUTS, SALES, Ask, Candidate, Component, Item, Leg, Match, TieError
+from totalsmatch.load import reject_id
+from totalsmatch.money import ZERO, show, total
 from totalsmatch.sources import SOURCES, Parsed, file_hash, natural_keys, parse_csv, row_hash, tidy
 from totalsmatch.world import Rows, Settings, World, build, excluded_totals, with_keys
+
+MAX_PICKED = 12  # documents a person can put against one line by hand
+MAX_STAGED = 4  # files looked at and not written yet, per set of books
 
 
 class Refused(ValueError):
     """The change is not possible; the message is for the person."""
+
+
+@dataclass
+class Upload:
+    """Rows a person added, and the log entry that says so (0 until it is written)."""
+
+    source: str
+    rows: dict[str, dict[str, str]]
+    seq: int = 0
+    origin: str = ""
+    fixed: list[dict[str, Any]] = field(default_factory=list)  # rows unread before that this file brought readable
+
+
+@dataclass(frozen=True)
+class Way:
+    """One way a person can book a line against documents they picked themselves."""
+
+    code: str  # exact | part | charge | discount | write_off | overpaid
+    kind: str  # the kind of match it becomes
+    title: str
+    says: str
+    needs_reason: bool = False
+
+
+@dataclass(frozen=True)
+class Pairing:
+    """A line, the documents a person put against it, and what can be done with the difference."""
+
+    left: tuple[str, ...]
+    right: tuple[str, ...]
+    line_sum: Decimal  # what is left of the line
+    docs_sum: Decimal  # what is left of the picked documents
+    currency: str
+    ways: tuple[Way, ...]
+    problem: str = ""  # why nothing can be recorded, in words for the person
+
+    @property
+    def gap(self) -> Decimal:
+        return self.docs_sum - self.line_sum
 
 
 @dataclass(frozen=True)
@@ -57,6 +100,7 @@ class Books:
         """``store``: where uploads are kept (real books); ``loaded``: (name, hash) of files the warehouse already has;
         ``kept``: the last audit hash the pipeline saw; ``outside``: what could not be loaded at all."""
         self.store, self.kept = store, kept
+        self.loaded = frozenset(loaded)
         given = outside or {"refused": [], "rejected": []}
         self.outside: dict[str, Any] = {k: list(v) for k, v in given.items()}
         self.log_problem = ""
@@ -64,13 +108,15 @@ class Books:
         self.settings = settings
         self.log = log
         self.lock = threading.RLock()
-        self.uploads: list[tuple[str, dict[str, dict[str, str]]]] = []
+        self.uploads: list[Upload] = []
+        self.staged: dict[str, tuple[str, str, bytes]] = {}  # looked at, not written: ticket -> (source, name, bytes)
         self._rows: dict[str, list[dict[str, str]]] | None = None
         self._world: World | None = None
         self._result: Result | None = None
         self._alerts: list[alerts_.Alert] | None = None
         self.memo: dict[Any, Any] = {}  # what pages derived from the current result; emptied with it
         self._seen = log.head()
+        self._drop_outside({str(e.payload.get("id", "")) for e in log.entries() if e.action == "resolve"})
         if store is not None:
             self._replay(store, loaded)
 
@@ -81,10 +127,10 @@ class Books:
         with self.lock:
             if self._rows is None:
                 out = dict(self.base_rows)
-                for source, new in self.uploads:
-                    merged = dict(zip(natural_keys(source, out[source]), out[source], strict=True))
-                    merged.update(new)
-                    out[source] = with_keys(source, merged)
+                for up in self.uploads:
+                    merged = dict(zip(natural_keys(up.source, out[up.source]), out[up.source], strict=True))
+                    merged.update(up.rows)
+                    out[up.source] = with_keys(up.source, merged)
                 self._rows = out
             return self._rows
 
@@ -122,15 +168,42 @@ class Books:
                 self.changed()
 
     def _replay(self, store: Path, loaded: Collection[tuple[str, str]]) -> None:
+        gone = self.taken_back()
         for e in self.log.entries():
             name = str(e.payload.get("stored", "")) if e.action == "upload" else ""
             source = str(e.payload.get("source", ""))
             path = store / Path(name).name
-            if not name or source not in SOURCES or not path.is_file():
+            if not name or source not in SOURCES or not path.is_file() or e.seq in gone:
                 continue
             data = path.read_bytes()
             if (tidy(path.name), file_hash(source, data)) not in loaded:
-                self._merge(source, parse_csv(source, data), str(e.payload.get("file", name)))
+                self._merge(source, parse_csv(source, data), str(e.payload.get("file", name)), e.seq)
+
+    def taken_back(self) -> set[int]:
+        """Numbers of the log entries somebody took back."""
+        return {int(e.payload["seq"]) for e in self.log.entries() if e.action == "revoke"}
+
+    def parked(self) -> dict[tuple[str, str], tuple[int, str, str]]:
+        """Lines a person left open: (leg, line) -> (log entry, who, why)."""
+        _ = self.result  # says whether the log can be believed
+        if self.log_problem:
+            return {}
+
+        def read() -> dict[tuple[str, str], tuple[int, str, str]]:
+            return {(d.leg, d.pivot): (n, d.who, d.reason) for n, d in self.log.live().items() if d.action == "leave"}
+
+        out: dict[tuple[str, str], tuple[int, str, str]] = self.once("parked", read)
+        return out
+
+    def entry_of(self, m: Match) -> int:
+        """The log entry behind a match a person confirmed; 0 when a rule made it."""
+        if m.status != CONFIRMED:
+            return 0
+        live = self.log.live().items()
+        return next(
+            (n for n, d in live if d.action == "choose" and d.leg == m.leg and d.candidate and _is(candidate_to(d.candidate), m)),
+            0,
+        )
 
     def _writable(self) -> None:
         self.refresh()
@@ -186,6 +259,49 @@ class Books:
             mine = self.result.legs[ask.leg].by_item.get(ask.pivot, [])
             return next((m for m in mine if m.status == CONFIRMED and _is(candidate_to(cand), m)), None)
 
+    def pairing(self, leg: str, pivot: str, docs: Collection[str]) -> Pairing:
+        """What a person may do with a line and the documents they picked for it. Decides nothing."""
+        lg = self.result.legs[leg]
+        return pairing(lg, pivot, tuple(dict.fromkeys(docs)))
+
+    def pair(self, leg: str, pivot: str, docs: Collection[str], how: str, who: str, reason: str) -> Match | None:
+        """A person's own match: the line against documents no rule offered. Written to the log like any answer, and
+        it has to tie like any match. The rules are not asked and not changed."""
+        with self.lock:
+            self._writable()
+            if leg not in LEGS or pivot not in self.result.legs[leg].items:
+                raise Refused("There is no line with this number.")
+            lg = self.result.legs[leg]
+            who, reason = clean(who, 60), clean(reason, 300)
+            if not who:
+                raise Refused("Say who decides.")
+            p = pairing(lg, pivot, tuple(dict.fromkeys(docs)))
+            if p.problem:
+                raise Refused(p.problem)
+            way = next((w for w in p.ways if w.code == how), None)
+            if way is None:
+                raise Refused("Choose what the difference is.")
+            if way.needs_reason and not reason:
+                raise Refused("Say why: with this answer the difference is closed for good.")
+            cand = _candidate(lg, p, way)
+            key = Ask(leg, pivot, "", "", ()).key
+            prior = [d for d in self.log.live().values() if not (d.leg == leg and d.pivot == pivot and d.action != "undo")]
+            fresh = Core(self.world, prior)
+            fresh.apply_decisions()
+            try:
+                cand = fresh.legs[leg].offered(cand)
+            except TieError as exc:
+                raise Refused(f"This does not add up, so it was not recorded ({exc}).") from None
+            payload = {"leg": leg, "key": key, "pivot": pivot, "reason": reason, "candidate": candidate_to(cand), "own": True}
+            entry = self.log.append(who, "choose", payload)
+            self.changed()
+            if any(d.pivot == pivot and d.leg == leg for d in self.result.stale):
+                self.log.append(who, "revoke", {"seq": entry.seq, "reason": "could not be applied"})
+                self.changed()
+                raise Refused("This cannot be applied: something it needs was used elsewhere.")
+            mine = self.result.legs[leg].by_item.get(pivot, [])
+            return next((m for m in mine if m.status == CONFIRMED and _is(candidate_to(cand), m)), None)
+
     def undo(self, match_key: str, who: str, reason: str) -> None:
         """An automatic match becomes a question; a person's answer is taken back."""
         with self.lock:
@@ -233,38 +349,160 @@ class Books:
                 tmp.write_bytes(data)
                 os.replace(tmp, self.store / stored)
             counts = self._merge(source, p, clean(name, 80))
+            seq = 0
             if p.ok:
                 entry = {"source": source, "file": clean(name, 80), **counts}
-                self.log.append(who, "upload", {**entry, "stored": stored} if stored else entry)
+                seq = self.log.append(who, "upload", {**entry, "stored": stored} if stored else entry).seq
                 self._seen = self.log.head()
+                for up in self.uploads:  # what this file added carries the number of its entry: it can be taken back
+                    up.seq = up.seq or seq
+                for x in self.outside["rejected"]:
+                    if x.get("seq") == 0:  # rows this file lost; those of the files read at the start carry no number
+                        x["seq"] = seq
             return {
                 **counts,
                 "ok": p.ok,
+                "seq": seq,
                 "rejects": [{"row": r.row, "reason": r.reason} for r in p.rejects[:20]],
                 "events": p.events,
                 "before": before,
                 "after": self.summary(),
             }
 
-    def _merge(self, source: str, p: Parsed, origin: str) -> dict[str, int]:
-        if p.ok and p.rejects:
-            what = [{"id": "", "row": r.row, "reason": r.reason} for r in p.rejects]
-            self.outside["rejected"].append({"source": source, "origin": origin, "rows": len(what), "what": what})
+    def look(self, source: str, name: str, data: bytes) -> dict[str, Any]:
+        """What a file would add, change and lose, row by row. Nothing is written; the bytes wait under a ticket."""
+        p = parse_csv(source, data)
+        with self.lock:
+            counts, _, rows = self._compare(source, p)
+            ticket = file_hash(source, data)[:24]
+            if p.ok:
+                self.staged.pop(ticket, None)
+                self.staged[ticket] = (source, clean(name, 80), data)
+                while len(self.staged) > MAX_STAGED:
+                    self.staged.pop(next(iter(self.staged)))
+            src = SOURCES[source]
+            days = sorted(r[src.event][:10] for _, r, _ in rows if r.get(src.event))
+            return {
+                **counts,
+                "ok": p.ok,
+                "ticket": ticket if p.ok else "",
+                "source": source,
+                "file": clean(name, 80),
+                "rows": [{"state": st, "now": r, "was": old} for st, r, old in rows[:200]],
+                "more": max(0, len(rows) - 200),
+                "rejects": [{"row": r.row, "reason": r.reason, "raw": r.raw} for r in p.rejects[:50]],
+                "events": p.events,
+                "last_day": days[-1] if days else "",
+            }
+
+    def write_staged(self, ticket: str, who: str) -> dict[str, Any]:
+        """Write a file that was looked at before."""
+        with self.lock:
+            held = self.staged.pop(ticket, None)
+            if held is None:
+                raise Refused("This file is not held any more. Choose it again.")
+            source, name, data = held
+            return {**self.upload(source, name, data, who), "file": name, "source": source}
+
+    def unload(self, seq: int, who: str, reason: str) -> dict[str, Any]:
+        """Take a whole uploaded file back: its rows leave the books, the log keeps both entries."""
+        with self.lock:
+            self._writable()
+            entry = next((e for e in self.log.entries() if e.seq == seq and e.action == "upload"), None)
+            if entry is None or seq in self.taken_back():
+                raise Refused("This file is not in the books (any more).")
+            who, reason = clean(who, 60), clean(reason, 300)
+            if not who:
+                raise Refused("Say who takes it back.")
+            stored = str(entry.payload.get("stored", ""))
+            path = self.store / Path(stored).name if stored and self.store is not None else None
+            if path is not None and path.is_file():
+                key = (tidy(path.name), file_hash(str(entry.payload["source"]), path.read_bytes()))
+                if key in self.loaded:
+                    raise Refused(
+                        "A pipeline run has already put this file into the warehouse, so it cannot be taken back here. "
+                        "Add a corrected file instead: the later row counts."
+                    )
+            self.log.append(who, "revoke", {"seq": seq, "reason": reason or "the file was taken back", "what": "upload"})
+            if path is not None and path.is_file():  # kept, under a name the next pipeline run does not read
+                os.replace(path, path.with_name(path.name + ".taken-back"))
+            mine = [up for up in self.uploads if up.seq == seq]
+            gone = sum(len(up.rows) for up in mine)
+            self.uploads = [up for up in self.uploads if up.seq != seq]
+            self.outside["rejected"] = [x for x in self.outside["rejected"] if x.get("seq") != seq]
+            self.outside["rejected"] += [x for up in mine for x in up.fixed]  # unread again, as before this file
+            self._seen = self.log.head()
+            self.changed(data=True)
+            return {"file": str(entry.payload.get("file", "")), "rows": gone}
+
+    def dismiss(self, ident: str, who: str, reason: str) -> None:
+        """A person says what became of a row that could not be read: it leaves the list, the log says why."""
+        with self.lock:
+            self._writable()
+            who, reason = clean(who, 60), clean(reason, 300)
+            if not who or not reason:
+                raise Refused("Say who it is and what became of the row.")
+            known = {w.get("id") for x in self.outside["rejected"] for w in x["what"]}
+            known |= {x.get("id") for x in self.outside["refused"]}
+            if not ident or ident not in known:
+                raise Refused("Nothing outstanding has this number.")
+            self.log.append(who, "resolve", {"id": ident, "reason": reason})
+            self._seen = self.log.head()
+            self._drop_outside({ident})
             self.changed()
-        have = {k: row_hash(r) for k, r in zip(natural_keys(source, self.rows[source]), self.rows[source], strict=True)}
+
+    def _drop_outside(self, ids: Collection[str]) -> None:
+        self.outside["refused"] = [x for x in self.outside["refused"] if x.get("id") not in ids]
+        kept = []
+        for x in self.outside["rejected"]:
+            what = [w for w in x["what"] if w.get("id") not in ids]
+            if what:
+                kept.append({**x, "rows": len(what), "what": what})
+        self.outside["rejected"] = kept
+
+    def _compare(
+        self, source: str, p: Parsed
+    ) -> tuple[dict[str, int], dict[str, dict[str, str]], list[tuple[str, dict[str, str], dict[str, str] | None]]]:
+        """A parsed file against the books: counts, the rows that are new or changed, and every row with its state."""
+        have = dict(zip(natural_keys(source, self.rows[source]), self.rows[source], strict=True))
         new: dict[str, dict[str, str]] = {}
+        seen: list[tuple[str, dict[str, str], dict[str, str] | None]] = []
         counts = {"read": p.read, "new": 0, "changed": 0, "unchanged": 0, "rejected": len(p.rejects)}
         for key, row in zip(natural_keys(source, p.rows), p.rows, strict=True):
             full = {**row, "line_id": row["line_id"] or key} if source == "bank_lines" else row
-            if have.get(key) == row_hash(full):
-                counts["unchanged"] += 1
-            else:
-                counts["changed" if key in have else "new"] += 1
+            old = have.get(key)
+            same = old is not None and row_hash(old) == row_hash(full)
+            state = "unchanged" if same else "changed" if old is not None else "new"
+            counts[state] += 1
+            seen.append((state, full, old))
+            if state != "unchanged":
                 new[key] = full
+        return counts, new, seen
+
+    def _merge(self, source: str, p: Parsed, origin: str, seq: int = 0) -> dict[str, int]:
+        if p.ok and p.rejects:
+            what = [{"id": reject_id(origin, r.row, r.raw), "row": r.row, "reason": r.reason, "key": r.key} for r in p.rejects]
+            self.outside["rejected"].append({"source": source, "origin": origin, "rows": len(what), "what": what, "seq": seq})
+            self.changed()
+        counts, new, _ = self._compare(source, p)
+        fixed = self._read_now(source, set(natural_keys(source, p.rows)))
         if new:
-            self.uploads.append((source, new))
+            self.uploads.append(Upload(source, new, seq, origin, fixed))
             self.changed(data=True)
         return counts
+
+    def _read_now(self, source: str, keys: set[str]) -> list[dict[str, Any]]:
+        """Rows that could not be read before and came readable in this file: they leave the outstanding list, as
+        in a pipeline load. Returns what left, so that taking the file back can put it there again."""
+        left = []
+        for x in self.outside["rejected"]:
+            hit = [w for w in x["what"] if x["source"] == source and w.get("key") and w["key"] in keys]
+            if hit:
+                left.append({**x, "rows": len(hit), "what": hit})
+        if left:
+            self._drop_outside({w["id"] for x in left for w in x["what"]})
+            self.changed()
+        return left
 
     # ── numbers ──────────────────────────────────────────────────────────────────────────────────
 
@@ -387,6 +625,77 @@ class Books:
 
 def clean(text: str, limit: int) -> str:
     return " ".join("".join(ch if ch.isprintable() else " " for ch in text).split())[:limit]
+
+
+def pairing(lg: Leg, pivot: str, docs: tuple[str, ...]) -> Pairing:
+    """A line and the documents a person picked for it: the two sums, and the ways the difference can be booked.
+    Only what a person may decide is listed; whether it is right is theirs to say."""
+    line = lg.items[pivot]
+    on_left = pivot in lg.left
+    other = lg.right if on_left else lg.left
+    cur = line.currency
+    left, right = ((pivot,), docs) if on_left else (docs, (pivot,))
+    line_sum = lg.rem[pivot]
+    docs_sum = total(lg.rem[d] for d in docs if d in lg.items)
+
+    def no(told: str) -> Pairing:
+        return Pairing(left, right, line_sum, docs_sum, cur, (), told)
+
+    if not lg.open(pivot):
+        return no("Nothing is left of this line: it is matched in full.")
+    if not docs:
+        return no("Pick at least one document.")
+    if len(docs) > MAX_PICKED:
+        return no(f"More than {MAX_PICKED} documents for one line cannot be picked by hand.")
+    if any(d not in other for d in docs):
+        return no("One of the picked documents is not on the other side of this line.")
+    if any(not lg.open(d) for d in docs):
+        return no("One of the picked documents is matched in full by now. Remove it and pick again.")
+    if any(lg.items[d].currency != cur for d in docs):
+        return no(f"A picked document is in another currency than the line ({cur}). That is not matched by hand here.")
+    l_sum, r_sum = (line_sum, docs_sum) if on_left else (docs_sum, line_sum)
+    gap = l_sum - r_sum
+    if gap == 0:
+        kind = "exact" if len(docs) == 1 else "grouped"
+        return Pairing(left, right, line_sum, docs_sum, cur, (Way("exact", kind, "It adds up", "The sums are equal."),))
+    if l_sum == 0 or r_sum == 0 or (l_sum > 0) != (r_sum > 0):
+        return no("One is money in and the other money out: they do not go together.")
+    ways = []
+    more_left = abs(l_sum) > abs(r_sum)
+    big = left if more_left else right
+    if len(big) == 1:
+        it = lg.items[big[0]]
+        used, rest = (r_sum, gap) if more_left else (l_sum, -gap)
+        says = f"{show(used, cur)} of {describe(it)} is settled now; {show(rest, cur)} of it stays open."
+        ways.append(Way("part", "partial", "Part of it", says))
+    if lg.name == CASH and l_sum > 0:
+        if more_left:
+            ways += [
+                Way("charge", "fee", "Bank charge", f"The bank kept {show(gap, cur)} on the way. Nothing stays open."),
+                Way("discount", "discount", "Discount", f"{show(gap, cur)} was taken off and accepted. Nothing stays open."),
+                Way("write_off", "write_off", "Write off", f"{show(gap, cur)} will not come. It is closed for good.", True),
+            ]
+        else:
+            ways.append(Way("overpaid", "overpayment", "Paid too much", f"{show(-gap, cur)} came too much and is owed back."))
+    if not ways:
+        return no("The sums differ and there is more than one document on the larger side: pick fewer, or the exact ones.")
+    return Pairing(left, right, line_sum, docs_sum, cur, tuple(ways))
+
+
+def _candidate(lg: Leg, p: Pairing, way: Way) -> Candidate:
+    left: list[tuple[str, Decimal | None]] = [(i, None) for i in p.left]
+    right: list[tuple[str, Decimal | None]] = [(i, None) for i in p.right]
+    l_sum, r_sum = total(lg.rem[i] for i in p.left), total(lg.rem[i] for i in p.right)
+    comps: tuple[Component, ...] = ()
+    if way.code == "part" and abs(l_sum) > abs(r_sum):
+        left = [(p.left[0], r_sum)]
+    elif way.code == "part":
+        right = [(p.right[0], l_sum)]
+    elif way.code != "exact":
+        component = {"charge": "bank_charge", "discount": "discount", "write_off": "write_off", "overpaid": "overpayment"}
+        comps = (comp(component[way.code], lg.items[p.left[0]], l_sum - r_sum),)
+    why = ("Picked by a person: none of the offered answers",)
+    return Candidate(way.kind, tuple(left), tuple(right), comps, why)
 
 
 def _is(candidate: dict[str, Any], m: Match) -> bool:
